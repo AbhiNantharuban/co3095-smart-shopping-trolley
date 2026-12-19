@@ -1,78 +1,79 @@
-"""
-Checkout module - Smart Shopping Trolley
-Author: Hemanth (hdpc1)
-"""
-import uuid
+# checkout.py
+# CHK-01 - Checkout from trolley
+# Written by Hemanth (hdpc1)
 
-
-def _fail(message):
-    """Helper: builds a failed checkout result."""
-    return {"success": False, "message": message, "warning": None, "transaction": None}
+import random
 
 
 def checkout(trolley, shopper_id, stock_levels, weight_check_passed,
              age_verified, payment_successful, budget=None):
-    """
-    CHK-01: Checkout from Trolley
+    # this function checks everything before the shopper can pay
+    # it returns a dictionary saying if it worked or not
 
-    trolley:      dict of items, e.g. {"P001": {"name": "Milk", "price": 1.20, "quantity": 2}}
-    shopper_id:   the logged-in shopper's ID (None or "" means not logged in)
-    stock_levels: dict of stock, e.g. {"P001": 10}
-    weight_check_passed: True if the trolley weight sensor check passed
-    age_verified:        True if age-restricted items are verified
-    payment_successful:  True if the payment went through
-    budget:       optional spending limit in pounds
+    result = {"success": False, "message": "", "warning": None, "transaction": None}
 
-    Returns a dict: success, message, warning, transaction
-    """
-    # Rule 1: reject checkout if the trolley is empty
+    # check 1 - trolley cant be empty
     if not trolley:
-        return _fail("Trolley is empty")
+        result["message"] = "Trolley is empty"
+        return result
 
-    # Rule 2: reject checkout if the shopper is not logged in
+    # check 2 - shopper has to be logged in
     if shopper_id is None or shopper_id == "":
-        return _fail("Shopper must be logged in")
+        result["message"] = "Shopper must be logged in"
+        return result
 
-    # Rule 3: verify every item is still in stock, and work out the total
-    total = 0.0
-    for product_id, item in trolley.items():
-        quantity = item["quantity"]
-        if quantity <= 0:
-            return _fail(f"Invalid quantity for {product_id}")
-        available = stock_levels.get(product_id, 0)
-        if available < quantity:
-            return _fail(f"Not enough stock for {product_id}")
-        total += item["price"] * quantity
+    # check 3 - go through each item, check quantity and stock, add up total
+    total = 0
+    for product_id in trolley:
+        item = trolley[product_id]
+        qty = item["quantity"]
+
+        if qty <= 0:
+            result["message"] = "Invalid quantity for " + product_id
+            return result
+
+        stock = stock_levels.get(product_id, 0)
+        if stock < qty:
+            result["message"] = "Not enough stock for " + product_id
+            return result
+
+        total = total + item["price"] * qty
+
     total = round(total, 2)
 
-    # Rule 4: reject checkout if the trolley weight check has failed
+    # check 4 - the trolley weight sensor must match
     if not weight_check_passed:
-        return _fail("Trolley weight check failed")
+        result["message"] = "Trolley weight check failed"
+        return result
 
-    # Rule 5: block checkout if age-restricted items are not verified
+    # check 5 - age restricted items need to be verified
     if not age_verified:
-        return _fail("Age-restricted items have not been verified")
+        result["message"] = "Age-restricted items have not been verified"
+        return result
 
-    # Rule 6: warn the shopper if the total exceeds their budget
-    warning = None
+    # check 6 - warn if they go over their budget (still allowed to pay)
     if budget is not None and total > budget:
-        warning = f"Total £{total:.2f} exceeds your budget of £{budget:.2f}"
+        result["warning"] = f"Total £{total:.2f} exceeds your budget of £{budget:.2f}"
 
-    # Rule 7: reject checkout if the payment fails
+    # check 7 - payment has to go through
     if not payment_successful:
-        return _fail("Payment failed")
+        result["message"] = "Payment failed"
+        result["warning"] = None
+        return result
 
-    # Rule 8: reduce stock levels after a successful payment
-    for product_id, item in trolley.items():
-        stock_levels[product_id] -= item["quantity"]
+    # everything ok - take the items out of stock
+    for product_id in trolley:
+        stock_levels[product_id] = stock_levels[product_id] - trolley[product_id]["quantity"]
 
-    # Rule 9: create a transaction record with a unique ID
-    transaction = {
-        "transaction_id": "TXN-" + uuid.uuid4().hex[:8].upper(),
+    # make a transaction record with a random id
+    transaction_id = "TXN-" + str(random.randint(10000000, 99999999))
+    result["transaction"] = {
+        "transaction_id": transaction_id,
         "shopper_id": shopper_id,
         "items": trolley,
         "total": total,
         "status": "completed",
     }
-    return {"success": True, "message": "Checkout complete",
-            "warning": warning, "transaction": transaction}
+    result["success"] = True
+    result["message"] = "Checkout complete"
+    return result
