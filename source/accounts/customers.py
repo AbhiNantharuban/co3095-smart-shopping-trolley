@@ -1,7 +1,7 @@
 import re
 import hashlib
 import secrets
-
+import hmac
 
 class CustomerAccounts:
 
@@ -74,3 +74,45 @@ class CustomerAccounts:
         }
 
         return True, "Customer account created successfully"
+
+
+    def login_customer(self, email, password):
+
+        email = email.strip().lower()
+
+        if not email or not password:
+            return False, "Email and password are required"
+
+        if email not in self.customers:
+            return False, "Invalid email or password"
+
+        customer = self.customers[email]
+
+        if customer["locked"]:
+            return False, "Customer account is locked"
+
+        # Hash the entered pass
+        password_hash = hashlib.pbkdf2_hmac(
+            "sha256",
+            password.encode(),
+            bytes.fromhex(customer["salt"]),
+            600000
+        ).hex()
+
+        if not hmac.compare_digest(
+                password_hash, customer["password_hash"]):
+
+            customer["failed_attempts"] += 1
+
+            if customer["failed_attempts"] >= 3:
+                customer["locked"] = True
+                return False, "Account locked after 3 failed attempts"
+
+            remaining = 3 - customer["failed_attempts"]
+
+            return False, f"Incorrect password. {remaining} attempts remaining"
+
+        # Reset failed attempts after user has logged in successfully
+        customer["failed_attempts"] = 0
+
+        return True, "Login successful"
