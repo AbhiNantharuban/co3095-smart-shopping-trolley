@@ -1,3 +1,12 @@
+test_duplicate_path (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_duplicate_path) ... ok
+test_invalid_paths (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_invalid_paths) ... ok
+test_non_perishable_path (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_non_perishable_path) ... ok
+test_valid_path (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_valid_path) ... ok
+test_rejected_paths (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_rejected_paths) ... ok
+test_reserved_stock_paths (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_reserved_stock_paths) ... ok
+test_se15_valid_barcode_change (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se15_valid_barcode_change) ... ok
+test_se16_capacity_boundary (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se16_capacity_boundary) ... ok
+test_se17_valid_deactivation (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se17_valid_deactivation) ... ok
 test_se13_valid_perishable_delivery (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se13_valid_perishable_delivery) ... ok
 test_se14_non_perishable_without_expiry (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se14_non_perishable_without_expiry) ... ok
 test_se15_non_perishable_with_expiry (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se15_non_perishable_with_expiry) ... ok
@@ -6,6 +15,6 @@ test_se17_successful_delivery_record (test_stock_replenishment_symbolic.TestStoc
 test_symbolic_rejection_paths (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_symbolic_rejection_paths) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.009s
+Ran 15 tests in 0.021s
 
 OK

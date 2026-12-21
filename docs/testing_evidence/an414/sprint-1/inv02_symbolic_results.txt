@@ -1,0 +1,10 @@
+test_rejected_paths (an414.test.whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_rejected_paths) ... ok
+test_reserved_stock_paths (an414.test.whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_reserved_stock_paths) ... ok
+test_se15_valid_barcode_change (an414.test.whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se15_valid_barcode_change) ... ok
+test_se16_capacity_boundary (an414.test.whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se16_capacity_boundary) ... ok
+test_se17_valid_deactivation (an414.test.whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se17_valid_deactivation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

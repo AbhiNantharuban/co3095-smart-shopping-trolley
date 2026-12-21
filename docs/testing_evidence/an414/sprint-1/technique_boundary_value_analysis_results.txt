@@ -16,6 +16,10 @@ test_bva15_above_minimum_capacity (test_product_registration_bva.TestProductRegi
 test_bva16_empty_name (test_product_registration_bva.TestProductRegistrationBVA.test_bva16_empty_name) ... ok
 test_bva17_single_character_name (test_product_registration_bva.TestProductRegistrationBVA.test_bva17_single_character_name) ... ok
 test_bva18_two_character_name (test_product_registration_bva.TestProductRegistrationBVA.test_bva18_two_character_name) ... ok
+test_barcode_length_boundaries (test_product_updates_bva.TestProductUpdatesBVA.test_barcode_length_boundaries) ... ok
+test_capacity_boundaries (test_product_updates_bva.TestProductUpdatesBVA.test_capacity_boundaries) ... ok
+test_name_length_boundaries (test_product_updates_bva.TestProductUpdatesBVA.test_name_length_boundaries) ... ok
+test_price_boundaries (test_product_updates_bva.TestProductUpdatesBVA.test_price_boundaries) ... ok
 test_bva01_negative_quantity (test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva01_negative_quantity) ... ok
 test_bva02_below_minimum_quantity (test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva02_below_minimum_quantity) ... ok
 test_bva03_minimum_quantity (test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva03_minimum_quantity) ... ok
@@ -31,6 +35,6 @@ test_bva12_minimum_batch_identifier (test_stock_replenishment_bva.TestStockReple
 test_bva13_above_minimum_batch_identifier (test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva13_above_minimum_batch_identifier) ... ok
 
 ----------------------------------------------------------------------
-Ran 31 tests in 0.005s
+Ran 35 tests in 0.005s
 
 OK

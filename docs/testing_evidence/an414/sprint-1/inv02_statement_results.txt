@@ -1,0 +1,8 @@
+test_rejected_update_statements (an414.test.whitebox.statement_testing.test_product_updates_statement.TestProductUpdatesStatement.test_rejected_update_statements) ... ok
+test_reserved_stock_statements (an414.test.whitebox.statement_testing.test_product_updates_statement.TestProductUpdatesStatement.test_reserved_stock_statements) ... ok
+test_successful_update_statements (an414.test.whitebox.statement_testing.test_product_updates_statement.TestProductUpdatesStatement.test_successful_update_statements) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

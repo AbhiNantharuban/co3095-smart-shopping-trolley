@@ -1,3 +1,11 @@
+test_barcode_conditions (test_product_registration_conditions.TestProductRegistrationConditions.test_barcode_conditions) ... ok
+test_capacity_conditions (test_product_registration_conditions.TestProductRegistrationConditions.test_capacity_conditions) ... ok
+test_expiry_conditions (test_product_registration_conditions.TestProductRegistrationConditions.test_expiry_conditions) ... ok
+test_name_and_category_conditions (test_product_registration_conditions.TestProductRegistrationConditions.test_name_and_category_conditions) ... ok
+test_price_conditions (test_product_registration_conditions.TestProductRegistrationConditions.test_price_conditions) ... ok
+test_barcode_change_conditions (test_product_updates_conditions.TestProductUpdatesConditions.test_barcode_change_conditions) ... ok
+test_deactivation_conditions (test_product_updates_conditions.TestProductUpdatesConditions.test_deactivation_conditions) ... ok
+test_product_existence_conditions (test_product_updates_conditions.TestProductUpdatesConditions.test_product_existence_conditions) ... ok
 test_ct01_quantity_conditions (test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct01_quantity_conditions) ... ok
 test_ct02_supplier_conditions (test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct02_supplier_conditions) ... ok
 test_ct03_delivery_reference_conditions (test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct03_delivery_reference_conditions) ... ok
@@ -9,6 +17,6 @@ test_ct08_duplicate_reference_condition (test_stock_replenishment_conditions.Tes
 test_ct09_expiry_date_conditions (test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct09_expiry_date_conditions) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.009s
+Ran 17 tests in 0.012s
 
 OK

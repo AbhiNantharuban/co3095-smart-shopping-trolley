@@ -1,3 +1,9 @@
+test_duplicate_statement (test_product_registration_statement.TestProductRegistrationStatement.test_duplicate_statement) ... ok
+test_successful_statements (test_product_registration_statement.TestProductRegistrationStatement.test_successful_statements) ... ok
+test_validation_statements (test_product_registration_statement.TestProductRegistrationStatement.test_validation_statements) ... ok
+test_rejected_update_statements (test_product_updates_statement.TestProductUpdatesStatement.test_rejected_update_statements) ... ok
+test_reserved_stock_statements (test_product_updates_statement.TestProductUpdatesStatement.test_reserved_stock_statements) ... ok
+test_successful_update_statements (test_product_updates_statement.TestProductUpdatesStatement.test_successful_update_statements) ... ok
 test_st01_successful_execution (test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st01_successful_execution) ... ok
 test_st02_invalid_barcode_statement (test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st02_invalid_barcode_statement) ... ok
 test_st03_product_not_found_statement (test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st03_product_not_found_statement) ... ok
@@ -13,6 +19,6 @@ test_st12_invalid_expiry_statement (test_stock_replenishment_statement.TestStock
 test_st13_expired_batch_statement (test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st13_expired_batch_statement) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.009s
+Ran 19 tests in 0.010s
 
 OK

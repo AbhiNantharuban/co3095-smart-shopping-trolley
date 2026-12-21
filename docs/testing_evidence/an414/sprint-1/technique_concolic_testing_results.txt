@@ -1,9 +1,17 @@
+test_duplicate_barcode_path (test_product_registration_concolic.TestProductRegistrationConcolic.test_duplicate_barcode_path) ... ok
+test_minimum_capacity_path (test_product_registration_concolic.TestProductRegistrationConcolic.test_minimum_capacity_path) ... ok
+test_negated_path_conditions (test_product_registration_concolic.TestProductRegistrationConcolic.test_negated_path_conditions) ... ok
+test_non_perishable_path (test_product_registration_concolic.TestProductRegistrationConcolic.test_non_perishable_path) ... ok
+test_concolic_capacity_boundary (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_capacity_boundary) ... ok
+test_concolic_duplicate_barcode (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_duplicate_barcode) ... ok
+test_concolic_reserved_stock (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_reserved_stock) ... ok
+test_concolic_validation_paths (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_validation_paths) ... ok
 test_concolic_capacity_boundary (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_capacity_boundary) ... ok
 test_concolic_inactive_product (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_inactive_product) ... ok
 test_concolic_optional_expiry (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_optional_expiry) ... ok
 test_concolic_path_exploration (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_path_exploration) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.009s
+Ran 12 tests in 0.019s
 
 OK
