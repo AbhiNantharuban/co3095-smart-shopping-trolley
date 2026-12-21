@@ -1,0 +1,9 @@
+test_duplicate_path (an414.test.whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_duplicate_path) ... ok
+test_invalid_paths (an414.test.whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_invalid_paths) ... ok
+test_non_perishable_path (an414.test.whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_non_perishable_path) ... ok
+test_valid_path (an414.test.whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_valid_path) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
