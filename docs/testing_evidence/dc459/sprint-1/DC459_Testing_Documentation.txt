@@ -1,0 +1,1632 @@
+    DC459 Testing Documentation
+    ===========================
+
+    Embedded screenshots are identified by filename; the original image files are supplied separately.
+
+    BPP01
+    -----
+
+    Equivalence Partitioning
+    ------------------------
+
+    BPP-01 | 12 test methods passed in the reported run. Rejected inputs must leave basket data unchanged and return no product.
+
+    User story: BPP-01
+    Test ID: EP-01
+    Partition tested: Recognised barcode
+    Input: "5001234567890", default quantity
+    Expected result: Milk added; £1.50; quantity 1
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png [Screenshot: image1.png]
+
+    User story: BPP-01
+    Test ID: EP-02
+    Partition tested: Empty barcode
+    Input: "", 1
+    Expected result: Barcode cannot be empty.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-03
+    Partition tested: Non-string barcode
+    Input: 5001234567890 (integer), 1
+    Expected result: Barcode must be a string.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-04
+    Partition tested: Non-numeric barcode
+    Input: "ABC123", 1
+    Expected result: Barcode must contain only digits.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-05
+    Partition tested: Unknown numeric barcode
+    Input: "9999999999999", 1
+    Expected result: Product barcode not recognised.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-06
+    Partition tested: Positive integer quantity
+    Input: Milk barcode, 3
+    Expected result: Milk added; quantity 3
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-07
+    Partition tested: Negative quantity
+    Input: Milk barcode, -3
+    Expected result: Quantity must be a positive integer.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-08
+    Partition tested: Decimal quantity
+    Input: Milk barcode, 2.5
+    Expected result: Quantity must be a positive integer.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-09
+    Partition tested: Boolean quantity
+    Input: Milk barcode, True
+    Expected result: Quantity must be a positive integer.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-10
+    Partition tested: Repeated scan
+    Input: Milk barcode twice, default quantity
+    Expected result: One basket entry; quantity 2
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-11
+    Partition tested: Unavailable product
+    Input: "5001234567891", 1
+    Expected result: Product is unavailable.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: EP-12
+    Partition tested: Preserve existing basket
+    Input: Add 2 Milk; scan "9999999999999", 1
+    Expected result: Unknown barcode rejected; basket unchanged
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    Boundary Value Analysis
+    -----------------------
+
+    BPP-01 | Milk: stock 20, maximum 5; Bread: stock 3, maximum 10; Eggs: stock 0, maximum 5.
+
+    Barcodes: Milk 5001234567890; Bread 5001234567891; Eggs 5001234567892.
+
+    User story: BPP-01
+    Test ID: BVA-01
+    Boundary tested: Below minimum
+    Input: Milk, q=0
+    Expected result: Quantity must be a positive integer.
+    Actual result: As expected
+    Status: Pass
+    Evidence: [Screenshot: image2.png]; BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-02
+    Boundary tested: At minimum
+    Input: Milk, q=1
+    Expected result: Accepted; total 1
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-03
+    Boundary tested: Above minimum
+    Input: Milk, q=2
+    Expected result: Accepted; total 2
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-04
+    Boundary tested: Below maximum
+    Input: Milk, q=4
+    Expected result: Accepted; total 4
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-05
+    Boundary tested: At maximum
+    Input: Milk, q=5
+    Expected result: Accepted; total 5
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-06
+    Boundary tested: Above maximum
+    Input: Milk, q=6
+    Expected result: Maximum quantity exceeded.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-07
+    Boundary tested: Below stock limit
+    Input: Bread, q=2
+    Expected result: Accepted; total 2
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-08
+    Boundary tested: At stock limit
+    Input: Bread, q=3
+    Expected result: Accepted; total 3
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-09
+    Boundary tested: Above stock limit
+    Input: Bread, q=4
+    Expected result: Insufficient product stock.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-10
+    Boundary tested: Zero stock
+    Input: Eggs, q=1
+    Expected result: Product is unavailable.
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-11
+    Boundary tested: Repeated scan at maximum
+    Input: Milk, q=4 then 1
+    Expected result: Accepted; totals 4 then 5
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-12
+    Boundary tested: Repeated scan above maximum
+    Input: Milk, q=5 then 1
+    Expected result: Maximum quantity exceeded; total remains 5
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-13
+    Boundary tested: Repeated scan at stock limit
+    Input: Bread, q=2 then 1
+    Expected result: Accepted; totals 2 then 3
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BVA-14
+    Boundary tested: Repeated scan above stock limit
+    Input: Bread, q=3 then 1
+    Expected result: Insufficient product stock; total remains 3
+    Actual result: As expected
+    Status: Pass
+    Evidence: BPP01_EP_04_Successful_Retest.png
+
+    Category Partitioning
+    ---------------------
+
+    BPP-01 | Milk: 5001234567890 (stock 20, max 5); Bread: 5001234567891 (stock 3, max 10); Eggs: 5001234567892 (stock 10, max 4, unavailable). Fresh basket per test.
+
+    User story: BPP-01
+    Test ID: CP-01
+    Category combination: Available product; empty basket
+    Input: Milk × 2
+    Expected result: Accepted; quantity 2; one entry
+    Actual result / status: As expected / Pass
+    Evidence: [Screenshot: image3.png]; BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-02
+    Category combination: Unavailable product; valid quantity
+    Input: Eggs × 2
+    Expected result: Product is unavailable.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-03
+    Category combination: Insufficient stock; within maximum
+    Input: Bread × 4
+    Expected result: Insufficient product stock.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-04
+    Category combination: Sufficient stock; above maximum
+    Input: Milk × 6
+    Expected result: Maximum quantity exceeded.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-05
+    Category combination: Existing product; within limit
+    Input: Milk × 2, then × 2
+    Expected result: Accepted; quantity 4; one entry
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-06
+    Category combination: Existing product; above limit
+    Input: Milk × 4, then × 2
+    Expected result: Maximum quantity exceeded; retains 4.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-07
+    Category combination: Different product; existing basket
+    Input: Milk × 2, then Bread × 1
+    Expected result: Two entries; quantities 2 and 1.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-08
+    Category combination: Unknown barcode; existing basket
+    Input: Milk × 2, then 9999999999999 × 1
+    Expected result: Product barcode not recognised; retains Milk × 2.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-09
+    Category combination: Unavailable product; invalid quantity
+    Input: Eggs × 0
+    Expected result: Quantity must be a positive integer.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: CP-10
+    Category combination: Stock and maximum both exceeded
+    Input: Milk × 21
+    Expected result: Insufficient product stock.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_CP_01_Test_Results.png
+
+    Random Testing
+    --------------
+
+    BPP-01 | Seed: 42 (reset per method) | 100 iterations per method; RT-06 uses five scans per iteration. Milk: stock 20, maximum 5, available, barcode 5001234567890.
+
+    User story: BPP-01
+    Test ID: RT-01
+    Test category: Valid quantities
+    Input: Milk; integer 1–5; fresh basket each iteration
+    Expected result: Accept; returned and stored quantity equal input.
+    Actual result / status: As expected / Pass
+    Evidence: [Screenshot: image4.png]; BPP01_RT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: RT-02
+    Test category: Negative quantities
+    Input: Milk; integer −1000 to −1
+    Expected result: Reject: Quantity must be a positive integer.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_RT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: RT-03
+    Test category: Excessive quantities
+    Input: Milk; integer 6–20
+    Expected result: Reject: Maximum quantity exceeded.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_RT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: RT-04
+    Test category: Unknown barcodes
+    Input: Numeric strings 1000000000000–4999999999999; quantity 1
+    Expected result: Reject: Product barcode not recognised.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_RT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: RT-05
+    Test category: Alphabetical barcodes
+    Input: Random A–Z strings, length 1–20; quantity 1
+    Expected result: Reject: Barcode must contain only digits.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_RT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: RT-06
+    Test category: Repeated scans
+    Input: 100 fresh baskets; five scans each; quantity 1–5 per scan
+    Expected result: Accept if cumulative quantity ≤5; otherwise reject with maximum quantity message. Stored quantity matches expected total.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_RT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: RT-07
+    Test category: Preserve existing basket
+    Input: Add 2 Milk first; then quantities −1000 to 0
+    Expected result: Reject: Quantity must be a positive integer. Original basket unchanged.
+    Actual result / status: As expected / Pass
+    Evidence: BPP01_RT_02_Successful_Retest.png
+
+    Statement Testing
+    -----------------
+
+    BPP-01 | Basket Management and Product Scanning | 15 test methods
+
+    Default fixture: Milk, barcode 5001234567890, stock 20, maximum 5, available=True. ST-03–11 use quantity 1 and also verify rejection, product=None and unchanged basket.
+
+    User story: BPP-01
+    Test ID: ST-01
+    Statement tested: Successful addition
+    Input / setup: Scan Milk, quantity 1
+    Expected result: Success; Milk, £1.50, correct barcode and quantity 1; message includes Milk.
+    Actual / status: As expected / Pass
+    Evidence: [Screenshot: image5.png]; BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-02
+    Statement tested: Existing product update
+    Input / setup: Scan Milk, quantities 2 then 3
+    Expected result: Both succeed; quantity 5; one basket entry.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-03
+    Statement tested: Invalid product type
+    Input / setup: Catalogue entry = "Invalid product"
+    Expected result: Invalid product information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-04
+    Statement tested: Missing required field
+    Input / setup: Remove unit_price
+    Expected result: Incomplete product information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-05
+    Statement tested: Invalid product name
+    Input / setup: name = ""
+    Expected result: Invalid product name.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-06
+    Statement tested: Price conversion exception
+    Input / setup: unit_price = "invalid"
+    Expected result: Invalid product price.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-07
+    Statement tested: Negative price
+    Input / setup: unit_price = "-1.50"
+    Expected result: Invalid product price.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-08
+    Statement tested: Non-finite price
+    Input / setup: unit_price = "NaN"
+    Expected result: Invalid product price.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-09
+    Statement tested: Invalid stock
+    Input / setup: stock = -1
+    Expected result: Invalid stock information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-10
+    Statement tested: Invalid maximum quantity
+    Input / setup: max_quantity = 0
+    Expected result: Invalid quantity restriction.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-11
+    Statement tested: Invalid availability
+    Input / setup: available = "yes"
+    Expected result: Invalid availability information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-12
+    Statement tested: Empty basket retrieval
+    Input / setup: Call get_items() on empty basket
+    Expected result: Returns empty dictionary.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-13
+    Statement tested: Basket data protection
+    Input / setup: Add Milk; change returned quantity to 999; clear returned items
+    Expected result: Internal quantity remains 1; one entry remains.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-14
+    Statement tested: Failure response helper
+    Input / setup: Call _failure("Test error.")
+    Expected result: success=False; message="Test error."; product=None.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    User story: BPP-01
+    Test ID: ST-15
+    Statement tested: Returned product protection
+    Input / setup: Add Milk; change result product quantity to 999
+    Expected result: Internal quantity remains 1.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_ST_01_Test_Results.png
+
+    Branch Testing
+    --------------
+
+    BPP-01 | Basket Management and Product Scanning. Default input: barcode 5001234567890 (string), quantity 1, Milk, stock 20, maximum 5, available True. Rejections assert success=False, product=None and unchanged basket.
+
+    User story: BPP-01
+    Test ID: BT-01
+    Branch tested: Valid input
+    Input / change: Quantity 2
+    Expected result: Accepted; quantity 2, unit price £1.50.
+    Actual / status: As expected / Pass
+    Evidence: [Screenshot: image6.png]; BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-02
+    Branch tested: Barcode type
+    Input / change: Integer 5001234567890
+    Expected result: Barcode must be a string.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-03
+    Branch tested: Empty after stripping
+    Input / change: Two spaces
+    Expected result: Barcode cannot be empty.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-04
+    Branch tested: Invalid characters
+    Input / change: ABC123
+    Expected result: Barcode must contain only digits.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-05
+    Branch tested: Invalid quantity
+    Input / change: Quantity 0
+    Expected result: Quantity must be a positive integer.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-06
+    Branch tested: Unknown product
+    Input / change: 9999999999999
+    Expected result: Product barcode not recognised.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-07
+    Branch tested: Invalid product structure
+    Input / change: Product = ["Milk", "1.50"]
+    Expected result: Invalid product information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-08
+    Branch tested: Missing required field
+    Input / change: Delete stock field
+    Expected result: Incomplete product information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-09
+    Branch tested: Invalid name
+    Input / change: name = 123
+    Expected result: Invalid product name.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-10
+    Branch tested: Price conversion exception
+    Input / change: unit_price = "abc"
+    Expected result: Invalid product price.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-11
+    Branch tested: Negative price
+    Input / change: unit_price = "-2.00"
+    Expected result: Invalid product price.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-12
+    Branch tested: Invalid stock type
+    Input / change: stock = "20"
+    Expected result: Invalid stock information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-13
+    Branch tested: Invalid maximum
+    Input / change: max_quantity = -1
+    Expected result: Invalid quantity restriction.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-14
+    Branch tested: Invalid availability type
+    Input / change: available = 1
+    Expected result: Invalid availability information.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-15
+    Branch tested: Unavailable product
+    Input / change: available = False
+    Expected result: Product is unavailable.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-16
+    Branch tested: Insufficient stock
+    Input / change: stock = 2; quantity 3
+    Expected result: Insufficient product stock.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-17
+    Branch tested: Maximum exceeded
+    Input / change: Quantity 6
+    Expected result: Maximum quantity exceeded.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    User story: BPP-01
+    Test ID: BT-18
+    Branch tested: Existing product update
+    Input / change: Scan quantities 2, 3, then 1
+    Expected result: First two accepted; one entry, quantity 5. Third rejected: Maximum quantity exceeded.
+    Actual / status: As expected / Pass
+    Evidence: BPP01_BT_02_Successful_Retest.png
+
+    Condition Testing
+    -----------------
+
+    User Story: BPP-01
+    Test ID: CT-01
+    Condition Tested: Non-ASCII barcode
+    Input: 1 2 3 4 5
+    Expected Result: Rejected
+    Actual Result: Rejected
+    Status: Pass
+    Evidence: [Screenshot: image7.png]
+
+    User Story: BPP-01
+    Test ID: CT-02
+    Condition Tested: Alphabetical barcode
+    Input: ABC123
+    Expected Result: Rejected
+    Actual Result: Rejected
+    Status: Pass
+    Evidence: [Screenshot: image7.png]
+
+    User Story: BPP-01
+    Test ID: CT-03
+    Condition Tested: Valid numeric barcode
+    Input: 5001234567890
+    Expected Result: Accepted
+    Actual Result: Accepted
+    Status: Pass
+    Evidence: [Screenshot: image7.png]
+
+    Loop Testing
+    ------------
+
+    User Story: BPP-01
+    Test ID: LT-01
+    Condition Tested: Zero iterations
+    Expected Result: Empty basket returned
+    Actual Result: As expected
+    Status: Pass
+    Evidence: BPP01_LT_01_All_Tests_Passed.png [Screenshot: image8.png]
+
+    User Story: BPP-01
+    Test ID: LT-02
+    Condition Tested: Single iteration
+    Expected Result: One product returned
+    Actual Result: As expected
+    Status: Pass
+    Evidence: BPP01_LT_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: LT-03
+    Condition Tested: Two iterations
+    Expected Result: Two products returned
+    Actual Result: As expected
+    Status: Pass
+    Evidence: BPP01_LT_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: LT-04
+    Condition Tested: Multiple iterations
+    Expected Result: All products returned
+    Actual Result: As expected
+    Status: Pass
+    Evidence: BPP01_LT_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: LT-05
+    Condition Tested: Repeated product scans
+    Expected Result: One basket entry retained
+    Actual Result: As expected
+    Status: Pass
+    Evidence: BPP01_LT_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: LT-06
+    Condition Tested: Data protection
+    Expected Result: Internal data unchanged
+    Actual Result: As expected
+    Status: Pass
+    Evidence: BPP01_LT_01_All_Tests_Passed.png
+
+    Mutation Testing
+    ----------------
+
+    User Story: BPP-01
+    Test ID: MT-00
+    Mutation Tested: Original baseline
+    Expected Result: All tests pass
+    Actual Result: 103 passed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png  [Screenshot: image9.png]
+
+    User Story: BPP-01
+    Test ID: MT-01
+    Mutation Tested: Zero quantity validation
+    Expected Result: Killed
+    Actual Result: Killed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png
+
+    User Story: BPP-01
+    Test ID: MT-02
+    Mutation Tested: Barcode validation
+    Expected Result: Killed
+    Actual Result: Killed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png
+
+    User Story: BPP-01
+    Test ID: MT-03
+    Mutation Tested: Stock limit
+    Expected Result: Killed
+    Actual Result: Killed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png
+
+    User Story: BPP-01
+    Test ID: MT-04
+    Mutation Tested: Maximum quantity
+    Expected Result: Killed
+    Actual Result: Killed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png
+
+    User Story: BPP-01
+    Test ID: MT-05
+    Mutation Tested: Product availability
+    Expected Result: Killed
+    Actual Result: Killed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png
+
+    User Story: BPP-01
+    Test ID: MT-06
+    Mutation Tested: Quantity accumulation
+    Expected Result: Killed
+    Actual Result: Killed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png
+
+    User Story: BPP-01
+    Test ID: MT-07
+    Mutation Tested: Basket data protection
+    Expected Result: Killed
+    Actual Result: Killed
+    Status: Pass
+    Evidence: BPP01_MT_02_Successful_Retest.png
+
+    Symbolic Execution
+    ------------------
+
+    User Story: BPP-01
+    Test ID: SE-01
+    Generated input: q=0, e=0, s=1, m=1
+    Expected Result: Invalid quantity
+    Actual Result: Quantity rejected
+    Status: Pass
+    Evidence: [Screenshot: image10.png] BPP01_SE_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: SE-02
+    Generated input: q=2, e=0, s=1, m=2
+    Expected Result: Insufficient stock
+    Actual Result: Insufficient product stock
+    Status: Pass
+    Evidence: BPP01_SE_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: SE-03
+    Generated input: q=2, e=0, s=2, m=1
+    Expected Result: Maximum exceeded
+    Actual Result: Maximum quantity exceeded
+    Status: Pass
+    Evidence: BPP01_SE_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: SE-04
+    Generated input: q=1, e=0, s=1, m=1
+    Expected Result: Successful addition
+    Actual Result: Basket quantity: 1
+    Status: Pass
+    Evidence: BPP01_SE_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: SE-05
+    Generated input: q=1, e=1, s=2, m=2
+    Expected Result: Successful repeated scan
+    Actual Result: Basket quantity: 2
+    Status: Pass
+    Evidence: BPP01_SE_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: SE-06
+    Generated input: q=1, e=1, s=2, m=1
+    Expected Result: Maximum exceeded
+    Actual Result: Maximum quantity exceeded
+    Status: Pass
+    Evidence: BPP01_SE_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: SE-07
+    Generated input: q=1, e=1, s=1, m=2
+    Expected Result: Insufficient stock
+    Actual Result: Insufficient product stock
+    Status: Pass
+    Evidence: BPP01_SE_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: SE-08
+    Generated input: q=1, e=0, s=1, m=1
+    Expected Result: Successful boundary addition
+    Actual Result: Basket quantity: 1
+    Status: Pass
+    Evidence: BPP01_SE_01_All_Tests_Passed.png
+
+    Concolic Testing
+    ----------------
+
+    User Story: BPP-01
+    Test ID: CON-01
+    Seed quantity: 1
+    Generated quantity: 0
+    Expected Result: Invalid quantity
+    Actual Result: Quantity rejected
+    Status: Pass
+    Evidence: BPP01_CON_01_All_Tests_Passed.png  [Screenshot: image11.png]
+
+    User Story: BPP-01
+    Test ID: CON-02
+    Seed quantity: 1
+    Generated quantity: 6
+    Expected Result: Insufficient stock
+    Actual Result: Insufficient product stock
+    Status: Pass
+    Evidence: BPP01_CON_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: CON-03
+    Seed quantity: 1
+    Generated quantity: 6
+    Expected Result: Maximum exceeded
+    Actual Result: Maximum quantity exceeded
+    Status: Pass
+    Evidence: BPP01_CON_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: CON-04
+    Seed quantity: 0
+    Generated quantity: 1
+    Expected Result: Successful addition
+    Actual Result: Basket quantity: 1
+    Status: Pass
+    Evidence: BPP01_CON_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: CON-05
+    Seed quantity: 1
+    Generated quantity: 4
+    Expected Result: Insufficient stock
+    Actual Result: Insufficient product stock
+    Status: Pass
+    Evidence: BPP01_CON_01_All_Tests_Passed.png
+
+    User Story: BPP-01
+    Test ID: CON-06
+    Seed quantity: 1
+    Generated quantity: 4
+    Expected Result: Maximum exceeded
+    Actual Result: Maximum quantity exceeded
+    Status: Pass
+    Evidence: BPP01_CON_01_All_Tests_Passed.png
+
+    Code Coverage Analysis
+    ----------------------
+
+    Metric: User Story
+    Metric: User Story
+    Result: BPP-01
+
+    Metric: 
+    Metric: 
+    Result: 
+
+    Metric: Source file
+    Metric: Source file
+    Result: source/basket/basket.py
+
+    Metric: Measurement tool
+    Metric: Measurement tool
+    Result: Coverage.py v7.18.0
+
+    Metric: Total statements
+    Metric: Total statements
+    Result: 56
+
+    Metric: Covered statements
+    Metric: Covered statements
+    Result: 56
+
+    Metric: Missing statements
+    Metric: Missing statements
+    Result: 0
+
+    Metric: Excluded statements
+    Metric: Excluded statements
+    Result: 0
+
+    Metric: Total branches
+    Metric: Total branches
+    Result: 30
+
+    Metric: Covered branches
+    Metric: Covered branches
+    Result: 30
+
+    Metric: Partial branches
+    Metric: Partial branches
+    Result: 0
+
+    Metric: Statement coverage
+    Metric: Statement coverage
+    Result: 100%
+
+    Metric: Branch coverage
+    Metric: Branch coverage
+    Result: 100%
+
+    Metric: Overall coverage
+    Metric: 
+    Result: 100%
+
+    Metric: 
+    Metric: 
+    Result: 
+
+    Statement coverage
+
+    Branch coverage
+
+    Overall coverage
+
+    Cyclomatic Complexity Analysis
+    ------------------------------
+
+    User Story: BPP-01
+    Class/Method: Basket.add_product()
+    Complexity: 24
+    Grade: D
+    Risk: High
+    Evidence: BPP01_CC_01_Cyclomatic_Complexity.png  [Screenshot: image12.png]
+
+    User Story: BPP-01
+    Class/Method: Basket
+    Complexity: 8
+    Grade: B
+    Risk: Low
+    Evidence: BPP01_CC_01_Cyclomatic_Complexity.png
+
+    User Story: BPP-01
+    Class/Method: Basket.get_items()
+    Complexity: 2
+    Grade: A
+    Risk: Low
+    Evidence: BPP01_CC_01_Cyclomatic_Complexity.png
+
+    User Story: BPP-01
+    Class/Method: Basket.__init__()
+    Complexity: 1
+    Grade: A
+    Risk: Low
+    Evidence: BPP01_CC_01_Cyclomatic_Complexity.png
+
+    User Story: BPP-01
+    Class/Method: Basket._failure()
+    Complexity: 1
+    Grade: A
+    Risk: Low
+    Evidence: BPP01_CC_01_Cyclomatic_Complexity.png
+
+    Average complexity calculation:
+
+    BPP-02 – Regression Testing
+    ---------------------------
+
+    Basket Modification and Automatic Recalculation | Test evidence record
+
+    User Story: BPP-02
+    Test ID: REG-01
+    Condition Tested: Baseline before BPP-02 implementation
+    Input: Execute all BPP-01 tests
+    Expected Result: All 125 tests pass
+    Actual Result: 125 passed in 0.183 s
+    Status: PASS
+    Evidence: [Screenshot: image13.png]; BPP02_REG_01_Baseline_All_Tests_Passed.png
+
+    User Story: BPP-02
+    Test ID: REG-02
+    Condition Tested: After introducing basket modification methods
+    Input: Execute all BPP-01 tests
+    Expected Result: All 125 tests pass
+    Actual Result: 122 passed; 3 failed in 0.149 s due to duplicated mutation targets
+    Status: FAIL
+    Evidence: BPP02_REG_02_Initial_Regression_Failure.png
+
+    User Story: BPP-02
+    Test ID: REG-03
+    Condition Tested: Retest after mutation mechanism correction
+    Input: Execute eight BPP-01 mutation tests
+    Expected Result: Eight tests pass; seven mutants killed
+    Actual Result: 8 passed in 0.118 s; 7 mutants killed
+    Status: PASS
+    Evidence: BPP02_REG_03_Mutation_Retest_Passed.png
+
+    User Story: BPP-02
+    Test ID: REG-04
+    Condition Tested: Full regression retest
+    Input: Execute all 125 BPP-01 tests
+    Expected Result: All 125 tests pass without failures or errors
+    Actual Result: 125 passed in 0.193 s; no failures or errors
+    Status: PASS
+    Evidence: BPP02_REG_04_All_Regression_Tests_Passed.png
+
+    Regression testing summary
+
+    Metric: Total regression tests
+    Result: 125
+    Metric: Final pass rate
+    Result: 100%
+
+    Metric: Initial failures
+    Result: 3
+    Metric: Total mutants
+    Result: 7
+
+    Metric: Final successful tests
+    Result: 125
+    Metric: Mutants killed
+    Result: 7
+
+    Metric: Final failed tests
+    Result: 0
+    Metric: Mutants survived
+    Result: 0
+
+    Metric: Final execution time
+    Result: 0.193 s
+    Metric: Mutation score
+    Result: 100%
+
+    Defect and corrective action record
+
+    Category: Defect ID
+    Details: BPP02-DEF-01
+
+    Category: Defect description
+    Details: Three mutation tests failed following the introduction of BPP-02 functionality.
+
+    Category: Affected tests
+    Details: MT-01, MT-02 and MT-05
+
+    Category: Root cause
+    Details: The mutation testing mechanism searched the entire Basket class, where validation expressions now occurred multiple times.
+
+    Category: Affected file
+    Details: test_bpp01_mutation.py
+
+    Category: Corrective action
+    Details: Restricted mutation target selection to the relevant add_product() and get_items() methods.
+
+    Category: Verification
+    Details: All eight mutation tests and all 125 regression tests passed.
+
+    Category: Defect status
+    Details: Resolved
+
+    BPP-02 –Equivalence Partitioning
+    --------------------------------
+
+    Black-box testing | Basket modification and automatic recalculation | 21 December 2026
+
+    Final run: 15/15 passed; 0 failures or errors; 0.001 seconds. Initial basket: two Milk (£1.50 each) and two Bread (£1.20 each), subtotal £5.40.
+
+    User Story: BPP-02
+    Test ID: EP-01
+    Condition Tested: Valid quantity increase
+    Input: Update 1001 to 4
+    Expected Result: Accept; quantity 4; £8.40 subtotal
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-02
+    Condition Tested: Valid quantity decrease
+    Input: Update 1001 to 1
+    Expected Result: Accept; quantity 1; £3.90 subtotal
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-03
+    Condition Tested: Zero quantity
+    Input: Update 1001 to 0
+    Expected Result: Reject; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-04
+    Condition Tested: Negative quantity
+    Input: Update 1001 to -2
+    Expected Result: Reject; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-05
+    Condition Tested: Non-integer quantity
+    Input: Update 1001 to 2.5
+    Expected Result: Reject; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-06
+    Condition Tested: Boolean quantity
+    Input: Update 1001 to True
+    Expected Result: Reject; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-07
+    Condition Tested: Missing product
+    Input: Update 9999 to 2
+    Expected Result: Reject; product not in basket; unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-08
+    Condition Tested: Insufficient stock
+    Input: Update 1002 to 6
+    Expected Result: Reject; insufficient stock; unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-09
+    Condition Tested: Maximum exceeded
+    Input: Update 1001 to 6
+    Expected Result: Reject; maximum exceeded; unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-10
+    Condition Tested: Single removal
+    Input: Remove 1001
+    Expected Result: Accept; Milk removed; £2.40 subtotal
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-11
+    Condition Tested: Missing product removal
+    Input: Remove 9999
+    Expected Result: Reject; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-12
+    Condition Tested: Multiple removal
+    Input: Remove [1001, 1002]
+    Expected Result: Accept; empty basket; £0.00 subtotal
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-13
+    Condition Tested: Invalid multiple removal
+    Input: Remove [1001, 9999]
+    Expected Result: Reject; no partial removal
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-14
+    Condition Tested: Duplicate removal
+    Input: Remove [1001, 1001]
+    Expected Result: Reject duplicate; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    User Story: BPP-02
+    Test ID: EP-15
+    Condition Tested: Subtotal recalculation
+    Input: Update 1001 to 3
+    Expected Result: Accept; subtotal £5.40 to £6.90
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: E3
+
+    Test error and retest record
+
+    Stage: Initial run
+    Observed result: 5 passed; 2 errors (EP-05, EP-06)
+    Cause / corrective action: Incorrect calls to remove_products() with barcode and quantity.
+    Evidence: E1
+
+    Stage: Corrected retest
+    Observed result: 7/7 passed
+    Cause / corrective action: Changed both calls to update_quantity().
+    Evidence: E2
+
+    Stage: Final run
+    Observed result: 15/15 passed in 0.001 s
+    Cause / corrective action: All planned equivalence partitioning tests passed.
+    Evidence: E3
+
+    Screenshot evidence
+
+    [Screenshot: image14.png]
+
+    E1 — BPP02_BB_01_EP_Initial_Error.png
+
+    [Screenshot: image15.png]
+
+    E2 — BPP02_BB_01_EP_Error_Corrected.png
+
+    [Screenshot: image16.png]
+
+    E3 — BPP02_BB_01_Equivalence_Partitioning.png
+
+    The initial errors were in the test code. Actual promotional discount recalculation is not verified by this suite. Inputs and expected results follow the planned tests; verify them against the saved test file.
+
+    BPP-02 – Boundary Value Analysis
+    --------------------------------
+
+    Black-box testing | 21 December 2026 | 12/12 passed | 0 failures or errors | 0.001 seconds
+
+    User Story: BPP-02
+    Test ID: BVA-01
+    Condition Tested: Below minimum
+    Input: Milk: 0
+    Expected Result: Reject; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: [Screenshot: image17.png]; BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-02
+    Condition Tested: At minimum
+    Input: Milk: 1
+    Expected Result: Accept; subtotal £3.90
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-03
+    Condition Tested: Above minimum
+    Input: Milk: 2
+    Expected Result: Accept; subtotal £5.40
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-04
+    Condition Tested: Below maximum
+    Input: Milk: 4
+    Expected Result: Accept; subtotal £8.40
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-05
+    Condition Tested: At maximum
+    Input: Milk: 5
+    Expected Result: Accept; subtotal £9.90
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-06
+    Condition Tested: Above maximum
+    Input: Milk: 6
+    Expected Result: Reject; maximum exceeded; unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-07
+    Condition Tested: Below stock
+    Input: Bread: 4
+    Expected Result: Accept; subtotal £7.80
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-08
+    Condition Tested: At stock
+    Input: Bread: 5
+    Expected Result: Accept; subtotal £9.00
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-09
+    Condition Tested: Above stock
+    Input: Bread: 6
+    Expected Result: Reject; insufficient stock; unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-10
+    Condition Tested: Empty removal list
+    Input: []
+    Expected Result: Reject; basket unchanged
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-11
+    Condition Tested: Single removal
+    Input: ["1001"]
+    Expected Result: Accept; subtotal £2.40
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    User Story: BPP-02
+    Test ID: BVA-12
+    Condition Tested: Remove all products
+    Input: ["1001", "1002"]
+    Expected Result: Empty basket; subtotal £0.00; quantity 0
+    Actual Result: Assertions passed
+    Status: PASS
+    Evidence: BPP02_BB_02_Boundary_Value_Analysis.png
+
+    BPP-02 – Category Partition Testing
+    -----------------------------------
+
+    Black-box testing | Basket Modification and Automatic Recalculation
+
+    12/12 passed (100%) • 0 failures • 0 errors • 0.001 seconds
+
+    Fixture: Milk (1001), £1.50, stock 10, maximum 5; Bread (1002), £1.20, stock 5, maximum 10. Initially two of each, unless specified.
+
+    User story: BPP-02
+    Test ID: CP-01
+    Category combination: Existing product, valid quantity
+    Input: Update 1001 to 3
+    Expected result: Accept; quantity 3; subtotal £6.90
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: [Screenshot: image18.png]; BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-02
+    Category combination: Existing product, invalid quantity
+    Input: Update 1001 to −1
+    Expected result: Reject; positive integer required; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-03
+    Category combination: Missing product, valid quantity
+    Input: Update 9999 to 3
+    Expected result: Reject; not in basket; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-04
+    Category combination: Insufficient stock
+    Input: Update 1002 to 7
+    Expected result: Reject; insufficient stock; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-05
+    Category combination: Maximum exceeded
+    Input: Update 1001 to 7
+    Expected result: Reject; maximum exceeded; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-06
+    Category combination: Product unavailable
+    Input: Set 1001 unavailable; update to 3
+    Expected result: Reject; unavailable; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-07
+    Category combination: Valid single removal
+    Input: Remove 1002
+    Expected result: Accept; Milk remains; subtotal £3.00
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-08
+    Category combination: Empty basket, single removal
+    Input: Remove 1001 from empty basket
+    Expected result: Reject; not in basket; remains empty
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-09
+    Category combination: Multiple valid barcodes
+    Input: Remove [1001, 1002]
+    Expected result: Accept; empty basket; subtotal £0.00; quantity 0
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-10
+    Category combination: Mixed validity removal
+    Input: Remove [1002, 9999]
+    Expected result: Reject; not in basket; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-11
+    Category combination: Duplicate barcodes
+    Input: Remove [1002, 1002]
+    Expected result: Reject; duplicate barcode; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    User story: BPP-02
+    Test ID: CP-12
+    Category combination: Empty removal selection
+    Input: Remove []
+    Expected result: Reject; no products selected; unchanged
+    Actual result: Assertions passed (ok)
+    Status: Pass
+    Evidence: BPP02_BB_03_Category_Partition.png
+
+    BPP-02 | Random testing
+    -----------------------
+
+    Sprint 1 • dc459 • 21 December 2026 Observed execution: 8 tests passed, 0 failures, 0 errors, 0.008 seconds.
+
+    User story: BPP-02
+    Test ID: RT-01
+    Condition tested: Valid quantities
+    Input: 1–5
+    Expected result: Quantity updated
+    Actual result: Runner reported OK
+    Status: PASS
+    Evidence: [Screenshot: image19.png]; BPP02_BB_04_ Random_Testing.png
+
+    User story: BPP-02
+    Test ID: RT-02
+    Condition tested: Invalid quantities
+    Input: −100 to 0
+    Expected result: Rejected; basket unchanged
+    Actual result: Runner reported OK
+    Status: PASS
+    Evidence: BPP02_BB_04_ Random_Testing.png
+
+    User story: BPP-02
+    Test ID: RT-03
+    Condition tested: Insufficient stock
+    Input: Bread: 6–10
+    Expected result: Rejected; basket unchanged
+    Actual result: Runner reported OK
+    Status: PASS
+    Evidence: BPP02_BB_04_ Random_Testing.png
+
+    User story: BPP-02
+    Test ID: RT-04
+    Condition tested: Maximum quantity exceeded
+    Input: Milk: 6–10
+    Expected result: Rejected; basket unchanged
+    Actual result: Runner reported OK
+    Status: PASS
+    Evidence: BPP02_BB_04_ Random_Testing.png
+
+    User story: BPP-02
+    Test ID: RT-05
+    Condition tested: Single removal
+    Input: Random product
+    Expected result: Selected product removed; subtotal correct
+    Actual result: Runner reported OK; verify assertions
+    Status: PASS
+    Evidence: BPP02_BB_04_ Random_Testing.png
+
+    User story: BPP-02
+    Test ID: RT-06
+    Condition tested: Multiple removal
+    Input: Random group of 1–2 products
+    Expected result: Selected products removed; subtotal correct
+    Actual result: Runner reported OK; verify assertions
+    Status: PASS
+    Evidence: BPP02_BB_04_ Random_Testing.png
+
+    User story: BPP-02
+    Test ID: RT-07
+    Condition tested: Unknown barcode
+    Input: 2000–9999
+    Expected result: Rejected; basket unchanged
+    Actual result: Runner reported OK; verify assertions
+    Status: PASS
+    Evidence: BPP02_BB_04_ Random_Testing.png
+
+    User story: BPP-02
+    Test ID: RT-08
+    Condition tested: Subtotal recalculation
+    Input: Milk and Bread: 1–5 each
+    Expected result: Correct subtotal and total quantity
+    Actual result: Runner reported OK; verify assertions
+    Status: PASS
+    Evidence: BPP02_BB_04_ Random_Testing.png
