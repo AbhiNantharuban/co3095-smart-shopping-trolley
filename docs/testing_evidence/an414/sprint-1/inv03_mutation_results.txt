@@ -1,0 +1,38 @@
+test_mt00_original_implementation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt00_original_implementation) ... 
+Baseline: 84 tests passed
+ok
+test_mt01_zero_quantity_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt01_zero_quantity_mutation) ... 
+MT-01: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+ok
+test_mt02_capacity_boundary_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt02_capacity_boundary_mutation) ... 
+MT-02: KILLED | Tests: 84 | Failures: 0 | Errors: 19
+ok
+test_mt03_inactive_product_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt03_inactive_product_mutation) ... 
+MT-03: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+ok
+test_mt04_duplicate_delivery_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt04_duplicate_delivery_mutation) ... 
+MT-04: KILLED | Tests: 84 | Failures: 106 | Errors: 0
+ok
+test_mt05_supplier_validation_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt05_supplier_validation_mutation) ... 
+MT-05: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+ok
+test_mt06_batch_validation_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt06_batch_validation_mutation) ... 
+MT-06: KILLED | Tests: 84 | Failures: 110 | Errors: 0
+ok
+test_mt07_expiry_boundary_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt07_expiry_boundary_mutation) ... 
+MT-07: KILLED | Tests: 84 | Failures: 0 | Errors: 3
+ok
+test_mt08_expiry_requirement_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt08_expiry_requirement_mutation) ... 
+MT-08: KILLED | Tests: 84 | Failures: 7 | Errors: 0
+ok
+test_mt09_stock_accumulation_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt09_stock_accumulation_mutation) ... 
+MT-09: KILLED | Tests: 84 | Failures: 909 | Errors: 0
+ok
+test_mt10_delivery_record_mutation (an414.test.whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt10_delivery_record_mutation) ... 
+MT-10: KILLED | Tests: 84 | Failures: 1243 | Errors: 0
+ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.317s
+
+OK
