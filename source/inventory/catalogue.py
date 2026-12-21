@@ -1,9 +1,11 @@
 # catalogue.py
 # INV-01 - Product Registration and Validation
+# INV-02 - Controlled Product Information Updates
 # Abhinajan (an414)
 
 from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation
+from datetime import datetime, timezone
 
 
 @dataclass(frozen = True)
@@ -17,6 +19,16 @@ class Product:
     is_perishable: bool
     expiry_required: bool
     stock: int = 0
+    reserved_stock: int = 0
+    active: bool = True
+
+
+@dataclass(frozen = True)
+class ProductUpdate:
+    # stores the product details before and after an update
+    before: Product
+    after: Product
+    updated_at: datetime
 
 
 class ProductCatalogue:
@@ -36,11 +48,24 @@ class ProductCatalogue:
         "other"
     }
 
-    def __init__(self):
-        # start with an empty catalogue
-        self._products = {}
+    # fields that can be modified through product updates
+    EDITABLE_FIELDS = {
+        "barcode",
+        "name",
+        "category",
+        "price",
+        "max_stock",
+        "is_perishable",
+        "expiry_required",
+        "active"
+    }
 
-    def register_product(
+    def __init__(self):
+        # start with an empty catalogue and update history
+        self._products = {}
+        self._update_history = []
+
+    def _validate_product(
         self,
         barcode,
         name,
@@ -48,9 +73,12 @@ class ProductCatalogue:
         price,
         max_stock,
         is_perishable,
-        expiry_required
+        expiry_required,
+        stock = 0,
+        reserved_stock = 0,
+        active = True
     ):
-        # invalid products are rejected without changing the catalogue
+        # shared validation for product registration and updates
 
         # barcode must contain numbers and have a valid length
         if (
@@ -60,10 +88,6 @@ class ProductCatalogue:
             or len(barcode) not in (8, 12, 13, 14)
         ):
             raise ValueError("Invalid barcode format")
-
-        # barcode must not already exist in the catalogue
-        if barcode in self._products:
-            raise ValueError("Barcode already registered")
 
         # product name cannot be empty
         if not isinstance(name, str) or not name.strip():
@@ -89,6 +113,10 @@ class ProductCatalogue:
         if type(max_stock) is not int or max_stock <= 0:
             raise ValueError("Maximum stock must be a positive integer")
 
+        # maximum capacity cannot be lower than current stock
+        if max_stock < stock:
+            raise ValueError("Capacity cannot be below existing stock")
+
         # check whether the product is perishable
         if type(is_perishable) is not bool:
             raise ValueError("Invalid perishable status")
@@ -102,8 +130,12 @@ class ProductCatalogue:
                 "Perishable products require expiry tracking"
             )
 
-        # all checks passed - create the product with zero stock
-        product = Product(
+        # check whether the product is active
+        if type(active) is not bool:
+            raise ValueError("Invalid active status")
+
+        # create the product after all validation checks pass
+        return Product(
             barcode = barcode,
             name = name.strip(),
             category = category.strip().lower(),
@@ -111,13 +143,129 @@ class ProductCatalogue:
             max_stock = max_stock,
             is_perishable = is_perishable,
             expiry_required = expiry_required,
-            stock = 0
+            stock = stock,
+            reserved_stock = reserved_stock,
+            active = active
         )
 
+    # INV-01 - register a new product
+    def register_product(
+        self,
+        barcode,
+        name,
+        category,
+        price,
+        max_stock,
+        is_perishable,
+        expiry_required
+    ):
+        # validate the product details
+        product = self._validate_product(
+            barcode,
+            name,
+            category,
+            price,
+            max_stock,
+            is_perishable,
+            expiry_required
+        )
+
+        # prevent duplicate barcodes
+        if product.barcode in self._products:
+            raise ValueError("Barcode already registered")
+
         # add the valid product to the catalogue
-        self._products[barcode] = product
+        self._products[product.barcode] = product
 
         return product
+
+    # INV-02 - update an existing product
+    def update_product(self, current_barcode, **changes):
+
+        # check that the product exists
+        if (
+            not isinstance(current_barcode, str)
+            or current_barcode not in self._products
+        ):
+            raise ValueError("Product not found")
+
+        original = self._products[current_barcode]
+
+        # reject empty updates
+        if not changes:
+            raise ValueError("No product updates provided")
+
+        # prevent updates to fields controlled by stock operations
+        if not set(changes).issubset(self.EDITABLE_FIELDS):
+            raise ValueError("Invalid product update field")
+
+        # combine existing details with the requested changes
+        updated = self._validate_product(
+            barcode = changes.get("barcode", original.barcode),
+            name = changes.get("name", original.name),
+            category = changes.get("category", original.category),
+            price = changes.get("price", original.price),
+            max_stock = changes.get("max_stock", original.max_stock),
+            is_perishable = changes.get(
+                "is_perishable", original.is_perishable
+            ),
+            expiry_required = changes.get(
+                "expiry_required", original.expiry_required
+            ),
+            stock = original.stock,
+            reserved_stock = original.reserved_stock,
+            active = changes.get("active", original.active)
+        )
+
+        # check whether the barcode is being changed
+        if updated.barcode != current_barcode:
+
+            # new barcode must not already belong to another product
+            if updated.barcode in self._products:
+                raise ValueError("Barcode already registered")
+
+            # prevent barcode changes while stock is reserved
+            if original.reserved_stock > 0:
+                raise ValueError(
+                    "Cannot change barcode while stock is reserved"
+                )
+
+        # prevent product deactivation while stock is reserved
+        if (
+            original.active
+            and not updated.active
+            and original.reserved_stock > 0
+        ):
+            raise ValueError(
+                "Cannot deactivate product while stock is reserved"
+            )
+
+        # reject updates that do not change any product details
+        if updated == original:
+            raise ValueError("No product information changed")
+
+        # prepare a record of the product update
+        record = ProductUpdate(
+            before = original,
+            after = updated,
+            updated_at = datetime.now(timezone.utc)
+        )
+
+        # all checks passed - save the updated product
+        self._products[updated.barcode] = updated
+
+        # remove the old barcode if it has changed
+        if updated.barcode != current_barcode:
+            del self._products[current_barcode]
+
+        # record the successful update
+        self._update_history.append(record)
+
+        return updated
+
+    def get_update_history(self):
+        # return the recorded product updates
+        return tuple(self._update_history)
 
     def get_product(self, barcode):
         # find and return a product using its barcode
