@@ -1,0 +1,9 @@
+date,observation,ideal_remaining_points,actual_remaining_points,closed_points_that_day,cumulative_closed_points
+2026-12-15,Sprint start (reconstructed baseline),67.00,67,0,0
+2026-12-15,End of day,57.43,67,0,0
+2026-12-16,End of day,47.86,67,0,0
+2026-12-17,End of day,38.29,67,0,0
+2026-12-18,End of day,28.71,67,0,0
+2026-12-19,End of day,19.14,67,0,0
+2026-12-20,End of day,9.57,55,12,12
+2026-12-21,Reported 23:35 GMT result; no further closure assumed,0.00,5,50,62
