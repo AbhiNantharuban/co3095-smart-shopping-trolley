@@ -77,6 +77,89 @@ class TestStockReplenishmentEP(unittest.TestCase):
             self.catalogue.get_product(self.dry_barcode).stock, 20
         )
 
+    def assert_rejected(self, message, **changes):
+        # capture existing products and delivery records
+        before = self.catalogue.get_product(self.barcode)
+        dry_before = self.catalogue.get_product(self.dry_barcode)
+        history = self.catalogue.get_replenishment_history()
+
+        delivery = self.delivery.copy()
+        delivery.update(changes)
+
+        # check that the expected validation error occurs
+        with self.assertRaisesRegex(ValueError, message):
+            self.manager.replenish_stock(**delivery)
+
+        # rejected deliveries must not modify inventory
+        self.assertEqual(
+            self.catalogue.get_product(self.barcode), before
+        )
+
+        self.assertEqual(
+            self.catalogue.get_product(self.dry_barcode), dry_before
+        )
+
+        self.assertEqual(
+            self.catalogue.get_replenishment_history(), history
+        )
+
+    def test_ep03_unknown_product(self):
+        # invalid partition - unregistered barcode
+        self.assert_rejected(
+            "Product not found",
+            barcode = "9999999999999"
+        )
+
+    def test_ep04_invalid_barcode_type(self):
+        # invalid partition - barcode is not a string
+        self.assert_rejected(
+            "Invalid product barcode",
+            barcode = 1234567890123
+        )
+
+    def test_ep05_inactive_product(self):
+        # invalid partition - inactive product
+        self.catalogue.update_product(
+            self.barcode, active = False
+        )
+
+        self.assert_rejected(
+            "Cannot replenish an inactive product"
+        )
+
+    def test_ep06_invalid_quantities(self):
+        # representative values from invalid quantity partitions
+        for quantity in [-10, 0, 2.5, True, "20", None]:
+            with self.subTest(quantity = quantity):
+                self.assert_rejected(
+                    "Quantity must be a positive integer",
+                    quantity = quantity
+                )
+
+    def test_ep07_excessive_quantity(self):
+        # invalid partition - delivery exceeds capacity
+        self.assert_rejected(
+            "Maximum stock capacity exceeded",
+            quantity = 150
+        )
+
+    def test_ep08_invalid_supplier(self):
+        # invalid supplier information
+        for supplier in ["", "   ", None, 123]:
+            with self.subTest(supplier = supplier):
+                self.assert_rejected(
+                    "Invalid supplier information",
+                    supplier = supplier
+                )
+
+    def test_ep09_invalid_delivery_reference(self):
+        # invalid delivery references
+        for reference in ["", "   ", None, 123]:
+            with self.subTest(reference = reference):
+                self.assert_rejected(
+                    "Invalid delivery reference",
+                    delivery_reference = reference
+                )
 
 if __name__ == "__main__":
     unittest.main()
