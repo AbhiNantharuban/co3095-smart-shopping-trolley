@@ -1,0 +1,9 @@
+test_duplicate_barcode_path (an414.test.whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_duplicate_barcode_path) ... ok
+test_minimum_capacity_path (an414.test.whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_minimum_capacity_path) ... ok
+test_negated_path_conditions (an414.test.whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_negated_path_conditions) ... ok
+test_non_perishable_path (an414.test.whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_non_perishable_path) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
