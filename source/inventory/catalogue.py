@@ -1,9 +1,10 @@
 # catalogue.py
 # INV-01 - Product Registration and Validation
 # INV-02 - Controlled Product Information Updates
+# INV-03 - Stock Replenishment Support
 # Abhinajan (an414)
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from decimal import Decimal, InvalidOperation
 from datetime import datetime, timezone
 
@@ -61,9 +62,10 @@ class ProductCatalogue:
     }
 
     def __init__(self):
-        # start with an empty catalogue and update history
+        # initialise the catalogue and operation histories
         self._products = {}
         self._update_history = []
+        self._delivery_records = {}
 
     def _validate_product(
         self,
@@ -78,7 +80,7 @@ class ProductCatalogue:
         reserved_stock = 0,
         active = True
     ):
-        # shared validation for product registration and updates
+        # shared validation for registration and product updates
 
         # barcode must contain numbers and have a valid length
         if (
@@ -266,6 +268,33 @@ class ProductCatalogue:
     def get_update_history(self):
         # return the recorded product updates
         return tuple(self._update_history)
+
+    # INV-03 - check for duplicate deliveries
+    def has_delivery_reference(self, delivery_reference):
+        # check whether the delivery has already been processed
+        return delivery_reference in self._delivery_records
+
+    # INV-03 - record a successful stock replenishment
+    def _record_replenishment(self, record):
+        # retrieve the existing product
+        product = self.get_product(record.barcode)
+
+        # create an updated product with the new stock level
+        # all delivery validation is handled in stock.py
+        updated = replace(
+            product,
+            stock = record.stock_after
+        )
+
+        # save the updated product in the catalogue
+        self._products[record.barcode] = updated
+
+        # store the delivery using its unique reference
+        self._delivery_records[record.delivery_reference] = record
+
+    def get_replenishment_history(self):
+        # return all successful stock replenishment records
+        return tuple(self._delivery_records.values())
 
     def get_product(self, barcode):
         # find and return a product using its barcode
