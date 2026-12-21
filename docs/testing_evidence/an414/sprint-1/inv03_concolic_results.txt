@@ -1,0 +1,9 @@
+test_concolic_capacity_boundary (an414.test.whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_capacity_boundary) ... ok
+test_concolic_inactive_product (an414.test.whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_inactive_product) ... ok
+test_concolic_optional_expiry (an414.test.whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_optional_expiry) ... ok
+test_concolic_path_exploration (an414.test.whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_path_exploration) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK

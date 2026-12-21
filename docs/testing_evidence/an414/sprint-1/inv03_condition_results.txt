@@ -1,0 +1,14 @@
+test_ct01_quantity_conditions (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct01_quantity_conditions) ... ok
+test_ct02_supplier_conditions (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct02_supplier_conditions) ... ok
+test_ct03_delivery_reference_conditions (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct03_delivery_reference_conditions) ... ok
+test_ct04_batch_identifier_conditions (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct04_batch_identifier_conditions) ... ok
+test_ct05_expiry_requirement_conditions (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct05_expiry_requirement_conditions) ... ok
+test_ct06_barcode_and_active_conditions (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct06_barcode_and_active_conditions) ... ok
+test_ct07_capacity_condition (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct07_capacity_condition) ... ok
+test_ct08_duplicate_reference_condition (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct08_duplicate_reference_condition) ... ok
+test_ct09_expiry_date_conditions (an414.test.whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct09_expiry_date_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.010s
+
+OK

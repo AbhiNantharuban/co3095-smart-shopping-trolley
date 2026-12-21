@@ -1,0 +1,22 @@
+source/inventory/catalogue.py
+    M 70:4 ProductCatalogue._validate_product - C (20)
+    M 185:4 ProductCatalogue.update_product - C (13)
+    C 35:0 ProductCatalogue - A (5)
+    M 154:4 ProductCatalogue.register_product - A (2)
+    C 13:0 Product - A (1)
+    C 28:0 ProductUpdate - A (1)
+    M 64:4 ProductCatalogue.__init__ - A (1)
+    M 268:4 ProductCatalogue.get_update_history - A (1)
+    M 273:4 ProductCatalogue.has_delivery_reference - A (1)
+    M 278:4 ProductCatalogue._record_replenishment - A (1)
+    M 295:4 ProductCatalogue.get_replenishment_history - A (1)
+    M 299:4 ProductCatalogue.get_product - A (1)
+    M 303:4 ProductCatalogue.__len__ - A (1)
+source/inventory/stock.py
+    M 30:4 StockManager.replenish_stock - C (20)
+    C 24:0 StockManager - C (12)
+    C 11:0 StockReplenishment - A (1)
+    M 26:4 StockManager.__init__ - A (1)
+
+17 blocks (classes, functions, methods) analyzed.
+Average complexity: A (4.882352941176471)

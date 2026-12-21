@@ -1,0 +1,12 @@
+test_rt01_random_valid_deliveries (test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt01_random_valid_deliveries) ... ok
+test_rt02_random_invalid_quantities (test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt02_random_invalid_quantities) ... ok
+test_rt03_random_capacity_violations (test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt03_random_capacity_violations) ... ok
+test_rt04_random_expired_batches (test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt04_random_expired_batches) ... ok
+test_rt05_random_invalid_batch_identifiers (test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt05_random_invalid_batch_identifiers) ... ok
+test_rt06_random_repeated_deliveries (test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt06_random_repeated_deliveries) ... ok
+test_rt07_random_duplicate_deliveries (test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt07_random_duplicate_deliveries) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.038s
+
+OK
