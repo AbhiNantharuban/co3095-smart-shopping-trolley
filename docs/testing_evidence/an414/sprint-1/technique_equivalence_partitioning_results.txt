@@ -1,0 +1,37 @@
+test_duplicate_barcode (test_product_registration.TestProductRegistration.test_duplicate_barcode) ... ok
+test_invalid_product_details (test_product_registration.TestProductRegistration.test_invalid_product_details) ... ok
+test_non_perishable_product (test_product_registration.TestProductRegistration.test_non_perishable_product) ... ok
+test_valid_product (test_product_registration.TestProductRegistration.test_valid_product) ... ok
+test_duplicate_barcode (test_product_updates.TestProductUpdates.test_duplicate_barcode) ... ok
+test_empty_update (test_product_updates.TestProductUpdates.test_empty_update) ... ok
+test_invalid_product_information (test_product_updates.TestProductUpdates.test_invalid_product_information) ... ok
+test_invalid_update_fields (test_product_updates.TestProductUpdates.test_invalid_update_fields) ... ok
+test_product_not_found (test_product_updates.TestProductUpdates.test_product_not_found) ... ok
+test_unchanged_information (test_product_updates.TestProductUpdates.test_unchanged_information) ... ok
+test_update_history (test_product_updates.TestProductUpdates.test_update_history) ... ok
+test_valid_barcode_change (test_product_updates.TestProductUpdates.test_valid_barcode_change) ... ok
+test_valid_deactivation (test_product_updates.TestProductUpdates.test_valid_deactivation) ... ok
+test_valid_update (test_product_updates.TestProductUpdates.test_valid_update) ... ok
+test_ep01_valid_perishable_delivery (test_stock_replenishment.TestStockReplenishmentEP.test_ep01_valid_perishable_delivery) ... ok
+test_ep02_valid_non_perishable_delivery (test_stock_replenishment.TestStockReplenishmentEP.test_ep02_valid_non_perishable_delivery) ... ok
+test_ep03_unknown_product (test_stock_replenishment.TestStockReplenishmentEP.test_ep03_unknown_product) ... ok
+test_ep04_invalid_barcode_type (test_stock_replenishment.TestStockReplenishmentEP.test_ep04_invalid_barcode_type) ... ok
+test_ep05_inactive_product (test_stock_replenishment.TestStockReplenishmentEP.test_ep05_inactive_product) ... ok
+test_ep06_invalid_quantities (test_stock_replenishment.TestStockReplenishmentEP.test_ep06_invalid_quantities) ... ok
+test_ep07_excessive_quantity (test_stock_replenishment.TestStockReplenishmentEP.test_ep07_excessive_quantity) ... ok
+test_ep08_invalid_supplier (test_stock_replenishment.TestStockReplenishmentEP.test_ep08_invalid_supplier) ... ok
+test_ep09_invalid_delivery_reference (test_stock_replenishment.TestStockReplenishmentEP.test_ep09_invalid_delivery_reference) ... ok
+test_ep10_duplicate_delivery (test_stock_replenishment.TestStockReplenishmentEP.test_ep10_duplicate_delivery) ... ok
+test_ep11_duplicate_reference_different_product (test_stock_replenishment.TestStockReplenishmentEP.test_ep11_duplicate_reference_different_product) ... ok
+test_ep12_invalid_batch_identifier (test_stock_replenishment.TestStockReplenishmentEP.test_ep12_invalid_batch_identifier) ... ok
+test_ep13_missing_perishable_expiry (test_stock_replenishment.TestStockReplenishmentEP.test_ep13_missing_perishable_expiry) ... ok
+test_ep14_missing_required_expiry (test_stock_replenishment.TestStockReplenishmentEP.test_ep14_missing_required_expiry) ... ok
+test_ep15_invalid_expiry_type (test_stock_replenishment.TestStockReplenishmentEP.test_ep15_invalid_expiry_type) ... ok
+test_ep16_expired_batch (test_stock_replenishment.TestStockReplenishmentEP.test_ep16_expired_batch) ... ok
+test_ep17_multiple_successful_deliveries (test_stock_replenishment.TestStockReplenishmentEP.test_ep17_multiple_successful_deliveries) ... ok
+test_ep18_optional_expiry_date (test_stock_replenishment.TestStockReplenishmentEP.test_ep18_optional_expiry_date) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.011s
+
+OK

@@ -1,0 +1,8 @@
+Name                                 Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------
+source/inventory/__init__.py             0      0      0      0   100%
+source/inventory/catalogue.py           98      3     40      3    96%   120, 231, 241
+source/inventory/stock.py               51      0     26      0   100%
+source/inventory/stock_analysis.py       0      0      0      0   100%
+--------------------------------------------------------------------------------
+TOTAL                                  149      3     66      3    97%

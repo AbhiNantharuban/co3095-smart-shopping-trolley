@@ -1,0 +1,9 @@
+test_concolic_capacity_boundary (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_capacity_boundary) ... ok
+test_concolic_inactive_product (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_inactive_product) ... ok
+test_concolic_optional_expiry (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_optional_expiry) ... ok
+test_concolic_path_exploration (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_path_exploration) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK
