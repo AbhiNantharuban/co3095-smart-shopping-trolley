@@ -1,0 +1,9 @@
+test_concolic_capacity_boundary (an414.test.whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_capacity_boundary) ... ok
+test_concolic_duplicate_barcode (an414.test.whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_duplicate_barcode) ... ok
+test_concolic_reserved_stock (an414.test.whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_reserved_stock) ... ok
+test_concolic_validation_paths (an414.test.whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_validation_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
