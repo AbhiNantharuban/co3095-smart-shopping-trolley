@@ -161,5 +161,107 @@ class TestStockReplenishmentEP(unittest.TestCase):
                     delivery_reference = reference
                 )
 
+    def test_ep10_duplicate_delivery(self):
+        # reject a delivery that has already been processed
+        self.manager.replenish_stock(**self.delivery)
+
+        self.assert_rejected(
+            "Duplicate delivery reference"
+        )
+
+    def test_ep11_duplicate_reference_different_product(self):
+        # delivery references must be unique across the catalogue
+        self.manager.replenish_stock(**self.delivery)
+
+        # a second stock manager must use the same delivery history
+        self.manager = StockManager(self.catalogue)
+
+        self.assert_rejected(
+            "Duplicate delivery reference",
+            barcode = self.dry_barcode,
+            delivery_reference = " DEL-001 ",
+            expiry_date = None
+        )
+
+    def test_ep12_invalid_batch_identifier(self):
+        # representative values from invalid batch partitions
+        for batch in ["", "   ", None, 123, "BATCH@001"]:
+            with self.subTest(batch = batch):
+                self.assert_rejected(
+                    "Invalid batch identifier",
+                    batch_id = batch
+                )
+
+    def test_ep13_missing_perishable_expiry(self):
+        # perishable products require an expiry date
+        self.assert_rejected(
+            "Expiry date is required",
+            expiry_date = None
+        )
+
+    def test_ep14_missing_required_expiry(self):
+        # non-perishable products can also require expiry tracking
+        self.catalogue.update_product(
+            self.dry_barcode, expiry_required = True
+        )
+
+        self.assert_rejected(
+            "Expiry date is required",
+            barcode = self.dry_barcode,
+            expiry_date = None
+        )
+
+    def test_ep15_invalid_expiry_type(self):
+        # reject expiry dates supplied in an invalid format
+        self.assert_rejected(
+            "Invalid expiry date",
+            expiry_date = "2027-01-01"
+        )
+
+    def test_ep16_expired_batch(self):
+        # reject batches that have already expired
+        self.assert_rejected(
+            "Product batch has expired",
+            expiry_date = date.today() - timedelta(days = 1)
+        )
+
+    def test_ep17_multiple_successful_deliveries(self):
+        # consecutive deliveries must increase stock correctly
+        first = self.manager.replenish_stock(**self.delivery)
+
+        self.delivery["delivery_reference"] = "DEL-002"
+        self.delivery["batch_id"] = "BATCH-002"
+        self.delivery["quantity"] = 30
+
+        second = self.manager.replenish_stock(**self.delivery)
+
+        self.assertEqual(second.stock_before, 20)
+        self.assertEqual(second.stock_after, 50)
+        self.assertEqual(second.quantity, 30)
+        self.assertEqual(second.supplier, "Test Supplier")
+        self.assertEqual(second.delivery_reference, "DEL-002")
+        self.assertEqual(second.batch_id, "BATCH-002")
+        self.assertIsNotNone(second.received_at)
+
+        self.assertEqual(
+            self.catalogue.get_product(self.barcode).stock, 50
+        )
+
+        self.assertEqual(
+            self.catalogue.get_replenishment_history(),
+            (first, second)
+        )
+
+    def test_ep18_optional_expiry_date(self):
+        # a non-perishable product may have an optional expiry date
+        self.delivery["barcode"] = self.dry_barcode
+
+        record = self.manager.replenish_stock(**self.delivery)
+
+        self.assertEqual(
+            record.expiry_date, self.delivery["expiry_date"]
+        )
+        self.assertEqual(record.stock_after, 20)
+
 if __name__ == "__main__":
     unittest.main()
