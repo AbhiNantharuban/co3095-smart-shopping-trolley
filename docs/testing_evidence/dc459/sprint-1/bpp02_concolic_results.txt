@@ -1,0 +1,13 @@
+test_cc01_initial_concrete_execution (dc459.test.whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc01_initial_concrete_execution)
+CC-01: Valid concrete execution updating Milk quantity to 3. ... ok
+test_cc02_update_quantity_negated_paths (dc459.test.whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc02_update_quantity_negated_paths)
+CC-02: Explore negated constraints derived from the concrete run. ... ok
+test_cc03_update_quantity_exact_boundaries (dc459.test.whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc03_update_quantity_exact_boundaries)
+CC-03: Boundary paths Q == stock (4) and Q == max_quantity (5). ... ok
+test_cc04_catalogue_and_removal_negated_paths (dc459.test.whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc04_catalogue_and_removal_negated_paths)
+CC-04: Negated catalogue and removal constraints. ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
