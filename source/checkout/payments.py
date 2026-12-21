@@ -65,3 +65,76 @@ def validate_card(card_number, expiry, cvv, name, amount, current_month, current
     result["valid"] = True
     result["message"] = "Card is valid"
     return result
+
+
+# CHK-03 - Payment method selection
+# Written by Hemanth (hdpc1)
+
+
+def process_payment(method, amount, card=None, gift_code=None, gift_cards=None,
+                    current_month=12, current_year=26):
+    # lets the shopper pay by card, contactless or gift card
+    # card is a dictionary: {"number", "expiry", "cvv", "name"}
+    # gift_cards is a dictionary of codes: {"GC1": {"balance": 50.0, "expiry": "12/27"}}
+    # returns success, message and the gift card balance left (if used)
+
+    result = {"success": False, "message": "", "remaining_balance": None}
+
+    # check 1 - amount has to be more than 0
+    if amount <= 0:
+        result["message"] = "Payment amount must be greater than 0"
+        return result
+
+    # check 2 - only these 3 methods are allowed
+    if method != "card" and method != "contactless" and method != "gift card":
+        result["message"] = "Payment method not supported"
+        return result
+
+    # contactless - limit is 100 pounds
+    if method == "contactless":
+        if amount > 100:
+            result["message"] = "Contactless limit is £100"
+            return result
+        result["success"] = True
+        result["message"] = "Contactless payment accepted"
+        return result
+
+    # card - must pass the card checks from CHK-02
+    if method == "card":
+        if card is None:
+            result["message"] = "Card details are required"
+            return result
+        check = validate_card(card["number"], card["expiry"], card["cvv"], card["name"],
+                              amount, current_month, current_year)
+        if not check["valid"]:
+            result["message"] = check["message"]
+            return result
+        result["success"] = True
+        result["message"] = "Card payment accepted"
+        return result
+
+    # gift card - must exist
+    if gift_cards is None or gift_code not in gift_cards:
+        result["message"] = "Gift card not found"
+        return result
+
+    gift = gift_cards[gift_code]
+    month = int(gift["expiry"][0:2])
+    year = int(gift["expiry"][3:5])
+
+    # gift card cant be expired
+    if year < current_year or (year == current_year and month < current_month):
+        result["message"] = "Gift card has expired"
+        return result
+
+    # gift card needs enough money on it
+    if gift["balance"] < amount:
+        result["message"] = "Not enough gift card balance"
+        return result
+
+    # take the money off the gift card
+    gift["balance"] = round(gift["balance"] - amount, 2)
+    result["success"] = True
+    result["message"] = "Gift card payment accepted"
+    result["remaining_balance"] = gift["balance"]
+    return result
