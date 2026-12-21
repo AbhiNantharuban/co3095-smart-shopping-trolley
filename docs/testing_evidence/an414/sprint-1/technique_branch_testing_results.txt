@@ -1,3 +1,8 @@
+test_barcode_branches (test_product_registration_branches.TestProductRegistrationBranches.test_barcode_branches) ... ok
+test_duplicate_barcode_branches (test_product_registration_branches.TestProductRegistrationBranches.test_duplicate_barcode_branches) ... ok
+test_expiry_branches (test_product_registration_branches.TestProductRegistrationBranches.test_expiry_branches) ... ok
+test_name_and_category_branches (test_product_registration_branches.TestProductRegistrationBranches.test_name_and_category_branches) ... ok
+test_price_and_capacity_branches (test_product_registration_branches.TestProductRegistrationBranches.test_price_and_capacity_branches) ... ok
 test_barcode_change_with_reserved_stock (test_product_update_branches.TestProductUpdateBranches.test_barcode_change_with_reserved_stock) ... ok
 test_barcode_change_without_reserved_stock (test_product_update_branches.TestProductUpdateBranches.test_barcode_change_without_reserved_stock) ... ok
 test_capacity_above_stock (test_product_update_branches.TestProductUpdateBranches.test_capacity_above_stock) ... ok
@@ -21,6 +26,6 @@ test_br12_expiry_type_branches (test_stock_replenishment_branches.TestStockReple
 test_br13_expired_date_branches (test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br13_expired_date_branches) ... ok
 
 ----------------------------------------------------------------------
-Ran 21 tests in 0.013s
+Ran 26 tests in 0.013s
 
 OK

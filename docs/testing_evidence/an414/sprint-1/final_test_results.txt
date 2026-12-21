@@ -16,6 +16,10 @@ test_bva15_above_minimum_capacity (blackbox.boundary_value_analysis.test_product
 test_bva16_empty_name (blackbox.boundary_value_analysis.test_product_registration_bva.TestProductRegistrationBVA.test_bva16_empty_name) ... ok
 test_bva17_single_character_name (blackbox.boundary_value_analysis.test_product_registration_bva.TestProductRegistrationBVA.test_bva17_single_character_name) ... ok
 test_bva18_two_character_name (blackbox.boundary_value_analysis.test_product_registration_bva.TestProductRegistrationBVA.test_bva18_two_character_name) ... ok
+test_barcode_length_boundaries (blackbox.boundary_value_analysis.test_product_updates_bva.TestProductUpdatesBVA.test_barcode_length_boundaries) ... ok
+test_capacity_boundaries (blackbox.boundary_value_analysis.test_product_updates_bva.TestProductUpdatesBVA.test_capacity_boundaries) ... ok
+test_name_length_boundaries (blackbox.boundary_value_analysis.test_product_updates_bva.TestProductUpdatesBVA.test_name_length_boundaries) ... ok
+test_price_boundaries (blackbox.boundary_value_analysis.test_product_updates_bva.TestProductUpdatesBVA.test_price_boundaries) ... ok
 test_bva01_negative_quantity (blackbox.boundary_value_analysis.test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva01_negative_quantity) ... ok
 test_bva02_below_minimum_quantity (blackbox.boundary_value_analysis.test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva02_below_minimum_quantity) ... ok
 test_bva03_minimum_quantity (blackbox.boundary_value_analysis.test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva03_minimum_quantity) ... ok
@@ -29,6 +33,12 @@ test_bva10_expiry_tomorrow (blackbox.boundary_value_analysis.test_stock_replenis
 test_bva11_empty_batch_identifier (blackbox.boundary_value_analysis.test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva11_empty_batch_identifier) ... ok
 test_bva12_minimum_batch_identifier (blackbox.boundary_value_analysis.test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva12_minimum_batch_identifier) ... ok
 test_bva13_above_minimum_batch_identifier (blackbox.boundary_value_analysis.test_stock_replenishment_bva.TestStockReplenishmentBVA.test_bva13_above_minimum_batch_identifier) ... ok
+test_duplicate_barcode_combination (blackbox.category_partition.test_product_registration_cp.TestProductRegistrationCP.test_duplicate_barcode_combination) ... ok
+test_invalid_combinations (blackbox.category_partition.test_product_registration_cp.TestProductRegistrationCP.test_invalid_combinations) ... ok
+test_valid_combinations (blackbox.category_partition.test_product_registration_cp.TestProductRegistrationCP.test_valid_combinations) ... ok
+test_duplicate_barcode_combination (blackbox.category_partition.test_product_updates_cp.TestProductUpdatesCP.test_duplicate_barcode_combination) ... ok
+test_invalid_combinations (blackbox.category_partition.test_product_updates_cp.TestProductUpdatesCP.test_invalid_combinations) ... ok
+test_valid_combinations (blackbox.category_partition.test_product_updates_cp.TestProductUpdatesCP.test_valid_combinations) ... ok
 test_cp01_active_perishable_valid_delivery (blackbox.category_partition.test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp01_active_perishable_valid_delivery) ... ok
 test_cp02_non_perishable_no_expiry (blackbox.category_partition.test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp02_non_perishable_no_expiry) ... ok
 test_cp03_tracked_product_missing_expiry (blackbox.category_partition.test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp03_tracked_product_missing_expiry) ... ok
@@ -72,6 +82,10 @@ test_ep15_invalid_expiry_type (blackbox.equivalence_partitioning.test_stock_repl
 test_ep16_expired_batch (blackbox.equivalence_partitioning.test_stock_replenishment.TestStockReplenishmentEP.test_ep16_expired_batch) ... ok
 test_ep17_multiple_successful_deliveries (blackbox.equivalence_partitioning.test_stock_replenishment.TestStockReplenishmentEP.test_ep17_multiple_successful_deliveries) ... ok
 test_ep18_optional_expiry_date (blackbox.equivalence_partitioning.test_stock_replenishment.TestStockReplenishmentEP.test_ep18_optional_expiry_date) ... ok
+test_random_invalid_products (blackbox.random_testing.test_product_registration_random.TestProductRegistrationRandom.test_random_invalid_products) ... ok
+test_random_valid_products (blackbox.random_testing.test_product_registration_random.TestProductRegistrationRandom.test_random_valid_products) ... ok
+test_random_invalid_updates (blackbox.random_testing.test_product_updates_random.TestProductUpdatesRandom.test_random_invalid_updates) ... ok
+test_random_valid_updates (blackbox.random_testing.test_product_updates_random.TestProductUpdatesRandom.test_random_valid_updates) ... ok
 test_rt01_random_valid_deliveries (blackbox.random_testing.test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt01_random_valid_deliveries) ... ok
 test_rt02_random_invalid_quantities (blackbox.random_testing.test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt02_random_invalid_quantities) ... ok
 test_rt03_random_capacity_violations (blackbox.random_testing.test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt03_random_capacity_violations) ... ok
@@ -79,6 +93,11 @@ test_rt04_random_expired_batches (blackbox.random_testing.test_stock_replenishme
 test_rt05_random_invalid_batch_identifiers (blackbox.random_testing.test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt05_random_invalid_batch_identifiers) ... ok
 test_rt06_random_repeated_deliveries (blackbox.random_testing.test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt06_random_repeated_deliveries) ... ok
 test_rt07_random_duplicate_deliveries (blackbox.random_testing.test_stock_replenishment_random.TestStockReplenishmentRandom.test_rt07_random_duplicate_deliveries) ... ok
+test_barcode_branches (whitebox.branch_testing.test_product_registration_branches.TestProductRegistrationBranches.test_barcode_branches) ... ok
+test_duplicate_barcode_branches (whitebox.branch_testing.test_product_registration_branches.TestProductRegistrationBranches.test_duplicate_barcode_branches) ... ok
+test_expiry_branches (whitebox.branch_testing.test_product_registration_branches.TestProductRegistrationBranches.test_expiry_branches) ... ok
+test_name_and_category_branches (whitebox.branch_testing.test_product_registration_branches.TestProductRegistrationBranches.test_name_and_category_branches) ... ok
+test_price_and_capacity_branches (whitebox.branch_testing.test_product_registration_branches.TestProductRegistrationBranches.test_price_and_capacity_branches) ... ok
 test_barcode_change_with_reserved_stock (whitebox.branch_testing.test_product_update_branches.TestProductUpdateBranches.test_barcode_change_with_reserved_stock) ... ok
 test_barcode_change_without_reserved_stock (whitebox.branch_testing.test_product_update_branches.TestProductUpdateBranches.test_barcode_change_without_reserved_stock) ... ok
 test_capacity_above_stock (whitebox.branch_testing.test_product_update_branches.TestProductUpdateBranches.test_capacity_above_stock) ... ok
@@ -100,10 +119,26 @@ test_br10_required_expiry_branches (whitebox.branch_testing.test_stock_replenish
 test_br11_optional_expiry_branches (whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br11_optional_expiry_branches) ... ok
 test_br12_expiry_type_branches (whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br12_expiry_type_branches) ... ok
 test_br13_expired_date_branches (whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br13_expired_date_branches) ... ok
+test_duplicate_barcode_path (whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_duplicate_barcode_path) ... ok
+test_minimum_capacity_path (whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_minimum_capacity_path) ... ok
+test_negated_path_conditions (whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_negated_path_conditions) ... ok
+test_non_perishable_path (whitebox.concolic_testing.test_product_registration_concolic.TestProductRegistrationConcolic.test_non_perishable_path) ... ok
+test_concolic_capacity_boundary (whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_capacity_boundary) ... ok
+test_concolic_duplicate_barcode (whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_duplicate_barcode) ... ok
+test_concolic_reserved_stock (whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_reserved_stock) ... ok
+test_concolic_validation_paths (whitebox.concolic_testing.test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_validation_paths) ... ok
 test_concolic_capacity_boundary (whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_capacity_boundary) ... ok
 test_concolic_inactive_product (whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_inactive_product) ... ok
 test_concolic_optional_expiry (whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_optional_expiry) ... ok
 test_concolic_path_exploration (whitebox.concolic_testing.test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_path_exploration) ... ok
+test_barcode_conditions (whitebox.condition_testing.test_product_registration_conditions.TestProductRegistrationConditions.test_barcode_conditions) ... ok
+test_capacity_conditions (whitebox.condition_testing.test_product_registration_conditions.TestProductRegistrationConditions.test_capacity_conditions) ... ok
+test_expiry_conditions (whitebox.condition_testing.test_product_registration_conditions.TestProductRegistrationConditions.test_expiry_conditions) ... ok
+test_name_and_category_conditions (whitebox.condition_testing.test_product_registration_conditions.TestProductRegistrationConditions.test_name_and_category_conditions) ... ok
+test_price_conditions (whitebox.condition_testing.test_product_registration_conditions.TestProductRegistrationConditions.test_price_conditions) ... ok
+test_barcode_change_conditions (whitebox.condition_testing.test_product_updates_conditions.TestProductUpdatesConditions.test_barcode_change_conditions) ... ok
+test_deactivation_conditions (whitebox.condition_testing.test_product_updates_conditions.TestProductUpdatesConditions.test_deactivation_conditions) ... ok
+test_product_existence_conditions (whitebox.condition_testing.test_product_updates_conditions.TestProductUpdatesConditions.test_product_existence_conditions) ... ok
 test_ct01_quantity_conditions (whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct01_quantity_conditions) ... ok
 test_ct02_supplier_conditions (whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct02_supplier_conditions) ... ok
 test_ct03_delivery_reference_conditions (whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct03_delivery_reference_conditions) ... ok
@@ -113,7 +148,51 @@ test_ct06_barcode_and_active_conditions (whitebox.condition_testing.test_stock_r
 test_ct07_capacity_condition (whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct07_capacity_condition) ... ok
 test_ct08_duplicate_reference_condition (whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct08_duplicate_reference_condition) ... ok
 test_ct09_expiry_date_conditions (whitebox.condition_testing.test_stock_replenishment_conditions.TestStockReplenishmentConditions.test_ct09_expiry_date_conditions) ... ok
+test_original_implementation (whitebox.mutation_testing.test_product_registration_mutation.TestProductRegistrationMutation.test_original_implementation) ... ok
+test_selected_mutants (whitebox.mutation_testing.test_product_registration_mutation.TestProductRegistrationMutation.test_selected_mutants) ... ok
+test_original_implementation (whitebox.mutation_testing.test_product_updates_mutation.TestProductUpdatesMutation.test_original_implementation) ... ok
+test_selected_mutants (whitebox.mutation_testing.test_product_updates_mutation.TestProductUpdatesMutation.test_selected_mutants) ... ok
 test_mt00_original_implementation (whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt00_original_implementation) ... 
+Baseline: 48 tests
+
+MT01: KILLED | Tests: 48 | Failures: 15 | Errors: 0
+
+MT02: KILLED | Tests: 48 | Failures: 26 | Errors: 0
+
+MT03: KILLED | Tests: 48 | Failures: 25 | Errors: 0
+
+MT04: KILLED | Tests: 48 | Failures: 10 | Errors: 0
+
+MT05: KILLED | Tests: 48 | Failures: 14 | Errors: 0
+
+MT06: KILLED | Tests: 48 | Failures: 8 | Errors: 0
+
+MT07: KILLED | Tests: 48 | Failures: 6 | Errors: 0
+
+MT08: KILLED | Tests: 48 | Failures: 29 | Errors: 0
+
+Baseline: 42 tests
+
+MT01: KILLED | Tests: 42 | Failures: 2 | Errors: 0
+
+MT02: KILLED | Tests: 42 | Failures: 3 | Errors: 0
+
+MT03: KILLED | Tests: 42 | Failures: 0 | Errors: 5
+
+MT04: KILLED | Tests: 42 | Failures: 7 | Errors: 1
+
+MT05: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT06: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT07: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT08: KILLED | Tests: 42 | Failures: 2 | Errors: 8
+
+MT09: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT10: KILLED | Tests: 42 | Failures: 8 | Errors: 0
+
 Baseline: 84 tests passed
 ok
 test_mt01_zero_quantity_mutation (whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt01_zero_quantity_mutation) ... 
@@ -146,6 +225,12 @@ ok
 test_mt10_delivery_record_mutation (whitebox.mutation_testing.test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt10_delivery_record_mutation) ... 
 MT-10: KILLED | Tests: 84 | Failures: 1243 | Errors: 0
 ok
+test_duplicate_statement (whitebox.statement_testing.test_product_registration_statement.TestProductRegistrationStatement.test_duplicate_statement) ... ok
+test_successful_statements (whitebox.statement_testing.test_product_registration_statement.TestProductRegistrationStatement.test_successful_statements) ... ok
+test_validation_statements (whitebox.statement_testing.test_product_registration_statement.TestProductRegistrationStatement.test_validation_statements) ... ok
+test_rejected_update_statements (whitebox.statement_testing.test_product_updates_statement.TestProductUpdatesStatement.test_rejected_update_statements) ... ok
+test_reserved_stock_statements (whitebox.statement_testing.test_product_updates_statement.TestProductUpdatesStatement.test_reserved_stock_statements) ... ok
+test_successful_update_statements (whitebox.statement_testing.test_product_updates_statement.TestProductUpdatesStatement.test_successful_update_statements) ... ok
 test_st01_successful_execution (whitebox.statement_testing.test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st01_successful_execution) ... ok
 test_st02_invalid_barcode_statement (whitebox.statement_testing.test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st02_invalid_barcode_statement) ... ok
 test_st03_product_not_found_statement (whitebox.statement_testing.test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st03_product_not_found_statement) ... ok
@@ -159,6 +244,15 @@ test_st10_batch_identifier_statement (whitebox.statement_testing.test_stock_repl
 test_st11_missing_expiry_statement (whitebox.statement_testing.test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st11_missing_expiry_statement) ... ok
 test_st12_invalid_expiry_statement (whitebox.statement_testing.test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st12_invalid_expiry_statement) ... ok
 test_st13_expired_batch_statement (whitebox.statement_testing.test_stock_replenishment_statement.TestStockReplenishmentStatement.test_st13_expired_batch_statement) ... ok
+test_duplicate_path (whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_duplicate_path) ... ok
+test_invalid_paths (whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_invalid_paths) ... ok
+test_non_perishable_path (whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_non_perishable_path) ... ok
+test_valid_path (whitebox.symbolic_execution.test_product_registration_symbolic.TestProductRegistrationSymbolic.test_valid_path) ... ok
+test_rejected_paths (whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_rejected_paths) ... ok
+test_reserved_stock_paths (whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_reserved_stock_paths) ... ok
+test_se15_valid_barcode_change (whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se15_valid_barcode_change) ... ok
+test_se16_capacity_boundary (whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se16_capacity_boundary) ... ok
+test_se17_valid_deactivation (whitebox.symbolic_execution.test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se17_valid_deactivation) ... ok
 test_se13_valid_perishable_delivery (whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se13_valid_perishable_delivery) ... ok
 test_se14_non_perishable_without_expiry (whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se14_non_perishable_without_expiry) ... ok
 test_se15_non_perishable_with_expiry (whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se15_non_perishable_with_expiry) ... ok
@@ -167,6 +261,6 @@ test_se17_successful_delivery_record (whitebox.symbolic_execution.test_stock_rep
 test_symbolic_rejection_paths (whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_symbolic_rejection_paths) ... ok
 
 ----------------------------------------------------------------------
-Ran 145 tests in 0.324s
+Ran 199 tests in 0.427s
 
 OK
