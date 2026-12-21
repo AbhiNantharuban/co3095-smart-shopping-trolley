@@ -1,0 +1,25 @@
+test_lt01_subtotal_zero_iterations (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt01_subtotal_zero_iterations)
+LT-01: calculate_subtotal() loop with 0 items. ... ok
+test_lt02_subtotal_single_iteration (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt02_subtotal_single_iteration)
+LT-02: calculate_subtotal() loop with 1 item. ... ok
+test_lt03_subtotal_multiple_iterations (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt03_subtotal_multiple_iterations)
+LT-03: calculate_subtotal() loop with multiple items. ... ok
+test_lt04_summary_zero_iterations (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt04_summary_zero_iterations)
+LT-04: get_summary() quantity sum with 0 items. ... ok
+test_lt05_summary_single_iteration (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt05_summary_single_iteration)
+LT-05: get_summary() quantity sum with 1 item. ... ok
+test_lt06_summary_multiple_iterations (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt06_summary_multiple_iterations)
+LT-06: get_summary() quantity sum with multiple items. ... ok
+test_lt07_remove_products_zero_iterations (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt07_remove_products_zero_iterations)
+LT-07: remove_products() with empty list (0 iterations). ... ok
+test_lt08_remove_products_single_iteration (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt08_remove_products_single_iteration)
+LT-08: remove_products() loops with 1 valid barcode. ... ok
+test_lt09_remove_products_multiple_iterations (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt09_remove_products_multiple_iterations)
+LT-09: remove_products() loops with multiple valid barcodes. ... ok
+test_lt10_remove_products_early_exit_invalid_middle (dc459.test.whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt10_remove_products_early_exit_invalid_middle)
+LT-10: remove_products() exits early on invalid barcode without modifying basket. ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
