@@ -1,0 +1,55 @@
+test_bva01_quantity_zero_rejected (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva01_quantity_zero_rejected) ... ok
+test_bva02_quantity_one_accepted (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva02_quantity_one_accepted) ... ok
+test_bva03_price_zero_rejected (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva03_price_zero_rejected) ... ok
+test_bva04_price_min_penny_accepted (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva04_price_min_penny_accepted) ... ok
+test_bva05_weight_zero_rejected (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva05_weight_zero_rejected) ... ok
+test_bva06_weight_min_positive_accepted (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva06_weight_min_positive_accepted) ... ok
+test_bva07_rounding_below_half (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva07_rounding_below_half) ... ok
+test_bva08_rounding_at_half (blackbox.boundary_value_analysis.test_bpp03_bva.TestBPP03BoundaryValueAnalysis.test_bva08_rounding_at_half) ... ok
+test_cp01_fixed_only_basket (blackbox.category_partition.test_bpp03_cp.TestBPP03CategoryPartition.test_cp01_fixed_only_basket) ... ok
+test_cp02_weight_only_basket (blackbox.category_partition.test_bpp03_cp.TestBPP03CategoryPartition.test_cp02_weight_only_basket) ... ok
+test_cp03_mixed_basket (blackbox.category_partition.test_bpp03_cp.TestBPP03CategoryPartition.test_cp03_mixed_basket) ... ok
+test_cp04_update_weight_item (blackbox.category_partition.test_bpp03_cp.TestBPP03CategoryPartition.test_cp04_update_weight_item) ... ok
+test_cp05_invalid_mixed_item_rejects_all (blackbox.category_partition.test_bpp03_cp.TestBPP03CategoryPartition.test_cp05_invalid_mixed_item_rejects_all) ... ok
+test_ep01_valid_fixed_price (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep01_valid_fixed_price) ... ok
+test_ep02_invalid_fixed_price_zero (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep02_invalid_fixed_price_zero) ... ok
+test_ep03_invalid_fixed_price_negative (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep03_invalid_fixed_price_negative) ... ok
+test_ep04_invalid_fixed_quantity_type (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep04_invalid_fixed_quantity_type) ... ok
+test_ep05_valid_weight_price (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep05_valid_weight_price) ... ok
+test_ep06_invalid_weight_zero (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep06_invalid_weight_zero) ... ok
+test_ep07_invalid_weight_negative (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep07_invalid_weight_negative) ... ok
+test_ep08_unsupported_pricing_type (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep08_unsupported_pricing_type) ... ok
+test_ep09_rounding_half_up (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep09_rounding_half_up) ... ok
+test_ep10_invalid_update_preserves_data (blackbox.equivalence_partitioning.test_bpp03_ep.TestBPP03EquivalencePartitioning.test_ep10_invalid_update_preserves_data) ... ok
+test_rt01_random_fixed_prices (blackbox.random_testing.test_bpp03_random.TestBPP03RandomTesting.test_rt01_random_fixed_prices) ... ok
+test_rt02_random_weight_prices (blackbox.random_testing.test_bpp03_random.TestBPP03RandomTesting.test_rt02_random_weight_prices) ... ok
+test_bt01_fixed_branches (whitebox.branch_testing.test_bpp03_branch.TestBPP03BranchTesting.test_bt01_fixed_branches) ... ok
+test_bt02_weight_branches (whitebox.branch_testing.test_bpp03_branch.TestBPP03BranchTesting.test_bt02_weight_branches) ... ok
+test_bt03_basket_and_update_branches (whitebox.branch_testing.test_bpp03_branch.TestBPP03BranchTesting.test_bt03_basket_and_update_branches) ... ok
+test_cc01_concrete_fixed_and_negated_paths (whitebox.concolic_testing.test_bpp03_concolic.TestBPP03ConcolicTesting.test_cc01_concrete_fixed_and_negated_paths) ... ok
+test_cc02_concrete_weight_and_negated_paths (whitebox.concolic_testing.test_bpp03_concolic.TestBPP03ConcolicTesting.test_cc02_concrete_weight_and_negated_paths) ... ok
+test_cc03_rounding_boundary_path (whitebox.concolic_testing.test_bpp03_concolic.TestBPP03ConcolicTesting.test_cc03_rounding_boundary_path) ... ok
+test_cc04_mixed_basket_path (whitebox.concolic_testing.test_bpp03_concolic.TestBPP03ConcolicTesting.test_cc04_mixed_basket_path) ... ok
+test_ct01_price_conditions (whitebox.condition_testing.test_bpp03_condition.TestBPP03ConditionTesting.test_ct01_price_conditions) ... ok
+test_ct02_weight_conditions (whitebox.condition_testing.test_bpp03_condition.TestBPP03ConditionTesting.test_ct02_weight_conditions) ... ok
+test_ct03_barcode_conditions (whitebox.condition_testing.test_bpp03_condition.TestBPP03ConditionTesting.test_ct03_barcode_conditions) ... ok
+test_lt01_zero_items (whitebox.loop_testing.test_bpp03_loop.TestBPP03LoopTesting.test_lt01_zero_items) ... ok
+test_lt02_single_item (whitebox.loop_testing.test_bpp03_loop.TestBPP03LoopTesting.test_lt02_single_item) ... ok
+test_lt03_multiple_items (whitebox.loop_testing.test_bpp03_loop.TestBPP03LoopTesting.test_lt03_multiple_items) ... ok
+test_lt04_early_exit_on_invalid_item (whitebox.loop_testing.test_bpp03_loop.TestBPP03LoopTesting.test_lt04_early_exit_on_invalid_item) ... ok
+test_mt01_fixed_adds_instead_of_multiplies (whitebox.mutation_testing.test_bpp03_mutation.TestBPP03MutationTesting.test_mt01_fixed_adds_instead_of_multiplies) ... ok
+test_mt02_weight_wrong_rounding_mode (whitebox.mutation_testing.test_bpp03_mutation.TestBPP03MutationTesting.test_mt02_weight_wrong_rounding_mode) ... ok
+test_mt03_zero_quantity_rejected (whitebox.mutation_testing.test_bpp03_mutation.TestBPP03MutationTesting.test_mt03_zero_quantity_rejected) ... ok
+test_mt04_zero_weight_rejected (whitebox.mutation_testing.test_bpp03_mutation.TestBPP03MutationTesting.test_mt04_zero_weight_rejected) ... ok
+test_st01_round_currency_errors (whitebox.statement_testing.test_bpp03_statement.TestBPP03StatementTesting.test_st01_round_currency_errors) ... ok
+test_st02_fixed_price_all_paths (whitebox.statement_testing.test_bpp03_statement.TestBPP03StatementTesting.test_st02_fixed_price_all_paths) ... ok
+test_st03_weight_price_all_paths (whitebox.statement_testing.test_bpp03_statement.TestBPP03StatementTesting.test_st03_weight_price_all_paths) ... ok
+test_st04_item_and_basket_paths (whitebox.statement_testing.test_bpp03_statement.TestBPP03StatementTesting.test_st04_item_and_basket_paths) ... ok
+test_st05_update_measurement_paths (whitebox.statement_testing.test_bpp03_statement.TestBPP03StatementTesting.test_st05_update_measurement_paths) ... ok
+test_se01_valid_positive_quantity (whitebox.symbolic_execution.test_bpp03_symbolic.TestBPP03SymbolicExecution.test_se01_valid_positive_quantity) ... ok
+test_se02_negated_non_positive_quantity (whitebox.symbolic_execution.test_bpp03_symbolic.TestBPP03SymbolicExecution.test_se02_negated_non_positive_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.019s
+
+OK
