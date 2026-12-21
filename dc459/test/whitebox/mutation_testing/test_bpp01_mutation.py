@@ -79,14 +79,33 @@ class TestBPP01MutationTesting(unittest.TestCase):
     ):
         """Create a mutant and check whether tests detect it."""
 
+        # Select the specific BPP-01 method being tested.
+        if mutation_id == "MT-07":
+            target_method = Basket.get_items
+        else:
+            target_method = Basket.add_product
+
+        method_source = inspect.getsource(target_method)
+
         self.assertEqual(
-            self.original_source.count(original),
+            method_source.count(original),
             1,
-            "Mutation target must occur exactly once."
+            "Mutation target must occur exactly once "
+            "within the selected method."
+        )
+
+        mutated_method = method_source.replace(
+            original, replacement, 1
+        )
+
+        self.assertEqual(
+            self.original_source.count(method_source),
+            1,
+            "Target method must occur exactly once."
         )
 
         mutated_source = self.original_source.replace(
-            original, replacement, 1
+            method_source, mutated_method, 1
         )
 
         namespace = dict(

@@ -1,0 +1,79 @@
+test_ct01_update_non_string_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct01_update_non_string_barcode)
+CT-01: Non-string barcode condition is true. ... ok
+test_ct02_update_non_ascii_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct02_update_non_ascii_barcode)
+CT-02: Non-ASCII barcode condition is true. ... ok
+test_ct03_update_non_digit_ascii_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct03_update_non_digit_ascii_barcode)
+CT-03: ASCII but non-digit barcode condition is true. ... ok
+test_ct04_update_valid_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct04_update_valid_barcode)
+CT-04: Both barcode format rejection conditions are false. ... ok
+test_ct05_update_non_integer_quantity (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct05_update_non_integer_quantity)
+CT-05: Non-integer quantity condition is true. ... ok
+test_ct06_update_zero_quantity (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct06_update_zero_quantity)
+CT-06: Non-positive quantity condition is true. ... ok
+test_ct07_update_positive_integer_quantity (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct07_update_positive_integer_quantity)
+CT-07: Both quantity rejection conditions are false. ... ok
+test_ct08_update_product_missing_from_basket (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct08_update_product_missing_from_basket)
+CT-08: Barcode membership condition is false. ... ok
+test_ct09_update_product_present_in_basket (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct09_update_product_present_in_basket)
+CT-09: Barcode membership condition is true. ... ok
+test_ct10_update_product_not_dictionary (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct10_update_product_not_dictionary)
+CT-10: Product dictionary condition is false. ... ok
+test_ct11_update_stock_not_integer (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct11_update_stock_not_integer)
+CT-11: Stock integer condition is false. ... ok
+test_ct12_update_negative_stock (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct12_update_negative_stock)
+CT-12: Negative stock condition is true. ... ok
+test_ct13_update_valid_stock (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct13_update_valid_stock)
+CT-13: Both stock rejection conditions are false. ... ok
+test_ct14_update_maximum_not_integer (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct14_update_maximum_not_integer)
+CT-14: Maximum quantity integer condition is false. ... ok
+test_ct15_update_zero_maximum_quantity (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct15_update_zero_maximum_quantity)
+CT-15: Non-positive maximum quantity condition is true. ... ok
+test_ct16_update_valid_maximum_quantity (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct16_update_valid_maximum_quantity)
+CT-16: Both maximum rejection conditions are false. ... ok
+test_ct17_update_invalid_availability_type (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct17_update_invalid_availability_type)
+CT-17: Availability type condition is false. ... ok
+test_ct18_update_unavailable_with_positive_stock (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct18_update_unavailable_with_positive_stock)
+CT-18: Unavailable condition is true; stock is positive. ... ok
+test_ct19_update_available_with_zero_stock (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct19_update_available_with_zero_stock)
+CT-19: Available condition is true; zero-stock condition is true. ... ok
+test_ct20_update_available_with_positive_stock (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct20_update_available_with_positive_stock)
+CT-20: Both unavailable and zero-stock conditions are false. ... ok
+test_ct21_update_quantity_exceeds_stock (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct21_update_quantity_exceeds_stock)
+CT-21: Quantity greater than stock condition is true. ... ok
+test_ct22_update_quantity_within_stock (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct22_update_quantity_within_stock)
+CT-22: Quantity greater than stock condition is false. ... ok
+test_ct23_update_quantity_exceeds_maximum (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct23_update_quantity_exceeds_maximum)
+CT-23: Quantity greater than maximum condition is true. ... ok
+test_ct24_update_quantity_within_maximum (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct24_update_quantity_within_maximum)
+CT-24: Quantity greater than maximum condition is false. ... ok
+test_ct25_remove_non_string_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct25_remove_non_string_barcode)
+CT-25: Non-string barcode condition is true. ... ok
+test_ct26_remove_non_ascii_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct26_remove_non_ascii_barcode)
+CT-26: Non-ASCII barcode condition is true. ... ok
+test_ct27_remove_non_digit_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct27_remove_non_digit_barcode)
+CT-27: Non-digit barcode condition is true. ... ok
+test_ct28_remove_valid_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct28_remove_valid_barcode)
+CT-28: Valid barcode passes the format conditions. ... ok
+test_ct29_remove_products_invalid_container (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct29_remove_products_invalid_container)
+CT-29: List-or-tuple condition is false. ... ok
+test_ct30_remove_products_empty_selection (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct30_remove_products_empty_selection)
+CT-30: Empty selection condition is true. ... ok
+test_ct31_remove_products_valid_selection (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct31_remove_products_valid_selection)
+CT-31: Valid non-empty list passes selection conditions. ... ok
+test_ct32_remove_products_non_string_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct32_remove_products_non_string_barcode)
+CT-32: Non-string barcode condition is true. ... ok
+test_ct33_remove_products_non_ascii_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct33_remove_products_non_ascii_barcode)
+CT-33: Non-ASCII barcode condition is true. ... ok
+test_ct34_remove_products_non_digit_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct34_remove_products_non_digit_barcode)
+CT-34: Non-digit barcode condition is true. ... ok
+test_ct35_remove_products_missing_product (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct35_remove_products_missing_product)
+CT-35: Basket membership condition is false. ... ok
+test_ct36_remove_products_duplicate_barcode (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct36_remove_products_duplicate_barcode)
+CT-36: Duplicate barcode condition is true. ... ok
+test_ct37_remove_products_unique_barcodes (dc459.test.whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct37_remove_products_unique_barcodes)
+CT-37: Duplicate barcode condition is false. ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.001s
+
+OK

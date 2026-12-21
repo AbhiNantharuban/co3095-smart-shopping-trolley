@@ -1,0 +1,641 @@
+test_bva01_below_minimum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva01_below_minimum)
+BVA-01: Quantity below minimum is rejected. ... ok
+test_bva02_at_minimum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva02_at_minimum)
+BVA-02: Minimum permitted quantity is accepted. ... ok
+test_bva03_above_minimum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva03_above_minimum)
+BVA-03: Quantity above minimum is accepted. ... ok
+test_bva04_below_maximum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva04_below_maximum)
+BVA-04: Quantity below maximum is accepted. ... ok
+test_bva05_at_maximum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva05_at_maximum)
+BVA-05: Maximum permitted quantity is accepted. ... ok
+test_bva06_above_maximum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva06_above_maximum)
+BVA-06: Quantity above maximum is rejected. ... ok
+test_bva07_below_stock_limit (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva07_below_stock_limit)
+BVA-07: Quantity below available stock is accepted. ... ok
+test_bva08_at_stock_limit (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva08_at_stock_limit)
+BVA-08: Quantity equal to available stock is accepted. ... ok
+test_bva09_above_stock_limit (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva09_above_stock_limit)
+BVA-09: Quantity above available stock is rejected. ... ok
+test_bva10_zero_stock (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva10_zero_stock)
+BVA-10: Product with zero stock is rejected. ... ok
+test_bva11_repeated_scan_at_maximum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva11_repeated_scan_at_maximum)
+BVA-11: Repeated scans can reach maximum quantity. ... ok
+test_bva12_repeated_scan_above_maximum (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva12_repeated_scan_above_maximum)
+BVA-12: Repeated scans cannot exceed maximum quantity. ... ok
+test_bva13_repeated_scan_at_stock_limit (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva13_repeated_scan_at_stock_limit)
+BVA-13: Repeated scans can reach available stock. ... ok
+test_bva14_repeated_scan_above_stock_limit (blackbox.boundary_value_analysis.test_bpp01_bva.TestBPP01BoundaryValueAnalysis.test_bva14_repeated_scan_above_stock_limit)
+BVA-14: Repeated scans cannot exceed available stock. ... ok
+test_bva01_below_minimum (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva01_below_minimum)
+BVA-01: Reject quantity below minimum. ... ok
+test_bva02_at_minimum (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva02_at_minimum)
+BVA-02: Accept minimum quantity. ... ok
+test_bva03_above_minimum (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva03_above_minimum)
+BVA-03: Accept quantity above minimum. ... ok
+test_bva04_below_maximum (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva04_below_maximum)
+BVA-04: Accept quantity below maximum. ... ok
+test_bva05_at_maximum (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva05_at_maximum)
+BVA-05: Accept maximum permitted quantity. ... ok
+test_bva06_above_maximum (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva06_above_maximum)
+BVA-06: Reject quantity above maximum. ... ok
+test_bva07_below_stock (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva07_below_stock)
+BVA-07: Accept quantity below available stock. ... ok
+test_bva08_at_stock (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva08_at_stock)
+BVA-08: Accept quantity equal to available stock. ... ok
+test_bva09_above_stock (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva09_above_stock)
+BVA-09: Reject quantity above available stock. ... ok
+test_bva10_empty_removal_list (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva10_empty_removal_list)
+BVA-10: Reject an empty removal list. ... ok
+test_bva11_minimum_removal_list (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva11_minimum_removal_list)
+BVA-11: Accept a single-product removal list. ... ok
+test_bva12_remove_all_products (blackbox.boundary_value_analysis.test_bpp02_bva.TestBPP02BoundaryValueAnalysis.test_bva12_remove_all_products)
+BVA-12: Remove all existing basket products. ... ok
+test_cp01_valid_product_empty_basket (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp01_valid_product_empty_basket)
+CP-01: Valid available product enters empty basket. ... ok
+test_cp02_unavailable_product_valid_quantity (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp02_unavailable_product_valid_quantity)
+CP-02: Unavailable product with valid quantity is rejected. ... ok
+test_cp03_insufficient_stock_within_limit (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp03_insufficient_stock_within_limit)
+CP-03: Stock restriction prevents product addition. ... ok
+test_cp04_sufficient_stock_above_limit (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp04_sufficient_stock_above_limit)
+CP-04: Quantity restriction prevents product addition. ... ok
+test_cp05_existing_product_within_limit (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp05_existing_product_within_limit)
+CP-05: Existing product quantity increases within limit. ... ok
+test_cp06_existing_product_above_limit (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp06_existing_product_above_limit)
+CP-06: Combined quantity exceeding limit is rejected. ... ok
+test_cp07_different_product_existing_basket (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp07_different_product_existing_basket)
+CP-07: Different valid products coexist in the basket. ... ok
+test_cp08_unknown_barcode_existing_basket (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp08_unknown_barcode_existing_basket)
+CP-08: Unknown barcode preserves existing products. ... ok
+test_cp09_unavailable_product_invalid_quantity (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp09_unavailable_product_invalid_quantity)
+CP-09: Invalid quantity takes precedence over availability. ... ok
+test_cp10_stock_and_quantity_limit_exceeded (blackbox.category_partition.test_bpp01_cp.TestBPP01CategoryPartition.test_cp10_stock_and_quantity_limit_exceeded)
+CP-10: Stock validation takes precedence over quantity limit. ... ok
+test_cp01_existing_product_valid_quantity (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp01_existing_product_valid_quantity)
+CP-01: Existing product and valid quantity. ... ok
+test_cp02_existing_product_invalid_quantity (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp02_existing_product_invalid_quantity)
+CP-02: Existing product and invalid quantity. ... ok
+test_cp03_missing_product_valid_quantity (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp03_missing_product_valid_quantity)
+CP-03: Missing product and valid quantity. ... ok
+test_cp04_existing_product_insufficient_stock (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp04_existing_product_insufficient_stock)
+CP-04: Existing product and insufficient stock. ... ok
+test_cp05_existing_product_maximum_exceeded (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp05_existing_product_maximum_exceeded)
+CP-05: Existing product and maximum exceeded. ... ok
+test_cp06_existing_product_unavailable (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp06_existing_product_unavailable)
+CP-06: Existing product becomes unavailable. ... ok
+test_cp07_valid_single_removal (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp07_valid_single_removal)
+CP-07: Valid barcode and single removal. ... ok
+test_cp08_empty_basket_single_removal (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp08_empty_basket_single_removal)
+CP-08: Empty basket and single removal. ... ok
+test_cp09_multiple_valid_barcodes (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp09_multiple_valid_barcodes)
+CP-09: Multiple valid barcodes and removal. ... ok
+test_cp10_mixed_validity_removal (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp10_mixed_validity_removal)
+CP-10: Valid and missing barcodes. ... ok
+test_cp11_duplicate_barcodes (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp11_duplicate_barcodes)
+CP-11: Duplicate barcodes and removal. ... ok
+test_cp12_empty_removal_selection (blackbox.category_partition.test_bpp02_cp.TestBPP02CategoryPartition.test_cp12_empty_removal_selection)
+CP-12: Empty selection and multiple removal. ... ok
+test_ep01_valid_barcode (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep01_valid_barcode)
+EP-01: Recognised numeric barcode is accepted. ... ok
+test_ep02_empty_barcode (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep02_empty_barcode)
+EP-02: Empty barcode is rejected. ... ok
+test_ep03_non_string_barcode (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep03_non_string_barcode)
+EP-03: Non-string barcode is rejected. ... ok
+test_ep04_alphabetical_barcode (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep04_alphabetical_barcode)
+EP-04: Alphabetical barcode is rejected. ... ok
+test_ep05_unrecognised_barcode (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep05_unrecognised_barcode)
+EP-05: Unrecognised numeric barcode is rejected. ... ok
+test_ep06_valid_quantity (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep06_valid_quantity)
+EP-06: Valid positive integer quantity is accepted. ... ok
+test_ep07_negative_quantity (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep07_negative_quantity)
+EP-07: Negative quantity is rejected. ... ok
+test_ep08_decimal_quantity (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep08_decimal_quantity)
+EP-08: Non-integer quantity is rejected. ... ok
+test_ep09_boolean_quantity (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep09_boolean_quantity)
+EP-09: Boolean quantity is rejected. ... ok
+test_ep10_duplicate_product (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep10_duplicate_product)
+EP-10: Repeated scans increases existing quantity. ... ok
+test_ep11_unavailable_product (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep11_unavailable_product)
+EP-11: Unavailable product is rejected. ... ok
+test_ep12_preserve_existing_basket (blackbox.equivalence_partitioning.test_bpp01_ep.TestBPP01EquivalencePartitioning.test_ep12_preserve_existing_basket)
+EP-12: Invalid scan preserves existing products. ... ok
+test_ep01_valid_quantity_increase (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep01_valid_quantity_increase)
+EP-01: Accept a valid quantity increase. ... ok
+test_ep02_valid_quantity_decrease (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep02_valid_quantity_decrease)
+EP-02: Accept a valid quantity decrease. ... ok
+test_ep03_zero_quantity (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep03_zero_quantity)
+EP-03: Reject zero quantity. ... ok
+test_ep04_negative_quantity (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep04_negative_quantity)
+EP-04: Reject negative quantity. ... ok
+test_ep05_non_integer_quantity (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep05_non_integer_quantity)
+EP-05: Reject non-integer quantity. ... ok
+test_ep06_invalid_quantity (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep06_invalid_quantity)
+EP-06: Reject Boolean quantity. ... ok
+test_ep07_product_not_in_basket (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep07_product_not_in_basket)
+EP-07: Reject modification of a missing product. ... ok
+test_ep08_insufficient_stock (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep08_insufficient_stock)
+EP-08: Reject quantity exceeding available stock. ... ok
+test_ep09_maximum_quantity_exceeded (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep09_maximum_quantity_exceeded)
+EP-09: Reject quantity exceeding permitted maximum. ... ok
+test_ep10_valid_single_removal (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep10_valid_single_removal)
+EP-10: Remove an existing product. ... ok
+test_ep11_invalid_single_removal (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep11_invalid_single_removal)
+EP-11: Reject removal of a missing product. ... ok
+test_ep12_valid_multiple_removal (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep12_valid_multiple_removal)
+EP-12: Remove multiple existing products. ... ok
+test_ep13_invalid_multiple_removal (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep13_invalid_multiple_removal)
+EP-13: Reject invalid multiple-product removal. ... ok
+test_ep14_duplicate_removal (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep14_duplicate_removal)
+EP-14: Reject duplicate removal requests. ... ok
+test_ep15_subtotal_recalculation (blackbox.equivalence_partitioning.test_bpp02_ep.TestBPP02EquivalencePartitioning.test_ep15_subtotal_recalculation)
+EP-15: Recalculate subtotal after modification. ... ok
+test_rt01_random_valid_quantities (blackbox.random_testing.test_bpp01_random.TestBPP01RandomTesting.test_rt01_random_valid_quantities)
+RT-01: Random valid quantities are accepted. ... ok
+test_rt02_random_negative_quantities (blackbox.random_testing.test_bpp01_random.TestBPP01RandomTesting.test_rt02_random_negative_quantities)
+RT-02: Random negative quantities are rejected. ... ok
+test_rt03_random_excessive_quantities (blackbox.random_testing.test_bpp01_random.TestBPP01RandomTesting.test_rt03_random_excessive_quantities)
+RT-03: Quantities exceeding the maximum are rejected. ... ok
+test_rt04_random_unknown_barcodes (blackbox.random_testing.test_bpp01_random.TestBPP01RandomTesting.test_rt04_random_unknown_barcodes)
+RT-04: Random unrecognised barcodes are rejected. ... ok
+test_rt05_random_invalid_characters (blackbox.random_testing.test_bpp01_random.TestBPP01RandomTesting.test_rt05_random_invalid_characters)
+RT-05: Random alphabetical barcodes are rejected. ... ok
+test_rt06_random_repeated_scans (blackbox.random_testing.test_bpp01_random.TestBPP01RandomTesting.test_rt06_random_repeated_scans)
+RT-06: Random repeated scans enforce quantity limits. ... ok
+test_rt07_random_invalid_scans_preserve_basket (blackbox.random_testing.test_bpp01_random.TestBPP01RandomTesting.test_rt07_random_invalid_scans_preserve_basket)
+RT-07: Random invalid scans preserve existing products. ... ok
+test_rt01_random_valid_quantities (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt01_random_valid_quantities)
+RT-01: Accept randomly generated valid quantities. ... ok
+test_rt02_random_invalid_quantities (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt02_random_invalid_quantities)
+RT-02: Reject randomly generated invalid quantities. ... ok
+test_rt03_random_insufficient_stock (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt03_random_insufficient_stock)
+RT-03: Reject quantities exceeding available stock. ... ok
+test_rt04_random_maximum_exceeded (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt04_random_maximum_exceeded)
+RT-04: Reject quantities exceeding maximum limits. ... ok
+test_rt05_random_single_removal (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt05_random_single_removal)
+RT-05: Remove randomly selected products. ... ok
+test_rt06_random_multiple_removal (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt06_random_multiple_removal)
+RT-06: Remove randomly selected groups of products. ... ok
+test_rt07_random_unknown_barcodes (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt07_random_unknown_barcodes)
+RT-07: Reject randomly generated unknown barcodes. ... ok
+test_rt08_random_subtotal_recalculation (blackbox.random_testing.test_bpp02_random.TestBPP02RandomTesting.test_rt08_random_subtotal_recalculation)
+RT-08: Verify random basket subtotal recalculation. ... ok
+test_bt01_successful_branch (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt01_successful_branch)
+BT-01: Valid input passes all validation decisions. ... ok
+test_bt02_invalid_barcode_type (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt02_invalid_barcode_type)
+BT-02: Non-string barcode follows rejection branch. ... ok
+test_bt03_empty_barcode (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt03_empty_barcode)
+BT-03: Empty barcode follows rejection branch. ... ok
+test_bt04_invalid_barcode_characters (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt04_invalid_barcode_characters)
+BT-04: Non-numerical barcode follows rejection branch. ... ok
+test_bt05_invalid_quantity (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt05_invalid_quantity)
+BT-05: Invalid quantity follows rejection branch. ... ok
+test_bt06_unknown_product (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt06_unknown_product)
+BT-06: Missing catalogue product follows rejection branch. ... ok
+test_bt07_invalid_product_type (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt07_invalid_product_type)
+BT-07: Invalid product structure follows rejection branch. ... ok
+test_bt08_missing_required_fields (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt08_missing_required_fields)
+BT-08: Incomplete product follows rejection branch. ... ok
+test_bt09_invalid_product_name (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt09_invalid_product_name)
+BT-09: Invalid name follows rejection branch. ... ok
+test_bt10_price_conversion_failure (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt10_price_conversion_failure)
+BT-10: Invalid price activates exception handler. ... ok
+test_bt11_invalid_product_price (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt11_invalid_product_price)
+BT-11: Negative price follows rejection branch. ... ok
+test_bt12_invalid_stock (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt12_invalid_stock)
+BT-12: Invalid stock follows rejection branch. ... ok
+test_bt13_invalid_maximum_quantity (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt13_invalid_maximum_quantity)
+BT-13: Invalid maximum quantity follows rejection branch. ... ok
+test_bt14_invalid_availability (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt14_invalid_availability)
+BT-14: Invalid availability type follows rejection branch. ... ok
+test_bt15_unavailable_product (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt15_unavailable_product)
+BT-15: Unavailable product follows rejection branch. ... ok
+test_bt16_insufficient_stock (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt16_insufficient_stock)
+BT-16: Quantity exceeding stock follows rejection branch. ... ok
+test_bt17_maximum_quantity_exceeded (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt17_maximum_quantity_exceeded)
+BT-17: Quantity exceeding restriction is rejected. ... ok
+test_bt18_existing_product_update (whitebox.branch_testing.test_bpp01_branch.TestBPP01BranchTesting.test_bt18_existing_product_update)
+BT-18: Existing product follows successful update path. ... ok
+test_bt01_update_quantity_success (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt01_update_quantity_success)
+BT-01: Valid quantity follows successful update branch. ... ok
+test_bt02_update_invalid_barcode_type (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt02_update_invalid_barcode_type)
+BT-02: Non-string barcode is rejected. ... ok
+test_bt03_update_empty_barcode (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt03_update_empty_barcode)
+BT-03: Empty barcode is rejected. ... ok
+test_bt04_update_invalid_barcode_characters (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt04_update_invalid_barcode_characters)
+BT-04: Non-digit barcode is rejected. ... ok
+test_bt05_update_invalid_quantity (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt05_update_invalid_quantity)
+BT-05: Non-positive quantity is rejected. ... ok
+test_bt06_update_non_integer_quantity (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt06_update_non_integer_quantity)
+BT-06: Non-integer quantity is rejected. ... ok
+test_bt07_update_product_not_in_basket (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt07_update_product_not_in_basket)
+BT-07: Missing basket product is rejected. ... ok
+test_bt08_update_invalid_product_information (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt08_update_invalid_product_information)
+BT-08: Invalid catalogue product is rejected. ... ok
+test_bt09_update_invalid_stock (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt09_update_invalid_stock)
+BT-09: Invalid stock information is rejected. ... ok
+test_bt10_update_invalid_maximum_quantity (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt10_update_invalid_maximum_quantity)
+BT-10: Invalid maximum quantity is rejected. ... ok
+test_bt11_update_invalid_availability_type (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt11_update_invalid_availability_type)
+BT-11: Invalid availability type is rejected. ... ok
+test_bt12_update_unavailable_product (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt12_update_unavailable_product)
+BT-12: Unavailable product is rejected. ... ok
+test_bt13_update_quantity_exceeds_stock (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt13_update_quantity_exceeds_stock)
+BT-13: Quantity exceeding stock is rejected. ... ok
+test_bt14_update_quantity_exceeds_maximum (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt14_update_quantity_exceeds_maximum)
+BT-14: Quantity exceeding maximum is rejected. ... ok
+test_bt15_remove_product_success (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt15_remove_product_success)
+BT-15: Existing product is successfully removed. ... ok
+test_bt16_remove_invalid_barcode_type (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt16_remove_invalid_barcode_type)
+BT-16: Non-string barcode is rejected. ... ok
+test_bt17_remove_empty_barcode (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt17_remove_empty_barcode)
+BT-17: Empty barcode is rejected. ... ok
+test_bt18_remove_invalid_barcode_characters (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt18_remove_invalid_barcode_characters)
+BT-18: Non-digit barcode is rejected. ... ok
+test_bt19_remove_product_not_in_basket (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt19_remove_product_not_in_basket)
+BT-19: Missing product is rejected. ... ok
+test_bt20_remove_multiple_products_success (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt20_remove_multiple_products_success)
+BT-20: Multiple existing products are removed. ... ok
+test_bt21_remove_products_invalid_input_type (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt21_remove_products_invalid_input_type)
+BT-21: Input other than list or tuple is rejected. ... ok
+test_bt22_remove_products_empty_selection (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt22_remove_products_empty_selection)
+BT-22: Empty removal selection is rejected. ... ok
+test_bt23_remove_products_invalid_barcode_type (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt23_remove_products_invalid_barcode_type)
+BT-23: Non-string barcode in list is rejected. ... ok
+test_bt24_remove_products_empty_barcode (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt24_remove_products_empty_barcode)
+BT-24: Empty barcode in list is rejected. ... ok
+test_bt25_remove_products_invalid_characters (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt25_remove_products_invalid_characters)
+BT-25: Non-digit barcode in list is rejected. ... ok
+test_bt26_remove_products_missing_product (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt26_remove_products_missing_product)
+BT-26: Barcode not in basket is rejected. ... ok
+test_bt27_remove_products_duplicate_barcode (whitebox.branch_testing.test_bpp02_branch.TestBPP02BranchTesting.test_bt27_remove_products_duplicate_barcode)
+BT-27: Duplicate barcode in request is rejected. ... ok
+test_ct01_success_to_invalid_quantity (whitebox.concolic_testing.test_bpp01_concolic.TestBPP01ConcolicTesting.test_ct01_success_to_invalid_quantity)
+CON-01: Explore invalid quantity from success. ... 
+CON-01 | Seed quantity: 1
+Existing: 0, Stock: 10, Maximum: 5
+Original result: Milk added successfully. Unit price: £1.50. Basket quantity: 1. 
+Original path: [requested_quantity > 0, 0 + requested_quantity <= 10, 0 + requested_quantity <= 5]
+Negated condition: Not(requested_quantity > 0)
+Generated quantity: 0
+New result: Quantity must be a positive integer.
+ok
+test_ct02_success_to_insufficient_stock (whitebox.concolic_testing.test_bpp01_concolic.TestBPP01ConcolicTesting.test_ct02_success_to_insufficient_stock)
+CON-02: Explore insufficient stock from success. ... 
+CON-02 | Seed quantity: 1
+Existing: 0, Stock: 5, Maximum: 10
+Original result: Milk added successfully. Unit price: £1.50. Basket quantity: 1. 
+Original path: [requested_quantity > 0, 0 + requested_quantity <= 5, 0 + requested_quantity <= 10]
+Negated condition: Not(0 + requested_quantity <= 5)
+Generated quantity: 6
+New result: Insufficient product stock.
+ok
+test_ct03_success_to_maximum_exceeded (whitebox.concolic_testing.test_bpp01_concolic.TestBPP01ConcolicTesting.test_ct03_success_to_maximum_exceeded)
+CON-03: Explore maximum restriction from success. ... 
+CON-03 | Seed quantity: 1
+Existing: 0, Stock: 10, Maximum: 5
+Original result: Milk added successfully. Unit price: £1.50. Basket quantity: 1. 
+Original path: [requested_quantity > 0, 0 + requested_quantity <= 10, 0 + requested_quantity <= 5]
+Negated condition: Not(0 + requested_quantity <= 5)
+Generated quantity: 6
+New result: Maximum quantity exceeded.
+ok
+test_ct04_invalid_quantity_to_success (whitebox.concolic_testing.test_bpp01_concolic.TestBPP01ConcolicTesting.test_ct04_invalid_quantity_to_success)
+CON-04: Explore success from invalid quantity. ... 
+CON-04 | Seed quantity: 0
+Existing: 0, Stock: 10, Maximum: 10
+Original result: Quantity must be a positive integer.
+Original path: [requested_quantity <= 0]
+Negated condition: Not(requested_quantity <= 0)
+Generated quantity: 1
+New result: Milk added successfully. Unit price: £1.50. Basket quantity: 1. 
+ok
+test_ct05_repeated_scan_to_stock_failure (whitebox.concolic_testing.test_bpp01_concolic.TestBPP01ConcolicTesting.test_ct05_repeated_scan_to_stock_failure)
+CON-05: Explore stock failure after repeated scan. ... 
+CON-05 | Seed quantity: 1
+Existing: 2, Stock: 5, Maximum: 10
+Original result: Milk added successfully. Unit price: £1.50. Basket quantity: 3. 
+Original path: [requested_quantity > 0, 2 + requested_quantity <= 5, 2 + requested_quantity <= 10]
+Negated condition: Not(2 + requested_quantity <= 5)
+Generated quantity: 4
+New result: Insufficient product stock.
+ok
+test_ct06_repeated_scan_to_maximum_failure (whitebox.concolic_testing.test_bpp01_concolic.TestBPP01ConcolicTesting.test_ct06_repeated_scan_to_maximum_failure)
+CON-06: Explore maximum failure after repeated scan. ... 
+CON-06 | Seed quantity: 1
+Existing: 2, Stock: 10, Maximum: 5
+Original result: Milk added successfully. Unit price: £1.50. Basket quantity: 3. 
+Original path: [requested_quantity > 0, 2 + requested_quantity <= 10, 2 + requested_quantity <= 5]
+Negated condition: Not(2 + requested_quantity <= 5)
+Generated quantity: 4
+New result: Maximum quantity exceeded.
+ok
+test_cc01_initial_concrete_execution (whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc01_initial_concrete_execution)
+CC-01: Valid concrete execution updating Milk quantity to 3. ... ok
+test_cc02_update_quantity_negated_paths (whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc02_update_quantity_negated_paths)
+CC-02: Explore negated constraints derived from the concrete run. ... ok
+test_cc03_update_quantity_exact_boundaries (whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc03_update_quantity_exact_boundaries)
+CC-03: Boundary paths Q == stock (4) and Q == max_quantity (5). ... ok
+test_cc04_catalogue_and_removal_negated_paths (whitebox.concolic_testing.test_bpp02_concolic.TestBPP02ConcolicTesting.test_cc04_catalogue_and_removal_negated_paths)
+CC-04: Negated catalogue and removal constraints. ... ok
+test_ct01_non_ascii_barcode (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct01_non_ascii_barcode)
+CT-01: Non-ASCII condition is true. ... ok
+test_ct02_alphabetical_barcode (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct02_alphabetical_barcode)
+CT-02: Non-digit condition is true. ... ok
+test_ct03_valid_numeric_barcode (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct03_valid_numeric_barcode)
+CT-03: Both barcode rejection conditions are false. ... ok
+test_ct04_non_integer_quantity (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct04_non_integer_quantity)
+CT-04: Non-integer condition is true. ... ok
+test_ct05_zero_quantity (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct05_zero_quantity)
+CT-05: Non-positive quantity condition is true. ... ok
+test_ct06_positive_integer_quantity (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct06_positive_integer_quantity)
+CT-06: Both quantity rejection conditions are false. ... ok
+test_ct07_non_string_product_name (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct07_non_string_product_name)
+CT-07: Non-string name condition is true. ... ok
+test_ct08_empty_product_name (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct08_empty_product_name)
+CT-08: Empty name condition is true. ... ok
+test_ct09_valid_product_name (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct09_valid_product_name)
+CT-09: Both name rejection conditions are false. ... ok
+test_ct10_non_finite_product_price (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct10_non_finite_product_price)
+CT-10: Non-finite price condition is true. ... ok
+test_ct11_negative_product_price (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct11_negative_product_price)
+CT-11: Negative price condition is true. ... ok
+test_ct12_valid_product_price (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct12_valid_product_price)
+CT-12: Both price rejection conditions are false. ... ok
+test_ct13_non_integer_stock (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct13_non_integer_stock)
+CT-13: Non-integer stock condition is true. ... ok
+test_ct14_negative_stock (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct14_negative_stock)
+CT-14: Negative stock condition is true. ... ok
+test_ct15_valid_stock (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct15_valid_stock)
+CT-15: Both stock rejection conditions are false. ... ok
+test_ct16_non_integer_maximum_quantity (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct16_non_integer_maximum_quantity)
+CT-16: Non-integer maximum condition is true. ... ok
+test_ct17_zero_maximum_quantity (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct17_zero_maximum_quantity)
+CT-17: Non-positive maximum condition is true. ... ok
+test_ct18_valid_maximum_quantity (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct18_valid_maximum_quantity)
+CT-18: Both maximum rejection conditions are false. ... ok
+test_ct19_unavailable_product (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct19_unavailable_product)
+CT-19: Unavailable product condition is true. ... ok
+test_ct20_available_product_zero_stock (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct20_available_product_zero_stock)
+CT-20: Zero stock condition is true. ... ok
+test_ct21_available_product_positive_stock (whitebox.condition_testing.test_bpp01_condition.TestBPP01ConditionTesting.test_ct21_available_product_positive_stock)
+CT-21: Both availability rejection conditions are false. ... ok
+test_ct01_update_non_string_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct01_update_non_string_barcode)
+CT-01: Non-string barcode condition is true. ... ok
+test_ct02_update_non_ascii_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct02_update_non_ascii_barcode)
+CT-02: Non-ASCII barcode condition is true. ... ok
+test_ct03_update_non_digit_ascii_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct03_update_non_digit_ascii_barcode)
+CT-03: ASCII but non-digit barcode condition is true. ... ok
+test_ct04_update_valid_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct04_update_valid_barcode)
+CT-04: Both barcode format rejection conditions are false. ... ok
+test_ct05_update_non_integer_quantity (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct05_update_non_integer_quantity)
+CT-05: Non-integer quantity condition is true. ... ok
+test_ct06_update_zero_quantity (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct06_update_zero_quantity)
+CT-06: Non-positive quantity condition is true. ... ok
+test_ct07_update_positive_integer_quantity (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct07_update_positive_integer_quantity)
+CT-07: Both quantity rejection conditions are false. ... ok
+test_ct08_update_product_missing_from_basket (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct08_update_product_missing_from_basket)
+CT-08: Barcode membership condition is false. ... ok
+test_ct09_update_product_present_in_basket (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct09_update_product_present_in_basket)
+CT-09: Barcode membership condition is true. ... ok
+test_ct10_update_product_not_dictionary (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct10_update_product_not_dictionary)
+CT-10: Product dictionary condition is false. ... ok
+test_ct11_update_stock_not_integer (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct11_update_stock_not_integer)
+CT-11: Stock integer condition is false. ... ok
+test_ct12_update_negative_stock (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct12_update_negative_stock)
+CT-12: Negative stock condition is true. ... ok
+test_ct13_update_valid_stock (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct13_update_valid_stock)
+CT-13: Both stock rejection conditions are false. ... ok
+test_ct14_update_maximum_not_integer (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct14_update_maximum_not_integer)
+CT-14: Maximum quantity integer condition is false. ... ok
+test_ct15_update_zero_maximum_quantity (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct15_update_zero_maximum_quantity)
+CT-15: Non-positive maximum quantity condition is true. ... ok
+test_ct16_update_valid_maximum_quantity (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct16_update_valid_maximum_quantity)
+CT-16: Both maximum rejection conditions are false. ... ok
+test_ct17_update_invalid_availability_type (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct17_update_invalid_availability_type)
+CT-17: Availability type condition is false. ... ok
+test_ct18_update_unavailable_with_positive_stock (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct18_update_unavailable_with_positive_stock)
+CT-18: Unavailable condition is true; stock is positive. ... ok
+test_ct19_update_available_with_zero_stock (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct19_update_available_with_zero_stock)
+CT-19: Available condition is true; zero-stock condition is true. ... ok
+test_ct20_update_available_with_positive_stock (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct20_update_available_with_positive_stock)
+CT-20: Both unavailable and zero-stock conditions are false. ... ok
+test_ct21_update_quantity_exceeds_stock (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct21_update_quantity_exceeds_stock)
+CT-21: Quantity greater than stock condition is true. ... ok
+test_ct22_update_quantity_within_stock (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct22_update_quantity_within_stock)
+CT-22: Quantity greater than stock condition is false. ... ok
+test_ct23_update_quantity_exceeds_maximum (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct23_update_quantity_exceeds_maximum)
+CT-23: Quantity greater than maximum condition is true. ... ok
+test_ct24_update_quantity_within_maximum (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct24_update_quantity_within_maximum)
+CT-24: Quantity greater than maximum condition is false. ... ok
+test_ct25_remove_non_string_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct25_remove_non_string_barcode)
+CT-25: Non-string barcode condition is true. ... ok
+test_ct26_remove_non_ascii_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct26_remove_non_ascii_barcode)
+CT-26: Non-ASCII barcode condition is true. ... ok
+test_ct27_remove_non_digit_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct27_remove_non_digit_barcode)
+CT-27: Non-digit barcode condition is true. ... ok
+test_ct28_remove_valid_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct28_remove_valid_barcode)
+CT-28: Valid barcode passes the format conditions. ... ok
+test_ct29_remove_products_invalid_container (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct29_remove_products_invalid_container)
+CT-29: List-or-tuple condition is false. ... ok
+test_ct30_remove_products_empty_selection (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct30_remove_products_empty_selection)
+CT-30: Empty selection condition is true. ... ok
+test_ct31_remove_products_valid_selection (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct31_remove_products_valid_selection)
+CT-31: Valid non-empty list passes selection conditions. ... ok
+test_ct32_remove_products_non_string_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct32_remove_products_non_string_barcode)
+CT-32: Non-string barcode condition is true. ... ok
+test_ct33_remove_products_non_ascii_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct33_remove_products_non_ascii_barcode)
+CT-33: Non-ASCII barcode condition is true. ... ok
+test_ct34_remove_products_non_digit_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct34_remove_products_non_digit_barcode)
+CT-34: Non-digit barcode condition is true. ... ok
+test_ct35_remove_products_missing_product (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct35_remove_products_missing_product)
+CT-35: Basket membership condition is false. ... ok
+test_ct36_remove_products_duplicate_barcode (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct36_remove_products_duplicate_barcode)
+CT-36: Duplicate barcode condition is true. ... ok
+test_ct37_remove_products_unique_barcodes (whitebox.condition_testing.test_bpp02_condition.TestBPP02ConditionTesting.test_ct37_remove_products_unique_barcodes)
+CT-37: Duplicate barcode condition is false. ... ok
+test_lt01_zero_iteration (whitebox.loop_testing.test_bpp01_loop.TestBPP01LoopTesting.test_lt01_zero_iteration)
+LT-01: Empty basket requires zero iterations. ... ok
+test_lt02_single_iteration (whitebox.loop_testing.test_bpp01_loop.TestBPP01LoopTesting.test_lt02_single_iteration)
+LT-02: One product requires one iteration. ... ok
+test_lt03_two_iteration (whitebox.loop_testing.test_bpp01_loop.TestBPP01LoopTesting.test_lt03_two_iteration)
+LT-03: Two product requires two iteration. ... ok
+test_lt04_multiple_iteration (whitebox.loop_testing.test_bpp01_loop.TestBPP01LoopTesting.test_lt04_multiple_iteration)
+LT-04: Multiple product are retrieved correctly. ... ok
+test_lt05_repeated_product_scans (whitebox.loop_testing.test_bpp01_loop.TestBPP01LoopTesting.test_lt05_repeated_product_scans)
+LT-05: Repeated scans retain one basket entry. ... ok
+test_lt06_multiple_item_data_protection (whitebox.loop_testing.test_bpp01_loop.TestBPP01LoopTesting.test_lt06_multiple_item_data_protection)
+LT-06: Retrieved items cannot modify internal data. ... ok
+test_lt01_subtotal_zero_iterations (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt01_subtotal_zero_iterations)
+LT-01: calculate_subtotal() loop with 0 items. ... ok
+test_lt02_subtotal_single_iteration (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt02_subtotal_single_iteration)
+LT-02: calculate_subtotal() loop with 1 item. ... ok
+test_lt03_subtotal_multiple_iterations (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt03_subtotal_multiple_iterations)
+LT-03: calculate_subtotal() loop with multiple items. ... ok
+test_lt04_summary_zero_iterations (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt04_summary_zero_iterations)
+LT-04: get_summary() quantity sum with 0 items. ... ok
+test_lt05_summary_single_iteration (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt05_summary_single_iteration)
+LT-05: get_summary() quantity sum with 1 item. ... ok
+test_lt06_summary_multiple_iterations (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt06_summary_multiple_iterations)
+LT-06: get_summary() quantity sum with multiple items. ... ok
+test_lt07_remove_products_zero_iterations (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt07_remove_products_zero_iterations)
+LT-07: remove_products() with empty list (0 iterations). ... ok
+test_lt08_remove_products_single_iteration (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt08_remove_products_single_iteration)
+LT-08: remove_products() loops with 1 valid barcode. ... ok
+test_lt09_remove_products_multiple_iterations (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt09_remove_products_multiple_iterations)
+LT-09: remove_products() loops with multiple valid barcodes. ... ok
+test_lt10_remove_products_early_exit_invalid_middle (whitebox.loop_testing.test_bpp02_loop.TestBPP02LoopTesting.test_lt10_remove_products_early_exit_invalid_middle)
+LT-10: remove_products() exits early on invalid barcode without modifying basket. ... ok
+test_mt00_original_baseline (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt00_original_baseline)
+MT-00: Original implementation passes existing tests. ... 
+Baseline: 103 tests | Failures: 0 | Errors: 0
+ok
+test_mt01_zero_quantity_mutation (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt01_zero_quantity_mutation)
+MT-01: Detect incorrect zero quantity acceptance. ... 
+MT-01: KILLED | Tests: 103 | Failures: 4 | Errors: 0
+ok
+test_mt02_barcode_validation_mutation (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt02_barcode_validation_mutation)
+MT-02: Detect weakened barcode validation. ... 
+MT-02: KILLED | Tests: 103 | Failures: 102 | Errors: 0
+ok
+test_mt03_stock_limit_mutation (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt03_stock_limit_mutation)
+MT-03: Detect incorrect stock limit enforcement. ... 
+MT-03: KILLED | Tests: 103 | Failures: 5 | Errors: 0
+ok
+test_mt04_maximum_quantity_mutation (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt04_maximum_quantity_mutation)
+MT-04: Detect incorrect maximum quantity enforcement. ... 
+MT-04: KILLED | Tests: 103 | Failures: 99 | Errors: 0
+ok
+test_mt05_availability_mutation (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt05_availability_mutation)
+MT-05: Detect weakened product availability validation. ... 
+MT-05: KILLED | Tests: 103 | Failures: 5 | Errors: 0
+ok
+test_mt06_quantity_accumulation_mutation (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt06_quantity_accumulation_mutation)
+MT-06: Detect incorrect repeated scan behaviour. ... 
+MT-06: KILLED | Tests: 103 | Failures: 110 | Errors: 0
+ok
+test_mt07_data_protection_mutation (whitebox.mutation_testing.test_bpp01_mutation.TestBPP01MutationTesting.test_mt07_data_protection_mutation)
+MT-07: Detect exposure of internal basket data. ... 
+MT-07: KILLED | Tests: 103 | Failures: 1 | Errors: 0
+ok
+test_mt01_update_quantity_zero_allowed (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt01_update_quantity_zero_allowed)
+MT-01: Mutant changes quantity <= 0 to quantity < 0. ... ok
+test_mt02_update_quantity_stock_boundary_off_by_one (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt02_update_quantity_stock_boundary_off_by_one)
+MT-02: Mutant changes quantity > stock to quantity >= stock. ... ok
+test_mt03_update_quantity_max_boundary_off_by_one (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt03_update_quantity_max_boundary_off_by_one)
+MT-03: Mutant changes quantity > max_quantity to quantity >= max_quantity. ... ok
+test_mt04_remove_product_skips_missing_check (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt04_remove_product_skips_missing_check)
+MT-04: Mutant returns success when barcode is not in basket. ... ok
+test_mt05_remove_products_allows_duplicates (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt05_remove_products_allows_duplicates)
+MT-05: Mutant ignores duplicate barcodes in removal list. ... ok
+test_mt06_remove_products_partial_removal_on_failure (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt06_remove_products_partial_removal_on_failure)
+MT-06: Mutant pops valid item before rejecting invalid barcode. ... ok
+test_mt07_calculate_subtotal_adds_instead_of_multiplies (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt07_calculate_subtotal_adds_instead_of_multiplies)
+MT-07: Mutant changes unit_price * quantity to unit_price + quantity. ... ok
+test_mt08_calculate_total_adds_discount_instead_of_subtracts (whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt08_calculate_total_adds_discount_instead_of_subtracts)
+MT-08: Mutant changes subtotal - discount to subtotal + discount. ... ok
+test_st01_successful_product_addition (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st01_successful_product_addition)
+ST-01: Execute successful product addition statements. ... ok
+test_st02_existing_product_update (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st02_existing_product_update)
+ST-02: Execute existing product quantity update. ... ok
+test_st03_invalid_product_type (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st03_invalid_product_type)
+ST-03: Execute invalid product information rejection. ... ok
+test_st04_missing_product_fields (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st04_missing_product_fields)
+ST-04: Execute incomplete product information rejection. ... ok
+test_st05_invalid_product_name (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st05_invalid_product_name)
+ST-05: Execute invalid product name rejection. ... ok
+test_st06_price_conversion_exception (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st06_price_conversion_exception)
+ST-06: Execute price conversion exception handler. ... ok
+test_st07_negative_product_price (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st07_negative_product_price)
+ST-07: Execute negative price rejection. ... ok
+test_st08_non_finite_product_price (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st08_non_finite_product_price)
+ST-08: Execute non-finite price rejection. ... ok
+test_st09_invalid_stock_information (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st09_invalid_stock_information)
+ST-09: Execute invalid stock information rejection. ... ok
+test_st10_invalid_maximum_quantity (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st10_invalid_maximum_quantity)
+ST-10: Execute invalid quantity restriction rejection. ... ok
+test_st11_invalid_availability_information (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st11_invalid_availability_information)
+ST-11: Execute invalid availability information rejection. ... ok
+test_st12_empty_basket_retrieval (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st12_empty_basket_retrieval)
+ST-12: Execute retrieval of an empty basket. ... ok
+test_st13_internal_basket_data_protection (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st13_internal_basket_data_protection)
+ST-13: Verify returned basket data is an independent copy. ... ok
+test_st14_consistent_failure_response (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st14_consistent_failure_response)
+ST-14: Execute the failure response helper. ... ok
+test_st15_returned_product_data_protection (whitebox.statement_testing.test_bpp01_statement.TestBPP01StatementTesting.test_st15_returned_product_data_protection)
+ST-15: Verify returned product cannot modify basket data. ... ok
+test_st01_successful_quantity_increase (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st01_successful_quantity_increase)
+ST-01: Execute successful quantity update statements. ... ok
+test_st02_invalid_barcode_type (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st02_invalid_barcode_type)
+ST-02: Execute invalid barcode type return statement. ... ok
+test_st03_to_st06_quantity_validation (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st03_to_st06_quantity_validation)
+Execute quantity validation failure statements. ... ok
+test_st07_invalid_product_information (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st07_invalid_product_information)
+ST-07: Execute invalid product information statement. ... ok
+test_st08_to_st11_catalogue_validation (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st08_to_st11_catalogue_validation)
+Execute catalogue validation statements. ... ok
+test_st12_to_st13_quantity_restrictions (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st12_to_st13_quantity_restrictions)
+Execute stock and maximum quantity rejection statements. ... ok
+test_st14_to_st17_invalid_single_removal (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st14_to_st17_invalid_single_removal)
+Execute individual removal rejection statements. ... ok
+test_st18_successful_single_removal (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st18_successful_single_removal)
+Execute successful individual removal statements. ... ok
+test_st19_to_st25_invalid_multiple_removal (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st19_to_st25_invalid_multiple_removal)
+Execute multiple removal rejection statements. ... ok
+test_st26_successful_multiple_removal (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st26_successful_multiple_removal)
+Execute successful multiple removal statements. ... ok
+test_st27_calculate_subtotal (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st27_calculate_subtotal)
+Execute basket subtotal calculation statements. ... ok
+test_st28_calculate_discount (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st28_calculate_discount)
+Execute current discount calculation statement. ... ok
+test_st29_calculate_total (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st29_calculate_total)
+Execute final total calculation statements. ... ok
+test_st30_get_summary (whitebox.statement_testing.test_bpp02_statement.TestBPP02StatementTesting.test_st30_get_summary)
+Execute basket summary statements. ... ok
+test_se01_invalid_quantity_path (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se01_invalid_quantity_path)
+SE-01: Solve the invalid quantity path. ... 
+SE-01 | q=0, e=0, s=1, m=1 | Result: Quantity must be a positive integer.
+ok
+test_se02_insufficient_stock_path (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se02_insufficient_stock_path)
+SE-02: Solve the insufficient stock path. ... 
+SE-02 | q=2, e=0, s=1, m=2 | Result: Insufficient product stock.
+ok
+test_se03_maximum_quantity_path (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se03_maximum_quantity_path)
+SE-03: Solve the maximum quantity path. ... 
+SE-03 | q=2, e=0, s=2, m=1 | Result: Maximum quantity exceeded.
+ok
+test_se04_successful_addition_path (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se04_successful_addition_path)
+SE-04: Solve the successful addition path. ... 
+SE-04 | q=1, e=0, s=1, m=1 | Result: Milk added successfully. Unit price: £1.50. Basket quantity: 1. 
+ok
+test_se05_existing_quantity_success (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se05_existing_quantity_success)
+SE-05: Solve a successful repeated scan. ... 
+SE-05 | q=1, e=1, s=2, m=2 | Result: Milk added successfully. Unit price: £1.50. Basket quantity: 2. 
+ok
+test_se06_existing_quantity_maximum (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se06_existing_quantity_maximum)
+SE-06: Solve a repeated scan exceeding maximum. ... 
+SE-06 | q=1, e=1, s=2, m=1 | Result: Maximum quantity exceeded.
+ok
+test_se07_existing_quantity_stock (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se07_existing_quantity_stock)
+SE-07: Solve a repeated scan exceeding stock. ... 
+SE-07 | q=1, e=1, s=1, m=2 | Result: Insufficient product stock.
+ok
+test_se08_exact_boundary_path (whitebox.symbolic_execution.test_bpp01_symbolic.TestBPP01SymbolicExecution.test_se08_exact_boundary_path)
+SE-08: Solve the exact stock and maximum boundary. ... 
+SE-08 | q=1, e=0, s=1, m=1 | Result: Milk added successfully. Unit price: £1.50. Basket quantity: 1. 
+ok
+test_se01_valid_quantity_within_limits (whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se01_valid_quantity_within_limits)
+SE-01: q > 0 AND q <= stock (10) AND q <= max_quantity (5). ... ok
+test_se02_invalid_non_positive_quantity (whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se02_invalid_non_positive_quantity)
+SE-02: Negated positivity constraint (q <= 0). ... ok
+test_se03_exceeds_stock_constraint (whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se03_exceeds_stock_constraint)
+SE-03: q > 0 AND q > stock (4) AND q <= max_quantity (10). ... ok
+test_se04_exceeds_max_quantity_constraint (whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se04_exceeds_max_quantity_constraint)
+SE-04: q > 0 AND q <= stock (10) AND q > max_quantity (5). ... ok
+test_se05_exact_stock_boundary (whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se05_exact_stock_boundary)
+SE-05: q == stock (4) AND q <= max_quantity (10). ... ok
+test_se06_exact_max_quantity_boundary (whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se06_exact_max_quantity_boundary)
+SE-06: q == max_quantity (5) AND q <= stock (10). ... ok
+
+----------------------------------------------------------------------
+Ran 278 tests in 0.201s
+
+OK

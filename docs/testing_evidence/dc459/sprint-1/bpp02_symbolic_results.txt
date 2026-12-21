@@ -1,0 +1,17 @@
+test_se01_valid_quantity_within_limits (dc459.test.whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se01_valid_quantity_within_limits)
+SE-01: q > 0 AND q <= stock (10) AND q <= max_quantity (5). ... ok
+test_se02_invalid_non_positive_quantity (dc459.test.whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se02_invalid_non_positive_quantity)
+SE-02: Negated positivity constraint (q <= 0). ... ok
+test_se03_exceeds_stock_constraint (dc459.test.whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se03_exceeds_stock_constraint)
+SE-03: q > 0 AND q > stock (4) AND q <= max_quantity (10). ... ok
+test_se04_exceeds_max_quantity_constraint (dc459.test.whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se04_exceeds_max_quantity_constraint)
+SE-04: q > 0 AND q <= stock (10) AND q > max_quantity (5). ... ok
+test_se05_exact_stock_boundary (dc459.test.whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se05_exact_stock_boundary)
+SE-05: q == stock (4) AND q <= max_quantity (10). ... ok
+test_se06_exact_max_quantity_boundary (dc459.test.whitebox.symbolic_execution.test_bpp02_symbolic.TestBPP02SymbolicExecution.test_se06_exact_max_quantity_boundary)
+SE-06: q == max_quantity (5) AND q <= stock (10). ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.033s
+
+OK

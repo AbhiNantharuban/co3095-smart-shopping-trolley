@@ -1,0 +1,21 @@
+test_mt01_update_quantity_zero_allowed (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt01_update_quantity_zero_allowed)
+MT-01: Mutant changes quantity <= 0 to quantity < 0. ... ok
+test_mt02_update_quantity_stock_boundary_off_by_one (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt02_update_quantity_stock_boundary_off_by_one)
+MT-02: Mutant changes quantity > stock to quantity >= stock. ... ok
+test_mt03_update_quantity_max_boundary_off_by_one (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt03_update_quantity_max_boundary_off_by_one)
+MT-03: Mutant changes quantity > max_quantity to quantity >= max_quantity. ... ok
+test_mt04_remove_product_skips_missing_check (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt04_remove_product_skips_missing_check)
+MT-04: Mutant returns success when barcode is not in basket. ... ok
+test_mt05_remove_products_allows_duplicates (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt05_remove_products_allows_duplicates)
+MT-05: Mutant ignores duplicate barcodes in removal list. ... ok
+test_mt06_remove_products_partial_removal_on_failure (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt06_remove_products_partial_removal_on_failure)
+MT-06: Mutant pops valid item before rejecting invalid barcode. ... ok
+test_mt07_calculate_subtotal_adds_instead_of_multiplies (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt07_calculate_subtotal_adds_instead_of_multiplies)
+MT-07: Mutant changes unit_price * quantity to unit_price + quantity. ... ok
+test_mt08_calculate_total_adds_discount_instead_of_subtracts (dc459.test.whitebox.mutation_testing.test_bpp02_mutation.TestBPP02MutationTesting.test_mt08_calculate_total_adds_discount_instead_of_subtracts)
+MT-08: Mutant changes subtotal - discount to subtotal + discount. ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
