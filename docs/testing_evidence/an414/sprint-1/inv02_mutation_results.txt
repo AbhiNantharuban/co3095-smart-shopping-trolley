@@ -1,0 +1,29 @@
+test_original_implementation (an414.test.whitebox.mutation_testing.test_product_updates_mutation.TestProductUpdatesMutation.test_original_implementation) ... ok
+test_selected_mutants (an414.test.whitebox.mutation_testing.test_product_updates_mutation.TestProductUpdatesMutation.test_selected_mutants) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.063s
+
+OK
+
+Baseline: 42 tests
+
+MT01: KILLED | Tests: 42 | Failures: 2 | Errors: 0
+
+MT02: KILLED | Tests: 42 | Failures: 3 | Errors: 0
+
+MT03: KILLED | Tests: 42 | Failures: 0 | Errors: 5
+
+MT04: KILLED | Tests: 42 | Failures: 7 | Errors: 1
+
+MT05: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT06: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT07: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT08: KILLED | Tests: 42 | Failures: 2 | Errors: 8
+
+MT09: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT10: KILLED | Tests: 42 | Failures: 8 | Errors: 0
