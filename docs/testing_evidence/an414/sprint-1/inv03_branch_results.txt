@@ -1,0 +1,18 @@
+test_br01_barcode_type_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br01_barcode_type_branches) ... ok
+test_br02_product_lookup_paths (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br02_product_lookup_paths) ... ok
+test_br03_active_status_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br03_active_status_branches) ... ok
+test_br04_quantity_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br04_quantity_branches) ... ok
+test_br05_capacity_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br05_capacity_branches) ... ok
+test_br06_supplier_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br06_supplier_branches) ... ok
+test_br07_delivery_reference_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br07_delivery_reference_branches) ... ok
+test_br08_duplicate_delivery_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br08_duplicate_delivery_branches) ... ok
+test_br09_batch_identifier_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br09_batch_identifier_branches) ... ok
+test_br10_required_expiry_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br10_required_expiry_branches) ... ok
+test_br11_optional_expiry_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br11_optional_expiry_branches) ... ok
+test_br12_expiry_type_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br12_expiry_type_branches) ... ok
+test_br13_expired_date_branches (an414.test.whitebox.branch_testing.test_stock_replenishment_branches.TestStockReplenishmentBranches.test_br13_expired_date_branches) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.010s
+
+OK
