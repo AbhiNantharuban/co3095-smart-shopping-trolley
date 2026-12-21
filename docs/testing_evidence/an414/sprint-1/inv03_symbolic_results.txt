@@ -1,0 +1,11 @@
+test_se13_valid_perishable_delivery (an414.test.whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se13_valid_perishable_delivery) ... ok
+test_se14_non_perishable_without_expiry (an414.test.whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se14_non_perishable_without_expiry) ... ok
+test_se15_non_perishable_with_expiry (an414.test.whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se15_non_perishable_with_expiry) ... ok
+test_se16_expiry_required_for_non_perishable (an414.test.whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se16_expiry_required_for_non_perishable) ... ok
+test_se17_successful_delivery_record (an414.test.whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se17_successful_delivery_record) ... ok
+test_symbolic_rejection_paths (an414.test.whitebox.symbolic_execution.test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_symbolic_rejection_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
