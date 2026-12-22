@@ -116,3 +116,92 @@ class CustomerAccounts:
         customer["failed_attempts"] = 0
 
         return True, "Login successful"
+
+
+    def update_customer(self, email, current_password, new_name,
+                        new_email, new_phone, new_password=None,
+                        confirm_password=None):
+
+        email = email.strip().lower()
+
+        # Check customer account
+        if email not in self.customers:
+            return False, "Customer account not found"
+
+        customer = self.customers[email]
+
+        if customer["locked"]:
+            return False, "Customer account is locked"
+
+        authenticated, message = self.login_customer(
+            email, current_password
+        )
+
+        if not authenticated:
+            return False, message
+
+        new_name = new_name.strip()
+        new_email = new_email.strip().lower()
+        new_phone = new_phone.strip()
+
+        # Validate any updated customer details
+        if not new_name:
+            return False, "Customer name is required"
+
+        if not re.fullmatch(
+                r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", new_email):
+            return False, "Invalid email address"
+
+        if new_email != email and new_email in self.customers:
+            return False, "Email address is already registered"
+
+        if not re.fullmatch(r"07[0-9]{9}", new_phone):
+            return False, "Invalid phone number"
+
+        # Validate new password if user provided one
+        if new_password is not None or confirm_password is not None:
+
+            if new_password is None or confirm_password is None:
+                return False, "Both new password fields are required"
+
+            if len(new_password) < 8:
+                return False, "Password must contain at least 8 characters"
+
+            if not any(char.isupper() for char in new_password):
+                return False, "Password must contain an uppercase letter"
+
+            if not any(char.islower() for char in new_password):
+                return False, "Password must contain a lowercase letter"
+
+            if not any(char.isdigit() for char in new_password):
+                return False, "Password must contain a number"
+
+            if not any(char in "!@#$%^&*()-_+=?"
+                       for char in new_password):
+                return False, "Password must contain a special character"
+
+            if new_password != confirm_password:
+                return False, "Passwords do not match"
+
+            salt = secrets.token_hex(16)
+
+            password_hash = hashlib.pbkdf2_hmac(
+                "sha256",
+                new_password.encode(),
+                bytes.fromhex(salt),
+                600000
+            ).hex()
+
+            customer["salt"] = salt
+            customer["password_hash"] = password_hash
+
+        # Update the details after validation is complete
+        customer["name"] = new_name
+        customer["email"] = new_email
+        customer["phone"] = new_phone
+
+        if new_email != email:
+            self.customers[new_email] = customer
+            del self.customers[email]
+
+        return True, "Customer information updated successfully"
