@@ -1,0 +1,30 @@
+
+# ACC-01 AHMED G Customer Account Registration
+
+Customer Name:
+    Valid name.
+    Empty name. [error]
+    Whitespace only. [error]
+
+Email Address:
+    Valid email.
+    Invalid email. [error]
+    Empty email. [error]
+    Duplicate email. [error]
+
+Phone Number:
+    Valid phone number.
+    Invalid phone number. [error]
+    Empty phone number. [error]
+
+Password:
+    Valid password.
+    Too short. [error]
+    Missing uppercase letter. [error]
+    Missing lowercase letter. [error]
+    Missing number. [error]
+    Missing special character. [error]
+
+Password Confirmation:
+    Matching password.
+    Non-matching password. [error]
