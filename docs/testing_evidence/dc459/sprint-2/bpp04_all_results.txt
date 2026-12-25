@@ -1,0 +1,36 @@
+test_bva01_budget_zero_rejected (blackbox.boundary_value_analysis.test_bpp04_bva.TestBPP04BoundaryValueAnalysis.test_bva01_budget_zero_rejected) ... ok
+test_bva02_budget_min_penny_accepted (blackbox.boundary_value_analysis.test_bpp04_bva.TestBPP04BoundaryValueAnalysis.test_bva02_budget_min_penny_accepted) ... ok
+test_bva03_below_80_percent_is_ok (blackbox.boundary_value_analysis.test_bpp04_bva.TestBPP04BoundaryValueAnalysis.test_bva03_below_80_percent_is_ok) ... ok
+test_bva04_at_80_percent_is_warning (blackbox.boundary_value_analysis.test_bpp04_bva.TestBPP04BoundaryValueAnalysis.test_bva04_at_80_percent_is_warning) ... ok
+test_bva05_below_100_percent_is_warning (blackbox.boundary_value_analysis.test_bpp04_bva.TestBPP04BoundaryValueAnalysis.test_bva05_below_100_percent_is_warning) ... ok
+test_bva06_at_100_percent_is_reached (blackbox.boundary_value_analysis.test_bpp04_bva.TestBPP04BoundaryValueAnalysis.test_bva06_at_100_percent_is_reached) ... ok
+test_bva07_above_100_percent_is_exceeded (blackbox.boundary_value_analysis.test_bpp04_bva.TestBPP04BoundaryValueAnalysis.test_bva07_above_100_percent_is_exceeded) ... ok
+test_cp01_set_then_update_budget (blackbox.category_partition.test_bpp04_cp.TestBPP04CategoryPartition.test_cp01_set_then_update_budget) ... ok
+test_cp02_discount_reduces_warning_to_ok (blackbox.category_partition.test_bpp04_cp.TestBPP04CategoryPartition.test_cp02_discount_reduces_warning_to_ok) ... ok
+test_cp03_discount_larger_than_total_clamps_to_zero (blackbox.category_partition.test_bpp04_cp.TestBPP04CategoryPartition.test_cp03_discount_larger_than_total_clamps_to_zero) ... ok
+test_cp04_invalid_basket_total_and_discount (blackbox.category_partition.test_bpp04_cp.TestBPP04CategoryPartition.test_cp04_invalid_basket_total_and_discount) ... ok
+test_rt01_random_budgets_and_totals (blackbox.random_testing.test_bpp04_random.TestBPP04RandomTesting.test_rt01_random_budgets_and_totals) ... ok
+test_rt02_random_invalid_budgets_preserve_existing (blackbox.random_testing.test_bpp04_random.TestBPP04RandomTesting.test_rt02_random_invalid_budgets_preserve_existing) ... ok
+test_bt01_set_and_update_braches (whitebox.branch_testing.test_bpp04_branch.TestBPP04BranchTesting.test_bt01_set_and_update_braches) ... ok
+test_bt02_status_braches (whitebox.branch_testing.test_bpp04_branch.TestBPP04BranchTesting.test_bt02_status_braches) ... ok
+test_cc01_concrete_and_negated_budget_paths (whitebox.concolic_testing.test_bpp04_concolic.TestBPP04ConcolicTesting.test_cc01_concrete_and_negated_budget_paths) ... ok
+test_cc02_concrete_and_negated_threshold_paths (whitebox.concolic_testing.test_bpp04_concolic.TestBPP04ConcolicTesting.test_cc02_concrete_and_negated_threshold_paths) ... ok
+test_cc03_discount_recalculation_path (whitebox.concolic_testing.test_bpp04_concolic.TestBPP04ConcolicTesting.test_cc03_discount_recalculation_path) ... ok
+test_ct01_validation_conditions (whitebox.condition_testing.test_bpp04_condition.TestBPP04ConditionTesting.test_ct01_validation_conditions) ... ok
+test_lt01_sequential_basket_updates (whitebox.loop_testing.test_bpp04_loop.TestBPP04LoopTesting.test_lt01_sequential_basket_updates)
+Simulate repeated product additions/removals recalculating budget status. ... ok
+test_mt01_warning_threshold_is_80_not_90 (whitebox.mutation_testing.test_bpp04_mutation.TestBPP04MutationTesting.test_mt01_warning_threshold_is_80_not_90) ... ok
+test_mt02_remaining_subtracts_not_adds (whitebox.mutation_testing.test_bpp04_mutation.TestBPP04MutationTesting.test_mt02_remaining_subtracts_not_adds) ... ok
+test_mt03_discount_subtracts_from_total (whitebox.mutation_testing.test_bpp04_mutation.TestBPP04MutationTesting.test_mt03_discount_subtracts_from_total) ... ok
+test_mt04_zero_budget_rejected (whitebox.mutation_testing.test_bpp04_mutation.TestBPP04MutationTesting.test_mt04_zero_budget_rejected) ... ok
+test_st01_init_invalid_raises (whitebox.statement_testing.test_bpp04_statement.TestBPP04StatementTesting.test_st01_init_invalid_raises) ... ok
+test_st02_validate_amount_paths (whitebox.statement_testing.test_bpp04_statement.TestBPP04StatementTesting.test_st02_validate_amount_paths) ... ok
+test_st03_remove_and_all_status_paths (whitebox.statement_testing.test_bpp04_statement.TestBPP04StatementTesting.test_st03_remove_and_all_status_paths) ... ok
+test_se01_ok_region (whitebox.symbolic_execution.test_bpp04_symbolic.TestBPP04SymbolicExecution.test_se01_ok_region) ... ok
+test_se02_warning_region (whitebox.symbolic_execution.test_bpp04_symbolic.TestBPP04SymbolicExecution.test_se02_warning_region) ... ok
+test_se03_exceeded_region (whitebox.symbolic_execution.test_bpp04_symbolic.TestBPP04SymbolicExecution.test_se03_exceeded_region) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.019s
+
+OK
