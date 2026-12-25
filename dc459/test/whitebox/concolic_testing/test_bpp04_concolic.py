@@ -1,0 +1,30 @@
+import unittest
+from decimal import Decimal
+from source.basket.budget import BudgetManager
+
+
+class TestBPP04ConcolicTesting(unittest.TestCase):
+    def test_cc01_concrete_and_negated_budget_paths(self):
+        bm = BudgetManager()
+        self.assertTrue(bm.set_budget("100.00")["success"])
+        self.assertFalse(bm.set_budget("0.00")["success"])
+        self.assertFalse(bm.set_budget("-1.00")["success"])
+        self.assertEqual(bm.budget, Decimal("100.00"))
+
+    def test_cc02_concrete_and_negated_threshold_paths(self):
+        bm = BudgetManager("100.00")
+        self.assertEqual(bm.calculate_status("50.00")["status"], "OK")
+        self.assertEqual(bm.calculate_status("79.99")["status"], "OK")
+        self.assertEqual(bm.calculate_status("80.00")["status"], "WARNING")
+        self.assertEqual(bm.calculate_status("99.99")["status"], "WARNING")
+        self.assertEqual(bm.calculate_status("100.00")["status"], "REACHED")
+        self.assertEqual(bm.calculate_status("100.01")["status"], "EXCEEDED")
+
+    def test_cc03_discount_recalculation_path(self):
+        bm = BudgetManager("100.00")
+        self.assertEqual(bm.calculate_status("90.00")["status"], "WARNING")
+        self.assertEqual(bm.calculate_status("90.00", discount="15.00")["status"], "OK")
+
+
+if __name__ == "__main__":
+    unittest.main()
