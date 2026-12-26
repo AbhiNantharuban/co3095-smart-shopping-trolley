@@ -1,0 +1,29 @@
+test_bva01_bogof_min_qty_boundaries (blackbox.boundary_value_analysis.test_bpp05_bva.TestBPP05BoundaryValueAnalysis.test_bva01_bogof_min_qty_boundaries) ... ok
+test_bva02_date_boundaries (blackbox.boundary_value_analysis.test_bpp05_bva.TestBPP05BoundaryValueAnalysis.test_bva02_date_boundaries) ... ok
+test_bva03_redemption_limit_boundary (blackbox.boundary_value_analysis.test_bpp05_bva.TestBPP05BoundaryValueAnalysis.test_bva03_redemption_limit_boundary) ... ok
+test_bva04_quantity_below_and_at_min (blackbox.boundary_value_analysis.test_bpp05_bva.TestBPP05BoundaryValueAnalysis.test_bva04_quantity_below_and_at_min) ... ok
+test_cp01_update_valid_and_invalid_preserves_existing (blackbox.category_partition.test_bpp05_cp.TestBPP05CategoryPartition.test_cp01_update_valid_and_invalid_preserves_existing) ... ok
+test_cp02_duplicate_products_normalised (blackbox.category_partition.test_bpp05_cp.TestBPP05CategoryPartition.test_cp02_duplicate_products_normalised) ... ok
+test_cp03_duplicate_promo_id_rejected (blackbox.category_partition.test_bpp05_cp.TestBPP05CategoryPartition.test_cp03_duplicate_promo_id_rejected) ... ok
+test_ep01_create_valid_bogof (blackbox.equivalence_partitioning.test_bpp05_ep.TestBpp05EquivalencePartitioning.test_ep01_create_valid_bogof) ... ok
+test_ep02_create_valid_fixed_bundle (blackbox.equivalence_partitioning.test_bpp05_ep.TestBpp05EquivalencePartitioning.test_ep02_create_valid_fixed_bundle) ... ok
+test_ep03_invalid_promo_type (blackbox.equivalence_partitioning.test_bpp05_ep.TestBpp05EquivalencePartitioning.test_ep03_invalid_promo_type) ... ok
+test_ep04_invalid_dates_rejected (blackbox.equivalence_partitioning.test_bpp05_ep.TestBpp05EquivalencePartitioning.test_ep04_invalid_dates_rejected) ... ok
+test_ep05_apply_bogof_and_fixed_bundle (blackbox.equivalence_partitioning.test_bpp05_ep.TestBpp05EquivalencePartitioning.test_ep05_apply_bogof_and_fixed_bundle) ... ok
+test_ep06_ineligible_product_and_deactivated_promo (blackbox.equivalence_partitioning.test_bpp05_ep.TestBpp05EquivalencePartitioning.test_ep06_ineligible_product_and_deactivated_promo) ... ok
+test_rt01_random_fixed_bundle_discounts (blackbox.random_testing.test_bpp05_random.TestBPP05RandomTesting.test_rt01_random_fixed_bundle_discounts) ... ok
+test_bt01_all_main_branches (whitebox.branch_testing.test_bpp05_branch.TestBPP05BranchTesting.test_bt01_all_main_branches) ... ok
+test_cc01_concrete_and_negated_paths (whitebox.concolic_testing.test_bpp05_concolic.TestBPP05ConcolicTesting.test_cc01_concrete_and_negated_paths) ... ok
+test_ct01_boolean_and_non_finite_conditions (whitebox.condition_testing.test_bpp05_condition.TestBPP05ConditionTesting.test_ct01_boolean_and_non_finite_conditions) ... ok
+test_lt01_multiple_products_and_redemptions (whitebox.loop_testing.test_bpp05_loop.TestBPP05LoopTesting.test_lt01_multiple_products_and_redemptions) ... ok
+test_mt01_bogof_discount_not_zero (whitebox.mutation_testing.test_bpp05_mutation.TestBPP05MutationTesting.test_mt01_bogof_discount_not_zero) ... ok
+test_mt02_fixed_bundle_discount_subtracts (whitebox.mutation_testing.test_bpp05_mutation.TestBPP05MutationTesting.test_mt02_fixed_bundle_discount_subtracts) ... ok
+test_st01_build_validation_errors (whitebox.statement_testing.test_bpp05_statement.TestBPP05StatementTesting.test_st01_build_validation_errors) ... ok
+test_st02_update_deactivate_apply_errors (whitebox.statement_testing.test_bpp05_statement.TestBPP05StatementTesting.test_st02_update_deactivate_apply_errors) ... ok
+test_se01_valid_bogof_quantity (whitebox.symbolic_execution.test_bpp05_symbolic.TestBPP05SymbolicExecution.test_se01_valid_bogof_quantity) ... ok
+test_se02_negated_bogof_quantity (whitebox.symbolic_execution.test_bpp05_symbolic.TestBPP05SymbolicExecution.test_se02_negated_bogof_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.023s
+
+OK
