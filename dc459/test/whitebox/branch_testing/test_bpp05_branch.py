@@ -1,9 +1,17 @@
+"""
+White-box Testing Technique: Branch Testing (BT)
+Module Under Test: source/basket/promotions.py (PromotionManager)
+Tools: Python unittest, coverage.py
+Purpose: Cover true/false decision outcomes across BOGOF, FIXED_BUNDLE, update, and deactivate branches.
+"""
+
 import unittest
 from datetime import date
 from source.basket.promotions import PromotionManager
 
 
 class TestBPP05BranchTesting(unittest.TestCase):
+    # BT: cover successful create, apply (BOGOF & FIXED_BUNDLE), update, and deactivate branches
     def test_bt01_all_main_branches(self):
         pm = PromotionManager()
         s, e = date(2026, 12, 1), date(2026, 12, 31)
