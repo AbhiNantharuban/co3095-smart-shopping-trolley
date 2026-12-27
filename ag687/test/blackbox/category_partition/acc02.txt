@@ -1,0 +1,19 @@
+
+Email Address:
+    Registered email.
+    Unregistered email. [error]
+    Empty email. [error]
+
+Password:
+    Correct password.
+    Incorrect password.
+    Empty password. [error]
+
+Account Status:
+    Unlocked account.
+    Locked account. [error]
+
+Failed Attempts:
+    Zero failed attempts.
+    One failed attempt.
+    Two failed attempts.
