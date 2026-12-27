@@ -1,3 +1,10 @@
+"""
+Black-box Testing Technique: Random Testing (RT)
+Module Under Test: source/basket/promotions.py (PromotionManager)
+Tools: Python unittest, coverage.py, random (seeded=42)
+Purpose: Verify discount and total invariants hold across 20 randomly generated FIXED_BUNDLE scenarios.
+"""
+
 import random
 import unittest
 from datetime import date
@@ -6,6 +13,7 @@ from source.basket.promotions import PromotionManager
 
 
 class TestBPP05RandomTesting(unittest.TestCase):
+    # RT: seeded random quantities/prices always satisfy discount >= 0 and final = original - discount
     def test_rt01_random_fixed_bundle_discounts(self):
         rng = random.Random(42)
         start = date(2026, 12, 1)
