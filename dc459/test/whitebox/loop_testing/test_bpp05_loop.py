@@ -1,9 +1,17 @@
+"""
+White-box Testing Technique: Loop Testing (LT)
+Module Under Test: source/basket/promotions.py (PromotionManager)
+Tools: Python unittest, coverage.py
+Purpose: Verify repeated iterations across multiple eligible products until the redemption limit is reached.
+"""
+
 import unittest
 from datetime import date
 from source.basket.promotions import PromotionManager
 
 
 class TestBPP05LoopTesting(unittest.TestCase):
+    # LT: iterate through 3 eligible products up to redemption limit, then verify 4th fails
     def test_lt01_multiple_products_and_redemptions(self):
         pm = PromotionManager()
         s, e = date(2026, 12, 1), date(2026, 12, 31)
