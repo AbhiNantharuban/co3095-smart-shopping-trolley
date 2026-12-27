@@ -1,8 +1,16 @@
+"""
+White-box Testing Technique: Loop Testing (LT)
+Module Under Test: source/basket/budget.py (BudgetManager)
+Tools: Python unittest, coverage.py
+Purpose: Verify repeated sequential iterations of basket total updates recalculating budget status across all thresholds.
+"""
+
 import unittest
 from source.basket.budget import BudgetManager
 
 
 class TestBPP04LoopTesting(unittest.TestCase):
+    # LT: iterate through 7 sequential basket total updates verifying status transitions (OK -> WARNING -> REACHED -> EXCEEDED -> OK)
     def test_lt01_sequential_basket_updates(self):
         """Simulate repeated product additions/removals recalculating budget status."""
         bm = BudgetManager("100.00")
