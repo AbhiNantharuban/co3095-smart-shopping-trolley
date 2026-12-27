@@ -1,0 +1,60 @@
+
+Test Case 1  		<error>
+   Customer Name :  Empty name
+
+
+Test Case 2  		<error>
+   Customer Name :  Whitespace only
+
+
+Test Case 3  		<error>
+   Email Address :  Invalid email
+
+
+Test Case 4  		<error>
+   Email Address :  Empty email
+
+
+Test Case 5  		<error>
+   Email Address :  Duplicate email
+
+
+Test Case 6  		<error>
+   Phone Number :  Invalid phone number
+
+
+Test Case 7  		<error>
+   Phone Number :  Empty phone number
+
+
+Test Case 8  		<error>
+   Password :  Too short
+
+
+Test Case 9  		<error>
+   Password :  Missing uppercase letter
+
+
+Test Case 10 		<error>
+   Password :  Missing lowercase letter
+
+
+Test Case 11 		<error>
+   Password :  Missing number
+
+
+Test Case 12 		<error>
+   Password :  Missing special character
+
+
+Test Case 13 		<error>
+   Password Confirmation :  Non-matching password
+
+
+Test Case 14 		(Key = 1.1.1.1.1.)
+   Customer Name         :  Valid name
+   Email Address         :  Valid email
+   Phone Number          :  Valid phone number
+   Password              :  Valid password
+   Password Confirmation :  Matching password
+

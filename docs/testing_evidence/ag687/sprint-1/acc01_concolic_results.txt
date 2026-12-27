@@ -1,0 +1,16 @@
+test_initial_concrete_input (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_confirmation_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_email_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_length_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_lowercase_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_name_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_number_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_phone_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_special_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_unique_email_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+test_negate_uppercase_condition (ag687.test.whitebox.concolic_testing.test_acc01.TestRegistrationConcolic) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.206s
+
+OK

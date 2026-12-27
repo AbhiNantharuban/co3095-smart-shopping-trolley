@@ -8,8 +8,10 @@ class CustomerAccounts:
     def __init__(self):
         self.customers = {}
 
-    def register_customer(self, name, email, phone, password,
-                          confirm_password):
+    def register_customer(
+        self, name: str, email: str,
+        phone: str, password: str,
+        confirm_password: str):
 
         name = name.strip()
         email = email.strip().lower()
