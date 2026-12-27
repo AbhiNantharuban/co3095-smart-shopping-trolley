@@ -1,0 +1,12 @@
+test_account_locking_path (ag687.test.whitebox.symbolic_execution.test_acc02.TestLoginSymbolic) ... ok
+test_empty_email_path (ag687.test.whitebox.symbolic_execution.test_acc02.TestLoginSymbolic) ... ok
+test_empty_password_path (ag687.test.whitebox.symbolic_execution.test_acc02.TestLoginSymbolic) ... ok
+test_incorrect_password_path (ag687.test.whitebox.symbolic_execution.test_acc02.TestLoginSymbolic) ... ok
+test_locked_account_path (ag687.test.whitebox.symbolic_execution.test_acc02.TestLoginSymbolic) ... ok
+test_successful_login_path (ag687.test.whitebox.symbolic_execution.test_acc02.TestLoginSymbolic) ... ok
+test_unknown_email_path (ag687.test.whitebox.symbolic_execution.test_acc02.TestLoginSymbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.562s
+
+OK

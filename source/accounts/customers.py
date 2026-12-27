@@ -77,8 +77,7 @@ class CustomerAccounts:
 
         return True, "Customer account created successfully"
 
-
-    def login_customer(self, email, password):
+    def login_customer(self, email: str, password: str):
 
         email = email.strip().lower()
 

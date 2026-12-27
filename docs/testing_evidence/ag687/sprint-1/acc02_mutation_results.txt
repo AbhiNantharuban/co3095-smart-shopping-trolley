@@ -1,0 +1,34 @@
+ACC-02 Mutation Testing
+
+Tool: Pynguin 0.48.0
+Method: Mutation Analysis
+Module: source.accounts.customers
+Seed: 0
+
+Results:
+
+Total mutants: 325
+Killed mutants: 4
+Surviving mutants: 321
+Mutation score: 1.23%
+
+Killed mutant IDs: 45, 47, 69, 73
+
+Generated tests: 7
+Passed tests: 7
+Failed tests: 0
+
+Pynguin branch coverage: 13.48%
+Combined module coverage using coverage.py: 20%
+
+Evaluation:
+
+Although all seven generated tests passed, only four mutants were killed. The automatically generated inputs did not reach the password verification and account locking sections of the login function.
+
+Execution timeouts were also reported during test generation.
+
+The mutation analysis was performed on the entire customer accounts module, including registration and account updates. Therefore, the mutation score is not specific to ACC-02.
+
+The manually designed tests provided better coverage of the login functionality than the automatically generated tests.
+
+Sprint allocation: Sprint 1

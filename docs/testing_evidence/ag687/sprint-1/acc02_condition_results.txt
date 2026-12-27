@@ -1,0 +1,15 @@
+test_account_locked (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_account_unlocked (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_both_credentials_empty (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_both_credentials_provided (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_email_not_registered (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_only_email_empty (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_only_password_empty (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_password_correct_counter_reset (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_password_incorrect_at_threshold (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+test_password_incorrect_below_threshold (ag687.test.whitebox.condition_testing.test_acc02.TestLoginConditions) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.882s
+
+OK

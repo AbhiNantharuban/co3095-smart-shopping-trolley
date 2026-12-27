@@ -1,0 +1,13 @@
+test_initial_concrete_execution (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+test_negate_attempt_threshold_condition (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+test_negate_email_condition (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+test_negate_password_condition (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+test_negate_password_match_condition (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+test_negate_registered_email_condition (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+test_negate_unlocked_condition (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+test_successful_login_after_failed_attempts (ag687.test.whitebox.concolic_testing.test_acc02.TestLoginConcolic) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.988s
+
+OK
