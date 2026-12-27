@@ -1,9 +1,17 @@
+"""
+White-box Testing Technique: Condition Testing (CT)
+Module Under Test: source/basket/promotions.py (PromotionManager)
+Tools: Python unittest, coverage.py
+Purpose: Test individual atomic boolean conditions (bool masquerading as int, NaN, and Infinity values).
+"""
+
 import unittest
 from datetime import date
 from source.basket.promotions import PromotionManager
 
 
 class TestBPP05ConditionTesting(unittest.TestCase):
+    # CT: verify bool inputs and non-finite Decimal values (NaN, Infinity) evaluate as invalid
     def test_ct01_boolean_and_non_finite_conditions(self):
         pm = PromotionManager()
         s, e = date(2026, 12, 1), date(2026, 12, 31)
