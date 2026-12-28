@@ -1,0 +1,39 @@
+Customer Account:
+    Existing customer.
+    Unknown customer. [error]
+
+Requested Points:
+    Valid integer.
+    Invalid data type. [error]
+    Boolean value. [error]
+    Zero points. [error]
+    Negative points. [error]
+    Below minimum redemption. [error]
+
+Points Balance:
+    Sufficient balance.
+    Insufficient balance. [error]
+
+Points Expiry:
+    All required points unexpired.
+    All points expired. [error]
+    Insufficient unexpired points. [error]
+    Mixed batches with sufficient unexpired points.
+
+Basket Value:
+    Valid basket value.
+    Invalid data type. [error]
+    Zero basket value. [error]
+    Negative basket value. [error]
+    Infinite basket value. [error]
+    NaN basket value. [error]
+
+Discount Limit:
+    Below maximum discount.
+    Equal to maximum discount.
+    Above maximum discount. [error]
+    Above basket value. [error]
+
+Checkout Status:
+    Successful checkout.
+    Unsuccessful checkout. [error]

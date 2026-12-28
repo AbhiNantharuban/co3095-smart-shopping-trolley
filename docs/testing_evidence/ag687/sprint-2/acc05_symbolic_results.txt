@@ -1,0 +1,27 @@
+test_all_points_consumed (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_below_minimum (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_boolean_points (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_checkout_unsuccessful (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_discount_exceeds_basket (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_discount_exceeds_maximum (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_early_loop_termination (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_expired_points (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_infinite_basket (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_insufficient_balance (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_insufficient_unexpired_points (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_invalid_basket_type (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_invalid_points_type (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_mixed_expiry_batches (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_multiple_batch_redemption (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_nan_basket (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_negative_basket (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_negative_points (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_single_batch_redemption (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_unknown_customer (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_zero_basket (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+test_zero_points (ag687.test.whitebox.symbolic_execution.test_acc05.TestRedemptionSymbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 2.180s
+
+OK

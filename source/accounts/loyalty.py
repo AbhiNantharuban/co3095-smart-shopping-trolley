@@ -1,5 +1,6 @@
 # loyalty.py
 # ACC-04 - Loyalty Points Calculation
+# ACC-05 - Loyalty Points Redemption
 # Ahmed Gaffar (ag687)
 
 
@@ -18,6 +19,10 @@ class LoyaltyAccounts:
         "Gold": 3,
         "Platinum": 4
     }
+
+    POINT_VALUE = Decimal("0.01")
+    MINIMUM_REDEMPTION = 100
+    MAXIMUM_REDEMPTION = Decimal("0.50")
 
     def __init__(self, accounts: CustomerAccounts):
 
@@ -105,3 +110,92 @@ class LoyaltyAccounts:
         self.awarded_transactions.add(transaction_id)
 
         return True, points
+
+
+    # ACC-05 - Loyalty points redemption
+    def redeem_points(self, email: str, requested_points: int,
+                      basket_value: float, checkout_successful: bool):
+
+        email = email.strip().lower()
+
+        if email not in self.accounts.customers:
+            return False, "Customer account not found"
+
+        customer = self.accounts.customers[email]
+
+        if type(requested_points) is not int:
+            return False, "Invalid number of points"
+
+        if requested_points <= 0:
+            return False, "Invalid number of points"
+
+        if requested_points > customer["loyalty_points"]:
+            return False, "Insufficient loyalty points"
+
+        batches = customer.get("point_batches", [])
+
+        # unexpired points can be redeemed only
+        valid_batches = []
+
+        for batch in batches:
+            if batch["expiry_date"] > date.today():
+                valid_batches.append(batch)
+
+        available_points = sum(
+            batch["points"] for batch in valid_batches
+        )
+
+        if requested_points > available_points:
+            return False, "Insufficient unexpired loyalty points"
+
+        if requested_points < self.MINIMUM_REDEMPTION:
+            return False, "Minimum redemption is 100 points"
+
+        if type(basket_value) not in (int, float):
+            return False, "Invalid basket value"
+
+        if not isfinite(basket_value) or basket_value <= 0:
+            return False, "Invalid basket value"
+
+        basket = Decimal(str(basket_value))
+
+        discount = requested_points * self.POINT_VALUE
+
+        if discount > basket:
+            return False, "Discount exceeds basket value"
+
+        maximum_discount = basket * self.MAXIMUM_REDEMPTION
+
+        if discount > maximum_discount:
+            return False, "Maximum redemption limit exceeded"
+
+        if checkout_successful is not True:
+            return False, "Checkout has not been completed"
+
+        # points earliest expiry date should be redeemed first
+        valid_batches.sort(
+            key=lambda batch: batch["expiry_date"]
+        )
+
+        remaining_points = requested_points
+
+        for batch in valid_batches:
+
+            if remaining_points == 0:
+                break
+
+            deducted = min(
+                batch["points"], remaining_points
+            )
+
+            batch["points"] -= deducted
+            remaining_points -= deducted
+
+        customer["loyalty_points"] -= requested_points
+
+        customer["point_batches"] = [
+            batch for batch in batches
+            if batch["points"] > 0
+        ]
+
+        return True, float(discount)
