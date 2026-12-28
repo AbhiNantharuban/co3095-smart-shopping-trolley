@@ -1,0 +1,24 @@
+test_alternative_email_change (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_email_change_without_password_change (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_initial_concrete_execution (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_authentication (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_confirmation_provided (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_existing_account (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_lowercase_condition (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_matching_passwords (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_number_condition (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_password_length (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_password_provided (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_special_character_condition (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_unique_email (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_unlocked_account (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_uppercase_condition (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_valid_email (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_valid_name (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_negate_valid_phone (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+test_no_password_change (ag687.test.whitebox.concolic_testing.test_acc03.TestUpdateConcolic) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 4.532s
+
+OK

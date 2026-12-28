@@ -1,0 +1,13 @@
+test_both_password_fields_provided (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+test_email_changed_duplicate (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+test_email_changed_unique (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+test_email_unchanged (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+test_neither_password_field_provided (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+test_only_confirmation_provided (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+test_only_new_password_provided (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+test_password_fields_do_not_match (ag687.test.whitebox.condition_testing.test_acc03.TestUpdateConditions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.730s
+
+OK

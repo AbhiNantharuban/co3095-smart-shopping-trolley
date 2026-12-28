@@ -2,6 +2,7 @@ import re
 import hashlib
 import secrets
 import hmac
+from typing import Optional
 
 class CustomerAccounts:
 
@@ -118,10 +119,12 @@ class CustomerAccounts:
 
         return True, "Login successful"
 
-
-    def update_customer(self, email, current_password, new_name,
-                        new_email, new_phone, new_password=None,
-                        confirm_password=None):
+    def update_customer(
+        self, email: str, current_password: str,
+        new_name: str, new_email: str,
+        new_phone: str,
+        new_password: Optional[str] = None,
+        confirm_password: Optional[str] = None):
 
         email = email.strip().lower()
 
