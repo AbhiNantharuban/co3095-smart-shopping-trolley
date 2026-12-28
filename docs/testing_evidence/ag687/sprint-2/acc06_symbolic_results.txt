@@ -1,0 +1,28 @@
+test_bronze_low_spending_and_purchases (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_bronze_purchase_requirement_not_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_bronze_spending_requirement_not_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_direct_upgrade_to_platinum (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_gold_platinum_purchases_not_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_gold_platinum_spending_not_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_gold_requirements_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_highest_tier_above_current_tier (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_highest_tier_below_current_tier (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_highest_tier_equals_current_tier (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_invalid_purchase_type (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_invalid_spending_type (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_invalid_tier (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_nan_spending (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_negative_purchase_count (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_negative_spending (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_non_finite_spending (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_platinum_requirements_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_silver_gold_purchases_not_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_silver_gold_spending_not_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_silver_requirements_met (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_unknown_customer (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+test_zero_spending_and_purchases (ag687.test.whitebox.symbolic_execution.test_acc06.TestMembershipSymbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.112s
+
+OK
