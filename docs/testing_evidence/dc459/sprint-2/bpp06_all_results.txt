@@ -1,0 +1,40 @@
+test_bva01_deal_price_zero_rejected (blackbox.boundary_value_analysis.test_bpp06_bva.TestBPP06BoundaryValueAnalysis.test_bva01_deal_price_zero_rejected) ... ok
+test_bva02_deal_price_min_penny_accepted (blackbox.boundary_value_analysis.test_bpp06_bva.TestBPP06BoundaryValueAnalysis.test_bva02_deal_price_min_penny_accepted) ... ok
+test_bva03_combo_below_deal_price (blackbox.boundary_value_analysis.test_bpp06_bva.TestBPP06BoundaryValueAnalysis.test_bva03_combo_below_deal_price) ... ok
+test_bva04_combo_equal_to_deal_price (blackbox.boundary_value_analysis.test_bpp06_bva.TestBPP06BoundaryValueAnalysis.test_bva04_combo_equal_to_deal_price) ... ok
+test_bva05_combo_one_penny_above_deal_price (blackbox.boundary_value_analysis.test_bpp06_bva.TestBPP06BoundaryValueAnalysis.test_bva05_combo_one_penny_above_deal_price) ... ok
+test_cp01_multiple_deals_optimal_savings (blackbox.category_partition.test_bpp06_cp.TestBPP06CategoryPartition.test_cp01_multiple_deals_optimal_savings) ... ok
+test_cp02_remove_item_recalculates_discount (blackbox.category_partition.test_bpp06_cp.TestBPP06CategoryPartition.test_cp02_remove_item_recalculates_discount) ... ok
+test_cp03_validation_failure_preserves_basket (blackbox.category_partition.test_bpp06_cp.TestBPP06CategoryPartition.test_cp03_validation_failure_preserves_basket) ... ok
+test_ep01_set_valid_deal_price (blackbox.equivalence_partitioning.test_bpp06_ep.TestBPP06EquivalencePartitioning.test_ep01_set_valid_deal_price) ... ok
+test_ep02_invalid_deal_price_zero_and_negative (blackbox.equivalence_partitioning.test_bpp06_ep.TestBPP06EquivalencePartitioning.test_ep02_invalid_deal_price_zero_and_negative) ... ok
+test_ep03_invalid_deal_price_type (blackbox.equivalence_partitioning.test_bpp06_ep.TestBPP06EquivalencePartitioning.test_ep03_invalid_deal_price_type) ... ok
+test_ep04_single_complete_deal (blackbox.equivalence_partitioning.test_bpp06_ep.TestBPP06EquivalencePartitioning.test_ep04_single_complete_deal) ... ok
+test_ep05_incomplete_combination_no_discount (blackbox.equivalence_partitioning.test_bpp06_ep.TestBPP06EquivalencePartitioning.test_ep05_incomplete_combination_no_discount) ... ok
+test_ep06_ineligible_items_excluded (blackbox.equivalence_partitioning.test_bpp06_ep.TestBPP06EquivalencePartitioning.test_ep06_ineligible_items_excluded) ... ok
+test_rt01_random_baskets_invariants (blackbox.random_testing.test_bpp06_rt.TestBPP06RandomTesting.test_rt01_random_baskets_invariants) ... ok
+test_rt02_random_invalid_deal_prices (blackbox.random_testing.test_bpp06_rt.TestBPP06RandomTesting.test_rt02_random_invalid_deal_prices) ... ok
+test_bt01_deal_price_branches (whitebox.branch_testing.test_bpp06_branch.TestBPP06BranchTesting.test_bt01_deal_price_branches) ... ok
+test_bt02_combo_saving_branches (whitebox.branch_testing.test_bpp06_branch.TestBPP06BranchTesting.test_bt02_combo_saving_branches) ... ok
+test_bt03_failure_helper_branches (whitebox.branch_testing.test_bpp06_branch.TestBPP06BranchTesting.test_bt03_failure_helper_branches) ... ok
+test_cc01_concrete_and_negated_deal_price_paths (whitebox.concolic_testing.test_bpp06_concolic.TestBPP06ConcolicTesting.test_cc01_concrete_and_negated_deal_price_paths) ... ok
+test_cc02_concrete_and_negated_combo_threshold_paths (whitebox.concolic_testing.test_bpp06_concolic.TestBPP06ConcolicTesting.test_cc02_concrete_and_negated_combo_threshold_paths) ... ok
+test_ct01_validation_conditions (whitebox.condition_testing.test_bpp06_condition.TestBPP06ConditionTesting.test_ct01_validation_conditions) ... ok
+test_lt01_zero_items (whitebox.loop_testing.test_bpp06_loop.TestBPP06LoopTesting.test_lt01_zero_items) ... ok
+test_lt02_single_deal (whitebox.loop_testing.test_bpp06_loop.TestBPP06LoopTesting.test_lt02_single_deal) ... ok
+test_lt03_multiple_deals (whitebox.loop_testing.test_bpp06_loop.TestBPP06LoopTesting.test_lt03_multiple_deals) ... ok
+test_mt01_saving_subtracts_not_adds (whitebox.mutation_testing.test_bpp06_mutation.TestBPP06MutationTesting.test_mt01_saving_subtracts_not_adds) ... ok
+test_mt02_sorts_highest_price_first (whitebox.mutation_testing.test_bpp06_mutation.TestBPP06MutationTesting.test_mt02_sorts_highest_price_first) ... ok
+test_mt03_equal_combo_price_does_not_apply_deal (whitebox.mutation_testing.test_bpp06_mutation.TestBPP06MutationTesting.test_mt03_equal_combo_price_does_not_apply_deal) ... ok
+test_mt04_zero_deal_price_rejected (whitebox.mutation_testing.test_bpp06_mutation.TestBPP06MutationTesting.test_mt04_zero_deal_price_rejected) ... ok
+test_st01_init_invalid_raises (whitebox.statement_testing.test_bpp06_statement.TestBPP06StatementTesting.test_st01_init_invalid_raises) ... ok
+test_st02_set_deal_price_and_validation_paths (whitebox.statement_testing.test_bpp06_statement.TestBPP06StatementTesting.test_st02_set_deal_price_and_validation_paths) ... ok
+test_st03_evaluate_invalid_inputs (whitebox.statement_testing.test_bpp06_statement.TestBPP06StatementTesting.test_st03_evaluate_invalid_inputs) ... ok
+test_st04_evaluate_all_categories_and_combo (whitebox.statement_testing.test_bpp06_statement.TestBPP06StatementTesting.test_st04_evaluate_all_categories_and_combo) ... ok
+test_se01_no_saving_region (whitebox.symbolic_execution.test_bpp06_symbolic.TestBPP06SymbolicExecution.test_se01_no_saving_region) ... ok
+test_se02_saving_region (whitebox.symbolic_execution.test_bpp06_symbolic.TestBPP06SymbolicExecution.test_se02_saving_region) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.017s
+
+OK
