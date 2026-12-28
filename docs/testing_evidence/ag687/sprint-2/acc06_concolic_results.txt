@@ -1,0 +1,29 @@
+test_all_tiers_eligible (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_gold_both_requirements (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_gold_purchases_only (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_gold_spending_only (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_initial_concrete_execution (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_customer_exists (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_finite_spending (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_non_negative_purchases (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_non_negative_spending (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_purchase_type (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_silver_purchases (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_silver_spending (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_spending_type (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_negate_valid_membership (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_only_bronze_eligible (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_platinum_both_requirements (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_platinum_membership_retained (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_platinum_purchases_only (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_platinum_spending_only (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_repeated_membership_review (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_silver_exact_requirements (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_upgrade_condition_equal (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_upgrade_condition_false (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+test_upgrade_condition_true (ag687.test.whitebox.concolic_testing.test_acc06.TestMembershipConcolic) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.207s
+
+OK

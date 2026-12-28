@@ -1,0 +1,30 @@
+# ACC-06 - Membership Tier Updates
+# Category Partition Testing
+
+Customer account:
+    Existing customer.
+    Unknown customer. [error]
+
+Current membership tier:
+    Bronze. [property BronzeTier]
+    Silver. [property SilverTier]
+    Gold. [property GoldTier]
+    Platinum. [property PlatinumTier]
+    Invalid tier. [error]
+
+Recorded spending:
+    Invalid data type. [error]
+    Negative spending. [error]
+    Non-finite spending. [error]
+    Bronze spending range. [property BronzeSpend]
+    Silver spending range. [property SilverSpend]
+    Gold spending range. [property GoldSpend]
+    Platinum spending range. [property PlatinumSpend]
+
+Recorded purchase count:
+    Invalid data type. [error]
+    Negative purchase count. [error]
+    Bronze purchase range.
+    Silver purchase range.
+    Gold purchase range.
+    Platinum purchase range.

@@ -1,0 +1,147 @@
+[16:31:15] INFO     Starting Pynguin client with master-worker architecture                                                                                     client.py:40
+           INFO     [Worker-40292] Worker process started (PID: 40292)                                                                                          worker.py:97
+           INFO     [Worker-40292] Start Pynguin Test Generation…                                                                                           generator.py:146
+           INFO     [Worker-40292] Collecting static constants from module under test                                                                       generator.py:381
+           INFO     [Worker-40292] Constants found: 349                                                                                                     generator.py:393
+           INFO     [Worker-40292] Setting up runtime collection of constants                                                                               generator.py:398
+[16:31:16] INFO     [Worker-40292] Analyzed project to create test cluster                                                                                    module.py:2031
+           INFO     [Worker-40292] Modules:       1                                                                                                           module.py:2032
+           INFO     [Worker-40292] Functions:     0                                                                                                           module.py:2033
+           INFO     [Worker-40292] Classes:      16                                                                                                           module.py:2034
+           INFO     [Worker-40292] Using seed 0                                                                                                             generator.py:362
+           INFO     [Worker-40292] Using strategy: Algorithm.RANDOM                                                                        generationalgorithmfactory.py:324
+           INFO     [Worker-40292] Using CoverageArchive                                                                                   generationalgorithmfactory.py:366
+           INFO     [Worker-40292] Using selection function: Selection.RANK_SELECTION                                                      generationalgorithmfactory.py:341
+           INFO     [Worker-40292] Using crossover function: SinglePointRelativeCrossOver                                                  generationalgorithmfactory.py:354
+           INFO     [Worker-40292] Using ranking function: RankBasedPreferenceSorting                                                      generationalgorithmfactory.py:377
+           INFO     [Worker-40292] Start generating test cases                                                                                             generator.py:1218
+           INFO     [Worker-40292] Initial Population, Coverage: 0.000000                                                                               searchobserver.py:75
+           INFO     [Worker-40292] Iteration:       1, Coverage: 0.053763                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       2, Coverage: 0.053763                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       3, Coverage: 0.064516                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       4, Coverage: 0.064516                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       5, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       6, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       7, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       8, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:       9, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      10, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      11, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      12, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      13, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      14, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      15, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      16, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      17, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      18, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      19, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      20, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      21, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      22, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      23, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      24, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      25, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      26, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      27, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      28, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      29, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      30, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      31, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      32, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      33, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      34, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      35, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      36, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      37, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      38, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      39, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      40, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      41, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      42, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      43, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      44, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      45, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      46, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      47, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      48, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      49, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      50, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      51, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      52, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      53, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      54, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      55, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      56, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      57, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      58, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      59, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      60, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      61, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      62, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      63, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      64, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      65, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      66, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      67, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      68, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      69, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      70, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      71, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      72, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      73, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      74, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      75, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      76, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      77, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      78, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      79, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      80, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      81, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      82, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      83, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      84, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      85, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      86, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      87, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      88, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      89, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      90, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      91, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      92, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      93, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      94, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      95, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      96, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      97, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      98, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:      99, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:     100, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Iteration:     101, Coverage: 0.096774                                                                               searchobserver.py:81
+[16:31:17] INFO     [Worker-40292] Iteration:     102, Coverage: 0.096774                                                                               searchobserver.py:81
+           INFO     [Worker-40292] Stopping condition reached                                                                                              generator.py:1223
+           INFO     [Worker-40292] Executed test cases: 100/100                                                                                            generator.py:1225
+           INFO     [Worker-40292] Used search time: 0/10                                                                                                  generator.py:1225
+           INFO     [Worker-40292] Used memory: 45.109375/3000.0 MB                                                                                        generator.py:1225
+           INFO     [Worker-40292] Stop generating test cases                                                                                              generator.py:1226
+           INFO     [Worker-40292] Start generating assertions                                                                                             generator.py:1657
+[16:31:20] INFO     [Worker-40292] Minimizing test cases                                                                                                   generator.py:1314
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40292] Experienced timeout from test-case execution                                                                             execution.py:554
+           INFO     [Worker-40292] Removed 11 statement(s) from test casesusing CASE minimization                                                          generator.py:1509
+           INFO     [Worker-40292] Coverage after minimization is the same as before: [0.0967741935483871]                                                 generator.py:1448
+           INFO     [Worker-40292] Calculating resulting FinalBranchCoverage                                                                               generator.py:1138
+[16:31:23] INFO     [Worker-40292] Written 100 test cases to                                                                                               generator.py:1793
+                    /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley/ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py                           
+           INFO     [Worker-40292] Writing statistics                                                                                                           stats.py:418
+           INFO     [Worker-40292] Stop Pynguin Test Generation…                                                                                            generator.py:151
+           INFO     [Worker-40292] Worker completed task: test_gen_1798475475.8000798                                                                          worker.py:110
+[16:31:23] INFO     Received result for task test_gen_1798475475.8000798: WorkerReturnCode.OK                                                                  master.py:133
+           INFO     Stopping master-worker system                                                                                                               client.py:44
+           INFO     Master-worker system stopped                                                                                                                client.py:46

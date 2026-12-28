@@ -1,0 +1,18 @@
+test_automatic_membership_review_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_bronze_retention_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_downgrade_prevention_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_gold_assignment_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_invalid_membership_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_invalid_purchase_type_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_invalid_spending_type_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_invalid_spending_value_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_negative_purchase_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_platinum_assignment_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_silver_assignment_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_unknown_customer_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+test_upgraded_earning_rate_statement (ag687.test.whitebox.statement_testing.test_acc06.TestMembershipStatements) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.893s
+
+OK

@@ -1,0 +1,616 @@
+[16:49:27] INFO     Starting Pynguin client with master-worker architecture                                                                                     client.py:40
+           INFO     [Worker-40997] Worker process started (PID: 40997)                                                                                          worker.py:97
+           INFO     [Worker-40997] Start Pynguin Test Generation…                                                                                           generator.py:146
+           INFO     [Worker-40997] Collecting static constants from module under test                                                                       generator.py:381
+           INFO     [Worker-40997] Constants found: 349                                                                                                     generator.py:393
+           INFO     [Worker-40997] Setting up runtime collection of constants                                                                               generator.py:398
+           INFO     [Worker-40997] Analyzed project to create test cluster                                                                                    module.py:2031
+           INFO     [Worker-40997] Modules:       1                                                                                                           module.py:2032
+           INFO     [Worker-40997] Functions:     0                                                                                                           module.py:2033
+           INFO     [Worker-40997] Classes:      16                                                                                                           module.py:2034
+           INFO     [Worker-40997] Using seed 0                                                                                                             generator.py:362
+           INFO     [Worker-40997] Using strategy: Algorithm.RANDOM                                                                        generationalgorithmfactory.py:324
+           INFO     [Worker-40997] Using CoverageArchive                                                                                   generationalgorithmfactory.py:366
+           INFO     [Worker-40997] Using selection function: Selection.RANK_SELECTION                                                      generationalgorithmfactory.py:341
+           INFO     [Worker-40997] Using crossover function: SinglePointRelativeCrossOver                                                  generationalgorithmfactory.py:354
+           INFO     [Worker-40997] Using ranking function: RankBasedPreferenceSorting                                                      generationalgorithmfactory.py:377
+           INFO     [Worker-40997] Start generating test cases                                                                                             generator.py:1218
+           INFO     [Worker-40997] Initial Population, Coverage: 0.000000                                                                               searchobserver.py:75
+           INFO     [Worker-40997] Iteration:       1, Coverage: 0.053763                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       2, Coverage: 0.053763                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       3, Coverage: 0.064516                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       4, Coverage: 0.064516                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       5, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       6, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       7, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       8, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:       9, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      10, Coverage: 0.075269                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      11, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      12, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      13, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      14, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      15, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      16, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      17, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      18, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      19, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      20, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      21, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      22, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      23, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      24, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      25, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      26, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      27, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      28, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      29, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      30, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Iteration:      31, Coverage: 0.086022                                                                               searchobserver.py:81
+           INFO     [Worker-40997] Stopping condition reached                                                                                              generator.py:1223
+           INFO     [Worker-40997] Executed test cases: 30/30                                                                                              generator.py:1225
+           INFO     [Worker-40997] Used search time: 0/10                                                                                                  generator.py:1225
+           INFO     [Worker-40997] Used memory: 74.40625/3000.0 MB                                                                                         generator.py:1225
+           INFO     [Worker-40997] Stop generating test cases                                                                                              generator.py:1226
+           INFO     [Worker-40997] Start generating assertions                                                                                             generator.py:1657
+           INFO     [Worker-40997] Setup mutation generator                                                                                                generator.py:1624
+           INFO     [Worker-40997] Import module source.accounts.loyalty                                                                                   generator.py:1626
+           INFO     [Worker-40997] Mutate module source.accounts.loyalty                                                                                   generator.py:1630
+           INFO     [Worker-40997] Generated 390 mutants                                                                                                   generator.py:1650
+[16:49:28] INFO     [Worker-40997] Running tests on mutant   1/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant   2/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant   3/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant   4/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant   5/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant   6/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant   7/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant   8/390                                                                                 assertiongenerator.py:409
+[16:49:29] INFO     [Worker-40997] Running tests on mutant   9/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  10/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  11/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  12/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  13/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  14/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  15/390                                                                                 assertiongenerator.py:409
+[16:49:30] INFO     [Worker-40997] Running tests on mutant  16/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  17/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  18/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  19/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  20/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  21/390                                                                                 assertiongenerator.py:409
+[16:49:31] INFO     [Worker-40997] Running tests on mutant  22/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  23/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  24/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  25/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  26/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  27/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  28/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  29/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  30/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  31/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  32/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  33/390                                                                                 assertiongenerator.py:409
+[16:49:32] INFO     [Worker-40997] Running tests on mutant  34/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  35/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  36/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  37/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  38/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  39/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  40/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  41/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  42/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  43/390                                                                                 assertiongenerator.py:409
+[16:49:33] INFO     [Worker-40997] Running tests on mutant  44/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  45/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  46/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  47/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  48/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  49/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  50/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  51/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  52/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  53/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  54/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  55/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  56/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  57/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  58/390                                                                                 assertiongenerator.py:409
+[16:49:34] INFO     [Worker-40997] Running tests on mutant  59/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  60/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  61/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  62/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  63/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  64/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  65/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  66/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  67/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  68/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  69/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  70/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  71/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  72/390                                                                                 assertiongenerator.py:409
+[16:49:35] INFO     [Worker-40997] Running tests on mutant  73/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  74/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  75/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  76/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  77/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  78/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  79/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  80/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  81/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  82/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  83/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  84/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  85/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  86/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  87/390                                                                                 assertiongenerator.py:409
+[16:49:36] INFO     [Worker-40997] Running tests on mutant  88/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  89/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  90/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  91/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  92/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  93/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  94/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  95/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  96/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  97/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  98/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant  99/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 100/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 101/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 102/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 103/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 104/390                                                                                 assertiongenerator.py:409
+[16:49:37] INFO     [Worker-40997] Running tests on mutant 105/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 106/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 107/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 108/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 109/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 110/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 111/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 112/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 113/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 114/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 115/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 116/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 117/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 118/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 119/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 120/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 121/390                                                                                 assertiongenerator.py:409
+[16:49:38] INFO     [Worker-40997] Running tests on mutant 122/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 123/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Skipping mutant 124/390 because it created an invalid module                                                    assertiongenerator.py:402
+           INFO     [Worker-40997] Skipping mutant 125/390 because it created an invalid module                                                    assertiongenerator.py:402
+           INFO     [Worker-40997] Running tests on mutant 126/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 127/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 128/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 129/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Skipping mutant 130/390 because it created an invalid module                                                    assertiongenerator.py:402
+           INFO     [Worker-40997] Skipping mutant 131/390 because it created an invalid module                                                    assertiongenerator.py:402
+           INFO     [Worker-40997] Running tests on mutant 132/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 133/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 134/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 135/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 136/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 137/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 138/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 139/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 140/390                                                                                 assertiongenerator.py:409
+[16:49:39] INFO     [Worker-40997] Running tests on mutant 141/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 142/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 143/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 144/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 145/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 146/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 147/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 148/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 149/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 150/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 151/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 152/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 153/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 154/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 155/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 156/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 157/390                                                                                 assertiongenerator.py:409
+[16:49:40] INFO     [Worker-40997] Running tests on mutant 158/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 159/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 160/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 161/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 162/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 163/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 164/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 165/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 166/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 167/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 168/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 169/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 170/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 171/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 172/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 173/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 174/390                                                                                 assertiongenerator.py:409
+[16:49:41] INFO     [Worker-40997] Running tests on mutant 175/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 176/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 177/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 178/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 179/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 180/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 181/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 182/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 183/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 184/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 185/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 186/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 187/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 188/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 189/390                                                                                 assertiongenerator.py:409
+[16:49:42] INFO     [Worker-40997] Running tests on mutant 190/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 191/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 192/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 193/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 194/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 195/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 196/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 197/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 198/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 199/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 200/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 201/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 202/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 203/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 204/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 205/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 206/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 207/390                                                                                 assertiongenerator.py:409
+[16:49:43] INFO     [Worker-40997] Running tests on mutant 208/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 209/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 210/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 211/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 212/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 213/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 214/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 215/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 216/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 217/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 218/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 219/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 220/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 221/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 222/390                                                                                 assertiongenerator.py:409
+[16:49:44] INFO     [Worker-40997] Running tests on mutant 223/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 224/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 225/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 226/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 227/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 228/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 229/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 230/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 231/390                                                                                 assertiongenerator.py:409
+[16:49:45] INFO     [Worker-40997] Running tests on mutant 232/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 233/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 234/390                                                                                 assertiongenerator.py:409
+[16:49:46] INFO     [Worker-40997] Running tests on mutant 235/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 236/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 237/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 238/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 239/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 240/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 241/390                                                                                 assertiongenerator.py:409
+[16:49:47] INFO     [Worker-40997] Running tests on mutant 242/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 243/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 244/390                                                                                 assertiongenerator.py:409
+[16:49:48] INFO     [Worker-40997] Running tests on mutant 245/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 246/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 247/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 248/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 249/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 250/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 251/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 252/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 253/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 254/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 255/390                                                                                 assertiongenerator.py:409
+[16:49:49] INFO     [Worker-40997] Running tests on mutant 256/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 257/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 258/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 259/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 260/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 261/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 262/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 263/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 264/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 265/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 266/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 267/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 268/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 269/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 270/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 271/390                                                                                 assertiongenerator.py:409
+[16:49:50] INFO     [Worker-40997] Running tests on mutant 272/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 273/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 274/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 275/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 276/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 277/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 278/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 279/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 280/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 281/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 282/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 283/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 284/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 285/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 286/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 287/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 288/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 289/390                                                                                 assertiongenerator.py:409
+[16:49:51] INFO     [Worker-40997] Running tests on mutant 290/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 291/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 292/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 293/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 294/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 295/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 296/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 297/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 298/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 299/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 300/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 301/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 302/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 303/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 304/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 305/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 306/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 307/390                                                                                 assertiongenerator.py:409
+[16:49:52] INFO     [Worker-40997] Running tests on mutant 308/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 309/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 310/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 311/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 312/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 313/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 314/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 315/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 316/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 317/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 318/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 319/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 320/390                                                                                 assertiongenerator.py:409
+[16:49:53] INFO     [Worker-40997] Running tests on mutant 321/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 322/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 323/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 324/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 325/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 326/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 327/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 328/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 329/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 330/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 331/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 332/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 333/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 334/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 335/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 336/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 337/390                                                                                 assertiongenerator.py:409
+[16:49:54] INFO     [Worker-40997] Running tests on mutant 338/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 339/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 340/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 341/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 342/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 343/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 344/390                                                                                 assertiongenerator.py:409
+[16:49:55] INFO     [Worker-40997] Running tests on mutant 345/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 346/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 347/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 348/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 349/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 350/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 351/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 352/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 353/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 354/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 355/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 356/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 357/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 358/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 359/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 360/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 361/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 362/390                                                                                 assertiongenerator.py:409
+[16:49:56] INFO     [Worker-40997] Running tests on mutant 363/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 364/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 365/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 366/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 367/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 368/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 369/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 370/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 371/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 372/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 373/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 374/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 375/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 376/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 377/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 378/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 379/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 380/390                                                                                 assertiongenerator.py:409
+[16:49:57] INFO     [Worker-40997] Running tests on mutant 381/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 382/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 383/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 384/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 385/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 386/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 387/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 388/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 389/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Running tests on mutant 390/390                                                                                 assertiongenerator.py:409
+           INFO     [Worker-40997] Mutation analysis truncated: created 390 mutant(s), checked 386.                                                assertiongenerator.py:686
+           INFO     [Worker-40997] Mutant 48 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,  assertiongenerator.py:716
+                    23, 24, 25, 26, 27, 28, 29                                                                                                                              
+           INFO     [Worker-40997] Mutant 49 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24,  assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 58 killed by Test(s): 1, 4, 5, 6, 7, 8, 18, 20, 21                                                       assertiongenerator.py:716
+           INFO     [Worker-40997] Mutant 61 killed by Test(s): 0, 3, 4, 5, 6, 7, 8, 12, 14, 17, 18, 20, 21, 22, 23, 24, 29                        assertiongenerator.py:716
+           INFO     [Worker-40997] Mutant 65 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,  assertiongenerator.py:716
+                    23, 24, 25, 26, 27, 28, 29                                                                                                                              
+           INFO     [Worker-40997] Mutant 66 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24,  assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 79 killed by Test(s): 1, 4, 5, 6, 7, 8, 18, 20, 21                                                       assertiongenerator.py:716
+           INFO     [Worker-40997] Mutant 92 killed by Test(s): 0, 3, 4, 5, 6, 7, 8, 12, 14, 17, 18, 20, 21, 22, 23, 24, 29                        assertiongenerator.py:716
+           INFO     [Worker-40997] Mutant 100 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 101 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 102 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 103 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 104 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 105 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 106 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 107 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 108 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 109 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 110 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 111 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 112 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 113 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 114 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 115 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 116 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 117 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 118 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 119 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 120 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 121 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 122 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 123 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 124 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 125 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 126 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 127 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 128 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 129 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 130 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 131 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 132 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 133 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 134 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 135 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 136 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 137 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 138 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 139 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 140 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 141 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 142 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 143 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 144 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 145 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 146 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 147 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 148 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 149 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 150 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 151 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 152 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 153 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 154 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 155 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 156 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 157 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 158 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 159 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 160 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 161 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 162 killed by Test(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, assertiongenerator.py:716
+                    28, 29                                                                                                                                                  
+           INFO     [Worker-40997] Mutant 304 killed by Test(s): 10, 14, 16, 21, 25, 26, 27                                                        assertiongenerator.py:716
+           INFO     [Worker-40997] Number of Surviving Mutant(s): 314 (Mutants: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,  assertiongenerator.py:728
+                    19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 50, 51,                             
+                    52, 53, 54, 55, 56, 57, 59, 60, 62, 63, 64, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80, 81, 82, 83, 84, 85, 86, 87,                             
+                    88, 89, 90, 91, 93, 94, 95, 96, 97, 98, 99, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178,                             
+                    179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203,                            
+                    204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228,                            
+                    229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253,                            
+                    254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278,                            
+                    279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303,                            
+                    305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329,                            
+                    330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354,                            
+                    355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379,                            
+                    380, 381, 382, 383, 384, 385)                                                                                                                           
+           INFO     [Worker-40997] Minimizing test cases                                                                                                   generator.py:1314
+           WARNING  [Worker-40997] Experienced timeout from test-case execution                                                                             execution.py:554
+           WARNING  [Worker-40997] Experienced timeout from test-case execution                                                                             execution.py:554
+           INFO     [Worker-40997] Removed 47 statement(s) from test casesusing CASE minimization                                                          generator.py:1509
+           INFO     [Worker-40997] Coverage after minimization is the same as before: [0.08602150537634409]                                                generator.py:1448
+[16:49:58] INFO     [Worker-40997] Calculating resulting FinalBranchCoverage                                                                               generator.py:1138
+           INFO     [Worker-40997] Written 30 test cases to                                                                                                generator.py:1793
+                    /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley/ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py                         
+           INFO     [Worker-40997] Writing statistics                                                                                                           stats.py:418
+           INFO     [Worker-40997] Stop Pynguin Test Generation…                                                                                            generator.py:151
+           INFO     [Worker-40997] Worker completed task: test_gen_1798476567.05216                                                                            worker.py:110
+[16:49:58] INFO     Received result for task test_gen_1798476567.05216: WorkerReturnCode.OK                                                                    master.py:133
+           INFO     Stopping master-worker system                                                                                                               client.py:44
+           INFO     Master-worker system stopped                                                                                                                client.py:46

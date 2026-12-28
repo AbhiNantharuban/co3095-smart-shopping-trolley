@@ -1,0 +1,41 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.3, pytest-8.4.2, pluggy-1.7.0 -- /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley
+plugins: platformdirs-4.12.4
+collecting ... collected 30 items
+
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_0 PASSED [  3%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_1 PASSED [  6%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_2 PASSED [ 10%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_3 PASSED [ 13%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_4 PASSED [ 16%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_5 PASSED [ 20%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_6 PASSED [ 23%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_7 PASSED [ 26%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_8 PASSED [ 30%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_9 PASSED [ 33%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_10 PASSED [ 36%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_11 PASSED [ 40%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_12 PASSED [ 43%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_13 PASSED [ 46%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_14 PASSED [ 50%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_15 PASSED [ 53%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_16 PASSED [ 56%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_17 PASSED [ 60%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_18 PASSED [ 63%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_19 PASSED [ 66%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_20 PASSED [ 70%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_21 PASSED [ 73%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_22 PASSED [ 76%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_23 PASSED [ 80%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_24 PASSED [ 83%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_25 PASSED [ 86%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_26 PASSED [ 90%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_27 PASSED [ 93%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_28 PASSED [ 96%]
+ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_29 XFAIL [100%]
+
+=========================== short test summary info ============================
+XFAIL ag687/test/whitebox/mutation_testing/acc06_generated/test_loyalty.py::test_29
+======================== 29 passed, 1 xfailed in 0.15s =========================

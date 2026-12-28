@@ -1,0 +1,476 @@
+
+Test Case 1  		<error>
+   Customer account :  Unknown customer
+
+
+Test Case 2  		<error>
+   Current membership tier :  Invalid tier
+
+
+Test Case 3  		<error>
+   Recorded spending :  Invalid data type
+
+
+Test Case 4  		<error>
+   Recorded spending :  Negative spending
+
+
+Test Case 5  		<error>
+   Recorded spending :  Non-finite spending
+
+
+Test Case 6  		<error>
+   Recorded purchase count :  Invalid data type
+
+
+Test Case 7  		<error>
+   Recorded purchase count :  Negative purchase count
+
+
+Test Case 8  		(Key = 1.1.4.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 9  		(Key = 1.1.4.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 10 		(Key = 1.1.4.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 11 		(Key = 1.1.4.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 12 		(Key = 1.1.5.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 13 		(Key = 1.1.5.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 14 		(Key = 1.1.5.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 15 		(Key = 1.1.5.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 16 		(Key = 1.1.6.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 17 		(Key = 1.1.6.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 18 		(Key = 1.1.6.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 19 		(Key = 1.1.6.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 20 		(Key = 1.1.7.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 21 		(Key = 1.1.7.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 22 		(Key = 1.1.7.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 23 		(Key = 1.1.7.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Bronze
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 24 		(Key = 1.2.4.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 25 		(Key = 1.2.4.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 26 		(Key = 1.2.4.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 27 		(Key = 1.2.4.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 28 		(Key = 1.2.5.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 29 		(Key = 1.2.5.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 30 		(Key = 1.2.5.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 31 		(Key = 1.2.5.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 32 		(Key = 1.2.6.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 33 		(Key = 1.2.6.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 34 		(Key = 1.2.6.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 35 		(Key = 1.2.6.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 36 		(Key = 1.2.7.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 37 		(Key = 1.2.7.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 38 		(Key = 1.2.7.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 39 		(Key = 1.2.7.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Silver
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 40 		(Key = 1.3.4.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 41 		(Key = 1.3.4.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 42 		(Key = 1.3.4.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 43 		(Key = 1.3.4.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 44 		(Key = 1.3.5.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 45 		(Key = 1.3.5.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 46 		(Key = 1.3.5.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 47 		(Key = 1.3.5.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 48 		(Key = 1.3.6.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 49 		(Key = 1.3.6.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 50 		(Key = 1.3.6.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 51 		(Key = 1.3.6.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 52 		(Key = 1.3.7.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 53 		(Key = 1.3.7.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 54 		(Key = 1.3.7.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 55 		(Key = 1.3.7.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Gold
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 56 		(Key = 1.4.4.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 57 		(Key = 1.4.4.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 58 		(Key = 1.4.4.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 59 		(Key = 1.4.4.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Bronze spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 60 		(Key = 1.4.5.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 61 		(Key = 1.4.5.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 62 		(Key = 1.4.5.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 63 		(Key = 1.4.5.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Silver spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 64 		(Key = 1.4.6.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 65 		(Key = 1.4.6.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 66 		(Key = 1.4.6.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 67 		(Key = 1.4.6.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Gold spending range
+   Recorded purchase count :  Platinum purchase range
+
+
+Test Case 68 		(Key = 1.4.7.3.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Bronze purchase range
+
+
+Test Case 69 		(Key = 1.4.7.4.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Silver purchase range
+
+
+Test Case 70 		(Key = 1.4.7.5.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Gold purchase range
+
+
+Test Case 71 		(Key = 1.4.7.6.)
+   Customer account        :  Existing customer
+   Current membership tier :  Platinum
+   Recorded spending       :  Platinum spending range
+   Recorded purchase count :  Platinum purchase range
+
