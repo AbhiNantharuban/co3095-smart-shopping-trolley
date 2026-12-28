@@ -1,6 +1,7 @@
 # loyalty.py
 # ACC-04 - Loyalty Points Calculation
 # ACC-05 - Loyalty Points Redemption
+# ACC-06 - Membership Tier Updates
 # Ahmed Gaffar (ag687)
 
 
@@ -23,6 +24,12 @@ class LoyaltyAccounts:
     POINT_VALUE = Decimal("0.01")
     MINIMUM_REDEMPTION = 100
     MAXIMUM_REDEMPTION = Decimal("0.50")
+    TIER_REQUIREMENTS = {
+        "Bronze": (0, 0),
+        "Silver": (250, 5),
+        "Gold": (500, 10),
+        "Platinum": (1000, 20)
+    }
 
     def __init__(self, accounts: CustomerAccounts):
         self.accounts = accounts
@@ -100,6 +107,9 @@ class LoyaltyAccounts:
         customer["purchase_count"] += 1
 
         self.awarded_transactions.add(transaction_id)
+
+        # Review their membership after every completed purchase
+        self.update_membership_tier(email)
 
         return True, points
 
@@ -191,3 +201,55 @@ class LoyaltyAccounts:
         ]
 
         return True, float(discount)
+
+
+    # ACC-06 - Membership tier updates
+    def update_membership_tier(self, email: str):
+
+        email = email.strip().lower()
+
+        if email not in self.accounts.customers:
+            return False, "Customer account not found"
+
+        customer = self.accounts.customers[email]
+
+        current_tier = customer.get("membership_tier")
+
+        if current_tier not in self.TIER_REQUIREMENTS:
+            return False, "Invalid membership tier"
+
+        spending = customer.get("total_spending")
+        purchases = customer.get("purchase_count")
+
+        if type(spending) not in (int, float):
+            return False, "Invalid recorded spending"
+
+        if not isfinite(spending) or spending < 0:
+            return False, "Invalid recorded spending"
+
+        if type(purchases) is not int:
+            return False, "Invalid purchase count"
+
+        if purchases < 0:
+            return False, "Invalid purchase count"
+
+        highest_tier = "Bronze"
+
+        # Identify the highest membership tier they are approved for
+        for tier, requirements in self.TIER_REQUIREMENTS.items():
+
+            minimum_spending, minimum_purchases = requirements
+
+            if (spending >= minimum_spending
+                    and purchases >= minimum_purchases):
+
+                highest_tier = tier
+
+        # Prevent downgrades
+        if (self.EARNING_RATES[highest_tier]
+                > self.EARNING_RATES[current_tier]):
+
+            customer["membership_tier"] = highest_tier
+
+        return True, customer["membership_tier"]
+
