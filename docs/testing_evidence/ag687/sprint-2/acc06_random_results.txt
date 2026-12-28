@@ -1,0 +1,147 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.3, pytest-8.4.2, pluggy-1.7.0 -- /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley
+plugins: platformdirs-4.12.4
+collecting ... collected 100 items
+
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_0 PASSED [  1%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_1 PASSED [  2%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_2 PASSED [  3%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_3 PASSED [  4%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_4 PASSED [  5%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_5 PASSED [  6%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_6 PASSED [  7%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_7 PASSED [  8%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_8 PASSED [  9%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_9 PASSED [ 10%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_10 PASSED [ 11%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_11 PASSED [ 12%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_12 PASSED [ 13%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_13 PASSED [ 14%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_14 PASSED [ 15%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_15 PASSED [ 16%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_16 PASSED [ 17%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_17 PASSED [ 18%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_18 PASSED [ 19%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_19 PASSED [ 20%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_20 PASSED [ 21%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_21 PASSED [ 22%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_22 PASSED [ 23%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_23 PASSED [ 24%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_24 PASSED [ 25%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_25 PASSED [ 26%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_26 PASSED [ 27%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_27 PASSED [ 28%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_28 PASSED [ 29%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_29 PASSED [ 30%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_30 PASSED [ 31%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_31 PASSED [ 32%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_32 XFAIL [ 33%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_33 PASSED [ 34%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_34 XFAIL [ 35%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_35 XFAIL [ 36%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_36 XFAIL [ 37%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_37 PASSED [ 38%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_38 XFAIL [ 39%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_39 PASSED [ 40%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_40 XFAIL [ 41%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_41 PASSED [ 42%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_42 XFAIL [ 43%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_43 PASSED [ 44%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_44 PASSED [ 45%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_45 XFAIL [ 46%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_46 XFAIL [ 47%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_47 XFAIL [ 48%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_48 PASSED [ 49%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_49 PASSED [ 50%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_50 PASSED [ 51%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_51 XFAIL [ 52%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_52 XFAIL [ 53%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_53 XFAIL [ 54%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_54 XFAIL [ 55%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_55 PASSED [ 56%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_56 PASSED [ 57%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_57 XFAIL [ 58%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_58 PASSED [ 59%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_59 PASSED [ 60%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_60 XFAIL [ 61%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_61 XFAIL [ 62%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_62 PASSED [ 63%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_63 PASSED [ 64%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_64 XFAIL [ 65%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_65 XFAIL [ 66%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_66 XFAIL [ 67%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_67 XFAIL [ 68%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_68 PASSED [ 69%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_69 XFAIL [ 70%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_70 PASSED [ 71%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_71 PASSED [ 72%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_72 XFAIL [ 73%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_73 PASSED [ 74%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_74 XFAIL [ 75%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_75 XFAIL [ 76%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_76 PASSED [ 77%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_77 XFAIL [ 78%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_78 PASSED [ 79%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_79 PASSED [ 80%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_80 XFAIL [ 81%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_81 PASSED [ 82%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_82 PASSED [ 83%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_83 XFAIL [ 84%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_84 PASSED [ 85%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_85 PASSED [ 86%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_86 PASSED [ 87%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_87 XFAIL [ 88%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_88 XFAIL [ 89%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_89 XFAIL [ 90%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_90 XFAIL [ 91%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_91 XFAIL [ 92%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_92 PASSED [ 93%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_93 XFAIL [ 94%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_94 PASSED [ 95%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_95 PASSED [ 96%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_96 XFAIL [ 97%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_97 PASSED [ 98%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_98 XFAIL [ 99%]
+ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_99 XFAIL [100%]
+
+=========================== short test summary info ============================
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_32
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_34
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_35
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_36
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_38
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_40
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_42
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_45
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_46
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_47
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_51
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_52
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_53
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_54
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_57
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_60
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_61
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_64
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_65
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_66
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_67
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_69
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_72
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_74
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_75
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_77
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_80
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_83
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_87
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_88
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_89
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_90
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_91
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_93
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_96
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_98
+XFAIL ag687/test/blackbox/random_testing/acc06_generated/test_loyalty.py::test_99
+======================= 63 passed, 37 xfailed in 15.52s ========================
