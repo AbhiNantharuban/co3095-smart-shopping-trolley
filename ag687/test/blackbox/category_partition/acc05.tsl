@@ -1,0 +1,108 @@
+
+Test Case 1  		<error>
+   Customer Account :  Unknown customer
+
+
+Test Case 2  		<error>
+   Requested Points :  Invalid data type
+
+
+Test Case 3  		<error>
+   Requested Points :  Boolean value
+
+
+Test Case 4  		<error>
+   Requested Points :  Zero points
+
+
+Test Case 5  		<error>
+   Requested Points :  Negative points
+
+
+Test Case 6  		<error>
+   Requested Points :  Below minimum redemption
+
+
+Test Case 7  		<error>
+   Points Balance :  Insufficient balance
+
+
+Test Case 8  		<error>
+   Points Expiry :  All points expired
+
+
+Test Case 9  		<error>
+   Points Expiry :  Insufficient unexpired points
+
+
+Test Case 10 		<error>
+   Basket Value :  Invalid data type
+
+
+Test Case 11 		<error>
+   Basket Value :  Zero basket value
+
+
+Test Case 12 		<error>
+   Basket Value :  Negative basket value
+
+
+Test Case 13 		<error>
+   Basket Value :  Infinite basket value
+
+
+Test Case 14 		<error>
+   Basket Value :  NaN basket value
+
+
+Test Case 15 		<error>
+   Discount Limit :  Above maximum discount
+
+
+Test Case 16 		<error>
+   Discount Limit :  Above basket value
+
+
+Test Case 17 		<error>
+   Checkout Status :  Unsuccessful checkout
+
+
+Test Case 18 		(Key = 1.1.1.1.1.1.1.)
+   Customer Account :  Existing customer
+   Requested Points :  Valid integer
+   Points Balance   :  Sufficient balance
+   Points Expiry    :  All required points unexpired
+   Basket Value     :  Valid basket value
+   Discount Limit   :  Below maximum discount
+   Checkout Status  :  Successful checkout
+
+
+Test Case 19 		(Key = 1.1.1.1.1.2.1.)
+   Customer Account :  Existing customer
+   Requested Points :  Valid integer
+   Points Balance   :  Sufficient balance
+   Points Expiry    :  All required points unexpired
+   Basket Value     :  Valid basket value
+   Discount Limit   :  Equal to maximum discount
+   Checkout Status  :  Successful checkout
+
+
+Test Case 20 		(Key = 1.1.1.4.1.1.1.)
+   Customer Account :  Existing customer
+   Requested Points :  Valid integer
+   Points Balance   :  Sufficient balance
+   Points Expiry    :  Mixed batches with sufficient unexpired points
+   Basket Value     :  Valid basket value
+   Discount Limit   :  Below maximum discount
+   Checkout Status  :  Successful checkout
+
+
+Test Case 21 		(Key = 1.1.1.4.1.2.1.)
+   Customer Account :  Existing customer
+   Requested Points :  Valid integer
+   Points Balance   :  Sufficient balance
+   Points Expiry    :  Mixed batches with sufficient unexpired points
+   Basket Value     :  Valid basket value
+   Discount Limit   :  Equal to maximum discount
+   Checkout Status  :  Successful checkout
+

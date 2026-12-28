@@ -32,8 +32,16 @@ class LoyaltyAccounts:
     }
 
     def __init__(self, accounts: CustomerAccounts):
+
+        if not isinstance(accounts, CustomerAccounts):
+            raise TypeError("A CustomerAccounts object is required")
+
         self.accounts = accounts
-        self.awarded_transactions = set()
+
+        if not hasattr(accounts, "awarded_transactions"):
+            accounts.awarded_transactions = set()
+
+        self.awarded_transactions = accounts.awarded_transactions
 
     # Loyalty points calculation
     def award_points(self, email: str, transaction: dict):

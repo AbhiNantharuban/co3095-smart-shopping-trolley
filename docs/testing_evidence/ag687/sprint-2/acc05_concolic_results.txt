@@ -1,0 +1,28 @@
+test_all_batches_consumed (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_earliest_expiry_first (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_exact_maximum_redemption (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_exact_minimum_redemption (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_expiry_date_equals_today (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_initial_concrete_execution (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_loop_early_termination (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_mixed_expiry_path (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_multiple_batch_iterations (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_basket_type (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_batch_unexpired (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_customer_exists (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_discount_within_basket (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_finite_basket (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_maximum_redemption (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_minimum_redemption (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_points_type (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_positive_basket (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_positive_points (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_successful_checkout (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_sufficient_balance (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_negate_unexpired_points (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+test_zero_batch_iterations (ag687.test.whitebox.concolic_testing.test_acc05.TestRedemptionConcolic) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.120s
+
+OK

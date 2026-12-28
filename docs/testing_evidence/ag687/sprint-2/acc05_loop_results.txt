@@ -1,0 +1,14 @@
+test_all_batches_consumed (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_batches_in_reverse_expiry_order (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_loop_early_break (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_mixed_expiry_batches (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_multiple_batches (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_one_expired_batch (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_one_valid_batch (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_two_valid_batches (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+test_zero_batches (ag687.test.whitebox.loop_testing.test_acc05.TestRedemptionLoops) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.804s
+
+OK

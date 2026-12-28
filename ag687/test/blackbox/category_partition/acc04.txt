@@ -1,0 +1,39 @@
+
+Customer Account:
+    Existing customer.
+    Unknown customer. [error]
+
+Transaction Type:
+    Valid dictionary.
+    Invalid transaction type. [error]
+
+Transaction Status:
+    Completed transaction.
+    Incomplete transaction. [error]
+
+Transaction Owner:
+    Matching customer.
+    Different customer. [error]
+
+Transaction ID:
+    New valid ID.
+    Empty ID. [error]
+    Whitespace ID. [error]
+    Invalid ID type. [error]
+    Duplicate ID. [error]
+
+Transaction Amount:
+    Positive whole amount.
+    Positive fractional amount.
+    Zero amount. [error]
+    Negative amount. [error]
+    Invalid amount type. [error]
+    Infinite amount. [error]
+    NaN amount. [error]
+
+Membership Tier:
+    Bronze.
+    Silver.
+    Gold.
+    Platinum.
+    Invalid tier. [error]
