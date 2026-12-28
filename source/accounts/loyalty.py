@@ -20,6 +20,10 @@ class LoyaltyAccounts:
     }
 
     def __init__(self, accounts: CustomerAccounts):
+
+        if not isinstance(accounts, CustomerAccounts):
+            raise TypeError("A CustomerAccounts object is required")
+
         self.accounts = accounts
 
         if not hasattr(accounts, "awarded_transactions"):

@@ -131,43 +131,58 @@ class TestAwardPointsBranches(unittest.TestCase):
         self.assertEqual(len(self.customer["point_batches"]), 0)
         self.assertEqual(self.customer["purchase_count"], 1)
 
-    class TestSharedTransactionProtection(unittest.TestCase):
+class TestSharedTransactionProtection(unittest.TestCase):
 
-        def test_duplicate_across_loyalty_instances(self):
-            accounts = CustomerAccounts()
-            email = "test@example.com"
+    def test_duplicate_across_loyalty_instances(self):
+        accounts = CustomerAccounts()
+        email = "test@example.com"
 
-            result, message = accounts.register_customer(
-                "Test Customer", email, "07123456789",
-                "Password123!", "Password123!"
+        result, message = accounts.register_customer(
+            "Test Customer", email, "07123456789",
+            "Password123!", "Password123!"
+        )
+        self.assertTrue(result)
+
+        first_loyalty = LoyaltyAccounts(accounts)
+        second_loyalty = LoyaltyAccounts(accounts)
+
+        transaction = {
+            "transaction_id": "TXN-001",
+            "shopper_id": email,
+            "total": 25,
+            "status": "completed"
+        }
+
+        self.assertEqual(
+            first_loyalty.award_points(email, transaction),
+            (True, 25)
+        )
+
+        self.assertEqual(
+            second_loyalty.award_points(email, transaction),
+            (False, "Points already awarded for transaction")
+        )
+
+        customer = accounts.customers[email]
+
+        self.assertEqual(customer["loyalty_points"], 25)
+        self.assertEqual(customer["purchase_count"], 1)
+        self.assertEqual(customer["total_spending"], 25)
+
+    def test_invalid_accounts_object(self):
+        with self.assertRaises(TypeError):
+            LoyaltyAccounts(b"invalid")
+
+    def test_existing_transaction_store(self):
+        accounts = CustomerAccounts()
+
+        first_loyalty = LoyaltyAccounts(accounts)
+        second_loyalty = LoyaltyAccounts(accounts)
+
+        self.assertIs(
+            first_loyalty.awarded_transactions,
+            second_loyalty.awarded_transactions
             )
-            self.assertTrue(result)
-
-            first_loyalty = LoyaltyAccounts(accounts)
-            second_loyalty = LoyaltyAccounts(accounts)
-
-            transaction = {
-                "transaction_id": "TXN-001",
-                "shopper_id": email,
-                "total": 25,
-                "status": "completed"
-            }
-
-            self.assertEqual(
-                first_loyalty.award_points(email, transaction),
-                (True, 25)
-            )
-
-            self.assertEqual(
-                second_loyalty.award_points(email, transaction),
-                (False, "Points already awarded for transaction")
-            )
-
-            customer = accounts.customers[email]
-
-            self.assertEqual(customer["loyalty_points"], 25)
-            self.assertEqual(customer["purchase_count"], 1)
-            self.assertEqual(customer["total_spending"], 25)
 
 
 if __name__ == "__main__":
