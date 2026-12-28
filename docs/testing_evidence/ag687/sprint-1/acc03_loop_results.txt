@@ -1,0 +1,22 @@
+test_loops_skipped_short_password (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_lowercase_first_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_lowercase_last_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_lowercase_second_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_no_lowercase_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_no_number_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_no_special_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_no_uppercase_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_number_first_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_number_last_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_number_second_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_special_first_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_special_last_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_special_second_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_uppercase_first_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_uppercase_last_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+test_uppercase_second_character (ag687.test.whitebox.loop_testing.test_acc03.TestUpdateLoops) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.674s
+
+OK
