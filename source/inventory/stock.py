@@ -20,6 +20,18 @@ class StockReplenishment:
     stock_after: int
     received_at: datetime
 
+@dataclass(frozen = True)
+class StockBatch:
+    # stores the current inventory details for a stock batch
+    barcode: str
+    batch_id: str
+    delivery_reference: str
+    quantity: int
+    expiry_date: date | None
+    received_at: datetime
+    reserved_quantity: int = 0
+    damaged_quantity: int = 0
+
 
 class StockManager:
 
@@ -117,7 +129,19 @@ class StockManager:
             received_at = datetime.now(timezone.utc)
         )
 
-        # update the stock level and store the delivery record
-        self.catalogue._record_replenishment(record)
+        # create the current batch inventory record
+        batch = StockBatch(
+            barcode=record.barcode,
+            batch_id=record.batch_id,
+            delivery_reference=record.delivery_reference,
+            quantity=record.quantity,
+            expiry_date=record.expiry_date,
+            received_at=record.received_at
+        )
+
+        # update stock and store the delivery and batch records
+        self.catalogue._record_replenishment(record, batch)
 
         return record
+
+
