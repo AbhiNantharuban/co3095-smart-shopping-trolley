@@ -3,7 +3,7 @@
 # Abhinajan (an414)
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date, datetime, timezone
 
 
@@ -32,6 +32,19 @@ class StockBatch:
     reserved_quantity: int = 0
     damaged_quantity: int = 0
 
+@dataclass(frozen = True)
+class StockReservation:
+    # stores stock reserved by an individual trolley
+    barcode: str
+    trolley_id: str
+    allocations: tuple[tuple[str, int], ...]
+
+    @property
+    def quantity(self):
+        # calculate the total reserved quantity
+        return sum(
+            quantity for _, quantity in self.allocations
+        )
 
 class StockManager:
 
@@ -143,5 +156,53 @@ class StockManager:
         self.catalogue._record_replenishment(record, batch)
 
         return record
+
+    def _get_product(self, barcode):
+        # validate the product identifier
+        if not isinstance(barcode, str):
+            raise ValueError("Invalid product barcode")
+
+        # retrieve the existing product
+        try:
+            return self.catalogue.get_product(barcode)
+        except KeyError:
+            raise ValueError("Product not found")
+
+    def _batch_availability(self, product, batch, today):
+        # exclude batches missing a required expiry date
+        if batch.expiry_date is None and product.expiry_required:
+            return 0
+
+        # exclude expired batches
+        if (
+            batch.expiry_date is not None
+            and batch.expiry_date < today
+        ):
+            return 0
+
+        # exclude reserved and damaged stock
+        return max(
+            0,
+            batch.quantity
+            - batch.reserved_quantity
+            - batch.damaged_quantity
+        )
+
+    # INV-04 - calculate available sellable stock
+    def get_available_stock(self, barcode):
+
+        product = self._get_product(barcode)
+
+        # inactive products are unavailable
+        if not product.active:
+            return 0
+
+        today = date.today()
+
+        # calculate available stock across eligible batches
+        return sum(
+            self._batch_availability(product, batch, today)
+            for batch in self.catalogue.get_batches(barcode)
+        )
 
 

@@ -67,6 +67,7 @@ class ProductCatalogue:
         self._update_history = []
         self._delivery_records = {}
         self._batches = {}
+        self._reservations = {}
 
     def _validate_product(
         self,
@@ -320,6 +321,12 @@ class ProductCatalogue:
             batch
             for batch in self._batches.values()
             if batch.barcode == barcode
+        )
+
+    # INV-04 - retrieve a trolley's existing reservation
+    def get_reservation(self, barcode, trolley_id):
+        return self._reservations.get(
+            (barcode, trolley_id)
         )
 
     def get_product(self, barcode):
