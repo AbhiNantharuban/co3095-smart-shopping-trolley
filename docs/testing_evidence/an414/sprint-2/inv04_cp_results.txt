@@ -1,0 +1,14 @@
+test_cp01_perishable_valid_sufficient_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp01_perishable_valid_sufficient_stock) ... ok
+test_cp02_non_perishable_exact_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp02_non_perishable_exact_stock) ... ok
+test_cp03_inactive_product_with_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp03_inactive_product_with_stock) ... ok
+test_cp04_perishable_expired_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp04_perishable_expired_stock) ... ok
+test_cp05_other_trolley_insufficient_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp05_other_trolley_insufficient_stock) ... ok
+test_cp06_same_trolley_multiple_products (test_stock_reservation_cp.TestStockReservationCP.test_cp06_same_trolley_multiple_products) ... ok
+test_cp07_partially_damaged_batch (test_stock_reservation_cp.TestStockReservationCP.test_cp07_partially_damaged_batch) ... ok
+test_cp08_release_with_other_trolley_reservations (test_stock_reservation_cp.TestStockReservationCP.test_cp08_release_with_other_trolley_reservations) ... ok
+test_cp09_missing_required_expiry (test_stock_reservation_cp.TestStockReservationCP.test_cp09_missing_required_expiry) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK

@@ -1,0 +1,17 @@
+test_loop01_zero_reservation_iterations (test_stock_reservation_loops.TestStockReservationLoops.test_loop01_zero_reservation_iterations) ... ok
+test_loop02_single_reservation_iteration (test_stock_reservation_loops.TestStockReservationLoops.test_loop02_single_reservation_iteration) ... ok
+test_loop03_two_reservation_iterations (test_stock_reservation_loops.TestStockReservationLoops.test_loop03_two_reservation_iterations) ... ok
+test_loop04_multiple_reservation_iterations (test_stock_reservation_loops.TestStockReservationLoops.test_loop04_multiple_reservation_iterations) ... ok
+test_loop05_skip_unavailable_batch (test_stock_reservation_loops.TestStockReservationLoops.test_loop05_skip_unavailable_batch) ... ok
+test_loop06_early_reservation_termination (test_stock_reservation_loops.TestStockReservationLoops.test_loop06_early_reservation_termination) ... ok
+test_loop07_insufficient_stock_after_all_iterations (test_stock_reservation_loops.TestStockReservationLoops.test_loop07_insufficient_stock_after_all_iterations) ... ok
+test_loop08_single_release_iteration (test_stock_reservation_loops.TestStockReservationLoops.test_loop08_single_release_iteration) ... ok
+test_loop09_two_release_iterations (test_stock_reservation_loops.TestStockReservationLoops.test_loop09_two_release_iterations) ... ok
+test_loop10_multiple_release_iterations (test_stock_reservation_loops.TestStockReservationLoops.test_loop10_multiple_release_iterations) ... ok
+test_loop11_release_rejected_before_iteration (test_stock_reservation_loops.TestStockReservationLoops.test_loop11_release_rejected_before_iteration) ... ok
+test_loop12_complete_release (test_stock_reservation_loops.TestStockReservationLoops.test_loop12_complete_release) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK

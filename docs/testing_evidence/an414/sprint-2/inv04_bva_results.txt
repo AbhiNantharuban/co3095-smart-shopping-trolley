@@ -1,0 +1,19 @@
+test_bva01_reservation_below_minimum (test_stock_reservation_bva.TestStockReservationBVA.test_bva01_reservation_below_minimum) ... ok
+test_bva02_reservation_at_minimum (test_stock_reservation_bva.TestStockReservationBVA.test_bva02_reservation_at_minimum) ... ok
+test_bva03_reservation_above_minimum (test_stock_reservation_bva.TestStockReservationBVA.test_bva03_reservation_above_minimum) ... ok
+test_bva04_reservation_below_maximum (test_stock_reservation_bva.TestStockReservationBVA.test_bva04_reservation_below_maximum) ... ok
+test_bva05_reservation_at_maximum (test_stock_reservation_bva.TestStockReservationBVA.test_bva05_reservation_at_maximum) ... ok
+test_bva06_reservation_above_maximum (test_stock_reservation_bva.TestStockReservationBVA.test_bva06_reservation_above_maximum) ... ok
+test_bva07_release_below_minimum (test_stock_reservation_bva.TestStockReservationBVA.test_bva07_release_below_minimum) ... ok
+test_bva08_release_at_minimum (test_stock_reservation_bva.TestStockReservationBVA.test_bva08_release_at_minimum) ... ok
+test_bva09_release_above_minimum (test_stock_reservation_bva.TestStockReservationBVA.test_bva09_release_above_minimum) ... ok
+test_bva10_release_below_maximum (test_stock_reservation_bva.TestStockReservationBVA.test_bva10_release_below_maximum) ... ok
+test_bva11_release_at_maximum (test_stock_reservation_bva.TestStockReservationBVA.test_bva11_release_at_maximum) ... ok
+test_bva12_release_above_maximum (test_stock_reservation_bva.TestStockReservationBVA.test_bva12_release_above_maximum) ... ok
+test_bva13_other_trolley_availability_boundary (test_stock_reservation_bva.TestStockReservationBVA.test_bva13_other_trolley_availability_boundary) ... ok
+test_bva14_expiry_date_boundary (test_stock_reservation_bva.TestStockReservationBVA.test_bva14_expiry_date_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
