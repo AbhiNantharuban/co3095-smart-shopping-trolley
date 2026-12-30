@@ -4,6 +4,7 @@
 
 import unittest
 from datetime import date, timedelta
+from dataclasses import replace
 
 from source.inventory.catalogue import ProductCatalogue
 from source.inventory.stock import StockManager
@@ -151,6 +152,207 @@ class TestBatchExpiryEP(unittest.TestCase):
         self.assertEqual(
             self.analysis.get_expiry_statuses(self.barcode), ()
         )
+
+    def test_ep10_fefo_rotation(self):
+        self.deliver(self.dry_barcode, None, "DEL-001")
+
+        self.deliver(
+            self.dry_barcode,
+            self.today + timedelta(days = 10),
+            "DEL-002"
+        )
+
+        self.deliver(
+            self.dry_barcode,
+            self.today + timedelta(days = 2),
+            "DEL-003"
+        )
+
+        batches = self.analysis.get_rotation_batches(
+            self.dry_barcode
+        )
+
+        self.assertEqual(
+            [batch.delivery_reference for batch in batches],
+            ["DEL-003", "DEL-002", "DEL-001"]
+        )
+
+        reservation = self.manager.reserve_stock(
+            self.dry_barcode, "TROLLEY-01", 12
+        )
+
+        self.assertEqual(
+            reservation.allocations,
+            (("DEL-003", 10), ("DEL-002", 2))
+        )
+
+    def test_ep11_unavailable_batches_excluded(self):
+        self.deliver(
+            self.barcode,
+            self.today + timedelta(days = 3),
+            "DEL-002"
+        )
+
+        self.manager.reserve_stock(
+            self.barcode, "TROLLEY-01", 10
+        )
+
+        for reference, days in [
+            ("DEL-001", 1),
+            ("DEL-003", 4),
+            ("DEL-004", 5)
+        ]:
+            self.deliver(
+                self.barcode,
+                self.today + timedelta(days = days),
+                reference
+            )
+
+        # simulate a fully damaged batch
+        batch = self.catalogue._batches["DEL-003"]
+
+        self.catalogue._batches["DEL-003"] = replace(
+            batch, damaged_quantity = 10
+        )
+
+        batches = self.analysis.get_rotation_batches(
+            self.barcode,
+            as_of = self.today + timedelta(days = 2)
+        )
+
+        self.assertEqual(
+            [batch.delivery_reference for batch in batches],
+            ["DEL-004"]
+        )
+
+    def test_ep12_affected_reservations(self):
+        self.deliver(
+            self.barcode,
+            self.today + timedelta(days = 1),
+            "DEL-001"
+        )
+
+        self.deliver(
+            self.barcode,
+            self.today + timedelta(days = 7),
+            "DEL-002"
+        )
+
+        self.manager.reserve_stock(
+            self.barcode, "TROLLEY-01", 6
+        )
+
+        self.manager.reserve_stock(
+            self.barcode, "TROLLEY-02", 8
+        )
+
+        affected = self.analysis.get_affected_reservations(
+            self.barcode,
+            as_of = self.today + timedelta(days = 2)
+        )
+
+        self.assertEqual(
+            {item.trolley_id: item.quantity for item in affected},
+            {"TROLLEY-01": 6, "TROLLEY-02": 4}
+        )
+
+        # expiry analysis must not remove reservations
+        self.assertEqual(
+            self.catalogue.get_reservation(
+                self.barcode, "TROLLEY-02"
+            ).quantity,
+            8
+        )
+
+    def test_ep13_mixed_stock_report(self):
+        for reference, days in [
+            ("DEL-001", 1),
+            ("DEL-002", 5),
+            ("DEL-003", 7)
+        ]:
+            self.deliver(
+                self.barcode,
+                self.today + timedelta(days = days),
+                reference
+            )
+
+        self.manager.reserve_stock(
+            self.barcode, "TROLLEY-01", 12
+        )
+
+        batch = self.catalogue._batches["DEL-003"]
+
+        self.catalogue._batches["DEL-003"] = replace(
+            batch, damaged_quantity = 3
+        )
+
+        before = self.catalogue.get_batches(self.barcode)
+
+        report = self.analysis.get_expiry_report(
+            self.barcode,
+            as_of = self.today + timedelta(days = 2)
+        )
+
+        self.assertEqual(report.total_stock, 30)
+        self.assertEqual(report.usable_stock, 17)
+        self.assertEqual(report.unusable_stock, 13)
+        self.assertEqual(report.reserved_stock, 12)
+        self.assertEqual(report.available_stock, 15)
+        self.assertEqual(report.affected_reservations[0].quantity, 10)
+        self.assertTrue(report.warnings)
+
+        # reporting must not change the inventory
+        self.assertEqual(
+            self.catalogue.get_batches(self.barcode), before
+        )
+
+    def test_ep14_inactive_product_report(self):
+        self.deliver(
+            self.barcode,
+            self.today + timedelta(days = 7)
+        )
+
+        self.catalogue.update_product(
+            self.barcode, active = False
+        )
+
+        report = self.analysis.get_expiry_report(self.barcode)
+
+        self.assertEqual(report.usable_stock, 0)
+        self.assertEqual(report.unusable_stock, 10)
+        self.assertEqual(report.available_stock, 0)
+        self.assertEqual(
+            self.analysis.get_rotation_batches(self.barcode), ()
+        )
+
+    def test_ep15_missing_expiry_reservation(self):
+        self.deliver(self.dry_barcode, None)
+
+        self.manager.reserve_stock(
+            self.dry_barcode, "TROLLEY-01", 3
+        )
+
+        self.catalogue.update_product(
+            self.dry_barcode, expiry_required = True
+        )
+
+        report = self.analysis.get_expiry_report(
+            self.dry_barcode
+        )
+
+        self.assertEqual(report.available_stock, 0)
+        self.assertEqual(report.unusable_stock, 10)
+        self.assertEqual(report.affected_reservations[0].quantity, 3)
+
+    def test_ep16_empty_stock_report(self):
+        report = self.analysis.get_expiry_report(self.barcode)
+
+        self.assertEqual(report.total_stock, 0)
+        self.assertEqual(report.usable_stock, 0)
+        self.assertEqual(report.unusable_stock, 0)
+        self.assertEqual(report.available_stock, 0)
+        self.assertEqual(report.affected_reservations, ())
+        self.assertEqual(report.warnings, ())
 
 
 if __name__ == "__main__":
