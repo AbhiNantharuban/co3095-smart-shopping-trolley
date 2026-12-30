@@ -1,0 +1,6 @@
+test_rt01_random_stock_reports (test_batch_expiry_random.TestBatchExpiryRandom.test_rt01_random_stock_reports) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+OK

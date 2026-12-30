@@ -1,0 +1,21 @@
+test_ep01_expiry_classifications (test_batch_expiry.TestBatchExpiryEP.test_ep01_expiry_classifications) ... ok
+test_ep02_non_perishable (test_batch_expiry.TestBatchExpiryEP.test_ep02_non_perishable) ... ok
+test_ep03_optional_expiry (test_batch_expiry.TestBatchExpiryEP.test_ep03_optional_expiry) ... ok
+test_ep04_missing_required_expiry (test_batch_expiry.TestBatchExpiryEP.test_ep04_missing_required_expiry) ... ok
+test_ep05_invalid_product_identifiers (test_batch_expiry.TestBatchExpiryEP.test_ep05_invalid_product_identifiers) ... ok
+test_ep06_invalid_batch_identifiers (test_batch_expiry.TestBatchExpiryEP.test_ep06_invalid_batch_identifiers) ... ok
+test_ep07_invalid_analysis_parameters (test_batch_expiry.TestBatchExpiryEP.test_ep07_invalid_analysis_parameters) ... ok
+test_ep08_multiple_deliveries_same_batch (test_batch_expiry.TestBatchExpiryEP.test_ep08_multiple_deliveries_same_batch) ... ok
+test_ep09_no_batches (test_batch_expiry.TestBatchExpiryEP.test_ep09_no_batches) ... ok
+test_ep10_fefo_rotation (test_batch_expiry.TestBatchExpiryEP.test_ep10_fefo_rotation) ... ok
+test_ep11_unavailable_batches_excluded (test_batch_expiry.TestBatchExpiryEP.test_ep11_unavailable_batches_excluded) ... ok
+test_ep12_affected_reservations (test_batch_expiry.TestBatchExpiryEP.test_ep12_affected_reservations) ... ok
+test_ep13_mixed_stock_report (test_batch_expiry.TestBatchExpiryEP.test_ep13_mixed_stock_report) ... ok
+test_ep14_inactive_product_report (test_batch_expiry.TestBatchExpiryEP.test_ep14_inactive_product_report) ... ok
+test_ep15_missing_expiry_reservation (test_batch_expiry.TestBatchExpiryEP.test_ep15_missing_expiry_reservation) ... ok
+test_ep16_empty_stock_report (test_batch_expiry.TestBatchExpiryEP.test_ep16_empty_stock_report) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.005s
+
+OK

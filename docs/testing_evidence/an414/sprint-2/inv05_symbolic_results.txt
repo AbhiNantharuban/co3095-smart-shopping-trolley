@@ -1,0 +1,11 @@
+test_se01_expiry_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se01_expiry_paths) ... ok
+test_se02_quantity_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se02_quantity_paths) ... ok
+test_se03_reservation_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se03_reservation_paths) ... ok
+test_se04_validation_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se04_validation_paths) ... ok
+test_se05_missing_expiry_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se05_missing_expiry_paths) ... ok
+test_se06_report_and_rotation_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se06_report_and_rotation_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

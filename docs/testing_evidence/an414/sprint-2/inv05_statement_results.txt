@@ -1,0 +1,9 @@
+test_st01_classification_statements (test_batch_expiry_statements.TestBatchExpiryStatements.test_st01_classification_statements) ... ok
+test_st02_validation_statements (test_batch_expiry_statements.TestBatchExpiryStatements.test_st02_validation_statements) ... ok
+test_st03_reporting_statements (test_batch_expiry_statements.TestBatchExpiryStatements.test_st03_reporting_statements) ... ok
+test_st04_inactive_product_statements (test_batch_expiry_statements.TestBatchExpiryStatements.test_st04_inactive_product_statements) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

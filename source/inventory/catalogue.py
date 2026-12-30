@@ -329,6 +329,16 @@ class ProductCatalogue:
             (barcode, trolley_id)
         )
 
+    # INV-05 - retrieve all reservations for a product
+    def get_reservations(self, barcode):
+        self.get_batches(barcode)
+
+        return tuple(
+            reservation
+            for reservation in self._reservations.values()
+            if reservation.barcode == barcode
+        )
+
     # record a stock reservation
     def _record_reservation(self, reservation, updated_batches):
 
