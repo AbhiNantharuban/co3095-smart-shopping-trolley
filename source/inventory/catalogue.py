@@ -329,6 +329,41 @@ class ProductCatalogue:
             (barcode, trolley_id)
         )
 
+    # record a stock reservation
+    def _record_reservation(self, reservation, updated_batches):
+
+        key = (reservation.barcode, reservation.trolley_id)
+
+        # retrieve the existing reservation
+        previous = self._reservations.get(key)
+        previous_quantity = previous.quantity if previous else 0
+
+        # retrieve the current product
+        product = self.get_product(reservation.barcode)
+
+        # update the total reserved stock
+        updated_product = replace(
+            product,
+            reserved_stock = product.reserved_stock
+            - previous_quantity + reservation.quantity
+        )
+
+        # prepare the updated batch records
+        batch_changes = {
+            batch.delivery_reference: batch
+            for batch in updated_batches
+        }
+
+        # save the updated inventory
+        self._batches.update(batch_changes)
+        self._products[reservation.barcode] = updated_product
+
+        # remove reservations that have been fully released
+        if reservation.quantity == 0:
+            self._reservations.pop(key, None)
+        else:
+            self._reservations[key] = reservation
+
     def get_product(self, barcode):
         # find and return a product using its barcode
         return self._products[barcode]

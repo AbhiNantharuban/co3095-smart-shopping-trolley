@@ -206,3 +206,186 @@ class StockManager:
         )
 
 
+    def _validate_reservation_request(
+        self, barcode, trolley_id, quantity
+    ):
+        # validate the product
+        product = self._get_product(barcode)
+
+        # validate the trolley identifier
+        if (
+            not isinstance(trolley_id, str)
+            or not re.fullmatch(
+                r"[A-Za-z0-9][A-Za-z0-9_-]*",
+                trolley_id.strip()
+            )
+        ):
+            raise ValueError("Invalid trolley identifier")
+
+        # validate the requested quantity
+        if type(quantity) is not int or quantity <= 0:
+            raise ValueError("Quantity must be a positive integer")
+
+        return product, trolley_id.strip()
+
+    # reserve stock for an individual trolley
+    def reserve_stock(self, barcode, trolley_id, quantity):
+
+        product, trolley_id = self._validate_reservation_request(
+            barcode, trolley_id, quantity
+        )
+
+        # inactive products cannot be reserved
+        if not product.active:
+            raise ValueError("Cannot reserve an inactive product")
+
+        # retrieve any existing reservation
+        previous = self.catalogue.get_reservation(
+            barcode, trolley_id
+        )
+
+        allocations = dict(previous.allocations) if previous else {}
+
+        today = date.today()
+
+        # prioritise batches with the earliest expiry date
+        batches = sorted(
+            self.catalogue.get_batches(barcode),
+            key = lambda batch: (
+                batch.expiry_date is None,
+                batch.expiry_date or date.max,
+                batch.received_at,
+                batch.delivery_reference
+            )
+        )
+
+        remaining = quantity
+        updated_batches = []
+
+        # allocate the requested stock from eligible batches
+        for batch in batches:
+
+            available = self._batch_availability(
+                product, batch, today
+            )
+
+            allocated = min(remaining, available)
+
+            if allocated == 0:
+                continue
+
+            reference = batch.delivery_reference
+
+            # update the proposed trolley allocation
+            allocations[reference] = (
+                allocations.get(reference, 0) + allocated
+            )
+
+            # prepare the updated batch record
+            updated_batches.append(
+                replace(
+                    batch,
+                    reserved_quantity = (
+                        batch.reserved_quantity + allocated
+                    )
+                )
+            )
+
+            remaining -= allocated
+
+            if remaining == 0:
+                break
+
+        # reject reservations exceeding available stock
+        if remaining > 0:
+            raise ValueError("Insufficient available stock")
+
+        # create the updated reservation
+        reservation = StockReservation(
+            barcode = barcode,
+            trolley_id = trolley_id,
+            allocations = tuple(allocations.items())
+        )
+
+        # all validation passed - save the reservation
+        self.catalogue._record_reservation(
+            reservation, updated_batches
+        )
+
+        return reservation
+
+    # release stock reserved by an individual trolley
+    def release_stock(self, barcode, trolley_id, quantity):
+
+        _, trolley_id = self._validate_reservation_request(
+            barcode, trolley_id, quantity
+        )
+
+        # retrieve the trolley's existing reservation
+        previous = self.catalogue.get_reservation(
+            barcode, trolley_id
+        )
+
+        # prevent releases exceeding the reserved quantity
+        if previous is None or quantity > previous.quantity:
+            raise ValueError("Release exceeds reserved quantity")
+
+        allocations = dict(previous.allocations)
+
+        # retrieve the current batch inventory
+        batches = {
+            batch.delivery_reference: batch
+            for batch in self.catalogue.get_batches(barcode)
+        }
+
+        remaining = quantity
+        updated_batches = []
+
+        # release allocations in reverse order
+        for reference, reserved in reversed(previous.allocations):
+
+            released = min(remaining, reserved)
+            batch = batches.get(reference)
+
+            # validate the existing batch
+            if batch is None:
+                raise ValueError("Reserved batch not found")
+
+            # prevent inconsistent batch reservation quantities
+            if released > batch.reserved_quantity:
+                raise ValueError("Invalid batch reservation quantity")
+
+            # prepare the updated batch record
+            updated_batches.append(
+                replace(
+                    batch,
+                    reserved_quantity = (
+                        batch.reserved_quantity - released
+                    )
+                )
+            )
+
+            # update the trolley allocation
+            allocations[reference] -= released
+
+            if allocations[reference] == 0:
+                del allocations[reference]
+
+            remaining -= released
+
+            if remaining == 0:
+                break
+
+        # create the updated reservation
+        reservation = StockReservation(
+            barcode = barcode,
+            trolley_id = trolley_id,
+            allocations = tuple(allocations.items())
+        )
+
+        # save the updated reservation and batch records
+        self.catalogue._record_reservation(
+            reservation, updated_batches
+        )
+
+        return reservation
