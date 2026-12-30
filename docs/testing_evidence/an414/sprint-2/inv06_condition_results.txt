@@ -1,0 +1,9 @@
+test_ct01_product_stock_conditions (test_stock_classification_conditions.TestStockClassificationConditions.test_ct01_product_stock_conditions) ... ok
+test_ct02_batch_stock_conditions (test_stock_classification_conditions.TestStockClassificationConditions.test_ct02_batch_stock_conditions) ... ok
+test_ct03_threshold_and_forecast_conditions (test_stock_classification_conditions.TestStockClassificationConditions.test_ct03_threshold_and_forecast_conditions) ... ok
+test_ct04_inactive_incoming_conditions (test_stock_classification_conditions.TestStockClassificationConditions.test_ct04_inactive_incoming_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

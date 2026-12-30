@@ -1,0 +1,9 @@
+test_lt01_zero_batches (test_stock_classification_loops.TestStockClassificationLoops.test_lt01_zero_batches) ... ok
+test_lt02_single_batch (test_stock_classification_loops.TestStockClassificationLoops.test_lt02_single_batch) ... ok
+test_lt03_multiple_batches (test_stock_classification_loops.TestStockClassificationLoops.test_lt03_multiple_batches) ... ok
+test_lt04_invalid_later_batch (test_stock_classification_loops.TestStockClassificationLoops.test_lt04_invalid_later_batch) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

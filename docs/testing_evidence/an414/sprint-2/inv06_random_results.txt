@@ -1,0 +1,6 @@
+test_rt01_random_stock_forecasts (test_stock_classification_random.TestStockClassificationRandom.test_rt01_random_stock_forecasts) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.010s
+
+OK

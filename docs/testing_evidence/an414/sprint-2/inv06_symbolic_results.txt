@@ -1,0 +1,9 @@
+test_se01_classification_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se01_classification_paths) ... ok
+test_se02_threshold_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se02_threshold_paths) ... ok
+test_se03_inventory_integrity_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se03_inventory_integrity_paths) ... ok
+test_se04_forecast_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se04_forecast_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
