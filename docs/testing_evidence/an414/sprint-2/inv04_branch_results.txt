@@ -1,0 +1,18 @@
+test_br01_no_available_batches (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br01_no_available_batches) ... ok
+test_br02_multiple_available_batches (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br02_multiple_available_batches) ... ok
+test_br03_inactive_product (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br03_inactive_product) ... ok
+test_br04_invalid_product_identifier (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br04_invalid_product_identifier) ... ok
+test_br05_expiry_date_boundary (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br05_expiry_date_boundary) ... ok
+test_br06_reserved_and_damaged_stock (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br06_reserved_and_damaged_stock) ... ok
+test_br07_non_perishable_without_expiry (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br07_non_perishable_without_expiry) ... ok
+test_br08_missing_required_expiry (an414.test.whitebox.branch_testing.test_stock_availability_branches.TestStockAvailabilityBranches.test_br08_missing_required_expiry) ... ok
+test_br01_reservation_branches (an414.test.whitebox.branch_testing.test_stock_reservation_branches.TestStockReservationBranches.test_br01_reservation_branches) ... ok
+test_br02_validation_branches (an414.test.whitebox.branch_testing.test_stock_reservation_branches.TestStockReservationBranches.test_br02_validation_branches) ... ok
+test_br03_release_branches (an414.test.whitebox.branch_testing.test_stock_reservation_branches.TestStockReservationBranches.test_br03_release_branches) ... ok
+test_br04_defensive_release_branches (an414.test.whitebox.branch_testing.test_stock_reservation_branches.TestStockReservationBranches.test_br04_defensive_release_branches) ... ok
+test_br05_expired_batch_branch (an414.test.whitebox.branch_testing.test_stock_reservation_branches.TestStockReservationBranches.test_br05_expired_batch_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.009s
+
+OK

@@ -66,6 +66,8 @@ class ProductCatalogue:
         self._products = {}
         self._update_history = []
         self._delivery_records = {}
+        self._batches = {}
+        self._reservations = {}
 
     def _validate_product(
         self,
@@ -260,6 +262,14 @@ class ProductCatalogue:
         if updated.barcode != current_barcode:
             del self._products[current_barcode]
 
+            # maintain batch associations after a barcode change
+            for reference, batch in self._batches.items():
+                if batch.barcode == current_barcode:
+                    self._batches[reference] = replace(
+                        batch,
+                        barcode=updated.barcode
+                    )
+
         # record the successful update
         self._update_history.append(record)
 
@@ -274,27 +284,85 @@ class ProductCatalogue:
         # check whether the delivery has already been processed
         return delivery_reference in self._delivery_records
 
-    # INV-03 - record a successful stock replenishment
-    def _record_replenishment(self, record):
+    # INV-03 / INV-04 - record a successful stock replenishment
+    def _record_replenishment(self, record, batch):
         # retrieve the existing product
         product = self.get_product(record.barcode)
 
         # create an updated product with the new stock level
-        # all delivery validation is handled in stock.py
         updated = replace(
             product,
-            stock = record.stock_after
+            stock=record.stock_after
         )
 
         # save the updated product in the catalogue
         self._products[record.barcode] = updated
 
-        # store the delivery using its unique reference
+        # store the historical delivery record
         self._delivery_records[record.delivery_reference] = record
+
+        # store the current batch inventory
+        self._batches[record.delivery_reference] = batch
 
     def get_replenishment_history(self):
         # return all successful stock replenishment records
         return tuple(self._delivery_records.values())
+
+    def get_batches(self, barcode):
+        # validate that the product exists
+        if (
+                not isinstance(barcode, str)
+                or barcode not in self._products
+        ):
+            raise ValueError("Product not found")
+
+        # return all current batches belonging to the product
+        return tuple(
+            batch
+            for batch in self._batches.values()
+            if batch.barcode == barcode
+        )
+
+    # INV-04 - retrieve a trolley's existing reservation
+    def get_reservation(self, barcode, trolley_id):
+        return self._reservations.get(
+            (barcode, trolley_id)
+        )
+
+    # record a stock reservation
+    def _record_reservation(self, reservation, updated_batches):
+
+        key = (reservation.barcode, reservation.trolley_id)
+
+        # retrieve the existing reservation
+        previous = self._reservations.get(key)
+        previous_quantity = previous.quantity if previous else 0
+
+        # retrieve the current product
+        product = self.get_product(reservation.barcode)
+
+        # update the total reserved stock
+        updated_product = replace(
+            product,
+            reserved_stock = product.reserved_stock
+            - previous_quantity + reservation.quantity
+        )
+
+        # prepare the updated batch records
+        batch_changes = {
+            batch.delivery_reference: batch
+            for batch in updated_batches
+        }
+
+        # save the updated inventory
+        self._batches.update(batch_changes)
+        self._products[reservation.barcode] = updated_product
+
+        # remove reservations that have been fully released
+        if reservation.quantity == 0:
+            self._reservations.pop(key, None)
+        else:
+            self._reservations[key] = reservation
 
     def get_product(self, barcode):
         # find and return a product using its barcode

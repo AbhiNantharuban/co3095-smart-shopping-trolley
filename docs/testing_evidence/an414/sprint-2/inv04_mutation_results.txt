@@ -1,0 +1,29 @@
+test_mt00_original_implementation (an414.test.whitebox.mutation_testing.test_stock_reservation_mutation.TestStockReservationMutation.test_mt00_original_implementation) ... 
+Baseline: 80 tests passed
+ok
+test_mt01_selected_mutants (an414.test.whitebox.mutation_testing.test_stock_reservation_mutation.TestStockReservationMutation.test_mt01_selected_mutants) ... 
+MT-01: KILLED | Tests: 80 | Failures: 6 | Errors: 0
+
+MT-02: KILLED | Tests: 80 | Failures: 103 | Errors: 2
+
+MT-03: KILLED | Tests: 80 | Failures: 8 | Errors: 0
+
+MT-04: KILLED | Tests: 80 | Failures: 106 | Errors: 0
+
+MT-05: KILLED | Tests: 80 | Failures: 3 | Errors: 1
+
+MT-06: KILLED | Tests: 80 | Failures: 224 | Errors: 0
+
+MT-07: KILLED | Tests: 80 | Failures: 5 | Errors: 0
+
+MT-08: KILLED | Tests: 80 | Failures: 5 | Errors: 0
+
+MT-09: KILLED | Tests: 80 | Failures: 0 | Errors: 27
+
+MT-10: KILLED | Tests: 80 | Failures: 62 | Errors: 0
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.157s
+
+OK

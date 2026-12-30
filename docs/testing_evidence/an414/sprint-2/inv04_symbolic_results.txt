@@ -1,0 +1,10 @@
+test_se01_reservation_quantity_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se01_reservation_quantity_paths) ... ok
+test_se02_identifier_and_active_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se02_identifier_and_active_paths) ... ok
+test_se03_batch_allocation_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se03_batch_allocation_paths) ... ok
+test_se04_release_quantity_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se04_release_quantity_paths) ... ok
+test_se05_availability_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se05_availability_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

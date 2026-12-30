@@ -1,0 +1,9 @@
+test_concolic_allocation_path (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_allocation_path) ... ok
+test_concolic_expiry_path (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_expiry_path) ... ok
+test_concolic_release_constraints (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_release_constraints) ... ok
+test_concolic_reservation_constraints (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_reservation_constraints) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+OK

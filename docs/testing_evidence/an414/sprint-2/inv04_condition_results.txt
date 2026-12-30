@@ -1,0 +1,12 @@
+test_ct01_trolley_conditions (test_stock_reservation_conditions.TestStockReservationConditions.test_ct01_trolley_conditions) ... ok
+test_ct02_quantity_conditions (test_stock_reservation_conditions.TestStockReservationConditions.test_ct02_quantity_conditions) ... ok
+test_ct03_expiry_conditions (test_stock_reservation_conditions.TestStockReservationConditions.test_ct03_expiry_conditions) ... ok
+test_ct04_release_conditions (test_stock_reservation_conditions.TestStockReservationConditions.test_ct04_release_conditions) ... ok
+test_ct05_batch_validation_conditions (test_stock_reservation_conditions.TestStockReservationConditions.test_ct05_batch_validation_conditions) ... ok
+test_ct06_availability_conditions (test_stock_reservation_conditions.TestStockReservationConditions.test_ct06_availability_conditions) ... ok
+test_ct07_active_conditions (test_stock_reservation_conditions.TestStockReservationConditions.test_ct07_active_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK
