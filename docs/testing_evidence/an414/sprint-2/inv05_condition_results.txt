@@ -1,0 +1,11 @@
+test_ct01_expiry_requirement_conditions (test_batch_expiry_conditions.TestBatchExpiryConditions.test_ct01_expiry_requirement_conditions) ... ok
+test_ct02_warning_conditions (test_batch_expiry_conditions.TestBatchExpiryConditions.test_ct02_warning_conditions) ... ok
+test_ct03_batch_identifier_conditions (test_batch_expiry_conditions.TestBatchExpiryConditions.test_ct03_batch_identifier_conditions) ... ok
+test_ct04_availability_conditions (test_batch_expiry_conditions.TestBatchExpiryConditions.test_ct04_availability_conditions) ... ok
+test_ct05_affected_reservation_conditions (test_batch_expiry_conditions.TestBatchExpiryConditions.test_ct05_affected_reservation_conditions) ... ok
+test_ct06_rotation_conditions (test_batch_expiry_conditions.TestBatchExpiryConditions.test_ct06_rotation_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

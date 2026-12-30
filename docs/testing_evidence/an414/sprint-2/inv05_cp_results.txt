@@ -1,0 +1,7 @@
+test_cp01_product_and_expiry_categories (test_batch_expiry_cp.TestBatchExpiryCP.test_cp01_product_and_expiry_categories) ... ok
+test_cp02_stock_condition_categories (test_batch_expiry_cp.TestBatchExpiryCP.test_cp02_stock_condition_categories) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK

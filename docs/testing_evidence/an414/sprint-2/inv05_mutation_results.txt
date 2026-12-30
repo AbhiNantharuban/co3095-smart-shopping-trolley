@@ -1,0 +1,29 @@
+test_mt00_original_implementation (an414.test.whitebox.mutation_testing.test_batch_expiry_mutation.TestBatchExpiryMutation.test_mt00_original_implementation) ... ok
+test_mt01_selected_mutants (an414.test.whitebox.mutation_testing.test_batch_expiry_mutation.TestBatchExpiryMutation.test_mt01_selected_mutants) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.095s
+
+OK
+
+Baseline: 40 tests passed
+
+MT-01: KILLED | Tests: 40 | Failures: 8 | Errors: 0
+
+MT-02: KILLED | Tests: 40 | Failures: 3 | Errors: 0
+
+MT-03: KILLED | Tests: 40 | Failures: 7 | Errors: 0
+
+MT-04: KILLED | Tests: 40 | Failures: 5 | Errors: 0
+
+MT-05: KILLED | Tests: 40 | Failures: 2 | Errors: 0
+
+MT-06: KILLED | Tests: 40 | Failures: 49 | Errors: 0
+
+MT-07: KILLED | Tests: 40 | Failures: 63 | Errors: 0
+
+MT-08: KILLED | Tests: 40 | Failures: 8 | Errors: 0
+
+MT-09: KILLED | Tests: 40 | Failures: 6 | Errors: 1
+
+MT-10: KILLED | Tests: 40 | Failures: 100 | Errors: 0

@@ -1,0 +1,9 @@
+test_bva01_expiry_boundary (test_batch_expiry_bva.TestBatchExpiryBVA.test_bva01_expiry_boundary) ... ok
+test_bva02_warning_boundary (test_batch_expiry_bva.TestBatchExpiryBVA.test_bva02_warning_boundary) ... ok
+test_bva03_warning_period_minimum (test_batch_expiry_bva.TestBatchExpiryBVA.test_bva03_warning_period_minimum) ... ok
+test_bva04_available_stock_boundary (test_batch_expiry_bva.TestBatchExpiryBVA.test_bva04_available_stock_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

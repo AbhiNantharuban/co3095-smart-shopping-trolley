@@ -1,0 +1,8 @@
+test_lt01_zero_iterations (test_batch_expiry_loops.TestBatchExpiryLoops.test_lt01_zero_iterations) ... ok
+test_lt02_single_iteration (test_batch_expiry_loops.TestBatchExpiryLoops.test_lt02_single_iteration) ... ok
+test_lt03_multiple_iterations (test_batch_expiry_loops.TestBatchExpiryLoops.test_lt03_multiple_iterations) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
