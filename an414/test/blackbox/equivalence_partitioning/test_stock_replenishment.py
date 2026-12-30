@@ -1,4 +1,3 @@
-# test_stock_replenishment.py
 # INV-03 - Stock Replenishment and Capacity Validation
 # Black-box testing - Equivalence Partitioning
 # Abhinajan (an414)
