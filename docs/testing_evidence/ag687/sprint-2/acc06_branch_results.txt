@@ -1,0 +1,28 @@
+test_both_requirements_met_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_both_requirements_not_met_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_customer_exists_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_customer_not_found_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_duplicate_transaction_no_upgrade_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_equal_membership_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_gold_eligible_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_invalid_membership_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_invalid_purchase_type_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_invalid_spending_type_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_lower_eligibility_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_membership_upgrade_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_negative_purchase_count_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_negative_spending_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_non_finite_spending_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_only_bronze_eligible_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_platinum_eligible_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_purchase_requirement_not_met_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_silver_eligible_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_spending_requirement_not_met_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_successful_transaction_upgrade_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_unsuccessful_transaction_no_upgrade_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+test_valid_spending_branch (ag687.test.whitebox.branch_testing.test_acc06.TestMembershipBranches) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.242s
+
+OK

@@ -1,0 +1,49 @@
+
+ACC-03 Mutation Testing
+
+Author: Ahmed Gaffar (ag687)
+Tool: Pynguin
+Method: Mutation Analysis
+Module: source.accounts.customers
+Seed: 0
+
+Results:
+
+Total mutants: 325
+Killed mutants: 4
+Surviving mutants: 321
+Killed mutant IDs: 45, 47, 69, 73
+
+Mutation score:
+(4 / 325) x 100 = 1.23%
+
+Generated tests: 7
+Passed tests: 7
+Failed tests: 0
+
+Pynguin branch coverage: 13.48%
+Coverage.py combined module coverage: 20%
+
+Evaluation:
+
+The generated tests passed on the original
+implementation, but only detected four mutants.
+
+Pynguin struggled to reach the deeper execution
+paths that require an existing account and valid
+authentication details.
+
+Execution timeouts were also reported during
+test generation.
+
+The mutation analysis covered the entire customer
+accounts module rather than ACC-03 individually.
+
+The low mutation score shows a limitation of
+the automatically generated tests. It does not
+measure the fault detection ability of the full
+manually designed regression suite.
+
+Execution evidence:
+acc03_mutation_test_results.txt
+acc03_mutation_coverage.txt

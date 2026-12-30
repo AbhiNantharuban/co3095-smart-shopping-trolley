@@ -1,0 +1,19 @@
+test_four_iterations_bronze (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_four_iterations_gold (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_four_iterations_platinum (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_four_iterations_silver (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_highest_tier_selected (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_loop_purchase_requirement_only (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_loop_spending_requirement_only (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_membership_progression_over_21_purchases (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_no_downgrade_after_loop (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_single_iteration (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_three_iterations (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_two_iterations (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_zero_iterations_invalid_spending (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+test_zero_iterations_unknown_customer (ag687.test.whitebox.loop_testing.test_acc06.TestMembershipLoops) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.793s
+
+OK

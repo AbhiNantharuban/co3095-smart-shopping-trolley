@@ -1,0 +1,20 @@
+test_existing_batch_zero_points (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_initial_concrete_execution (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_completed_status (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_existing_customer (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_finite_amount (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_id_type (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_missing_batch (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_non_empty_id (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_numeric_amount (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_positive_amount (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_positive_points (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_transaction_owner (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_transaction_type (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_unique_transaction (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+test_negate_valid_tier (ag687.test.whitebox.concolic_testing.test_acc04.TestAwardPointsConcolic) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.662s
+
+OK

@@ -1,0 +1,37 @@
+
+Customer Account:
+    Existing account.
+    Unknown account. [error]
+    Locked account. [error]
+
+Current Password:
+    Correct password.
+    Incorrect password. [error]
+    Empty password. [error]
+
+Updated Name:
+    Valid name.
+    Empty name. [error]
+    Whitespace only. [error]
+
+Updated Email:
+    Existing customer email.
+    New unique email.
+    Invalid email. [error]
+    Duplicate email. [error]
+
+Updated Phone:
+    Valid phone.
+    Invalid phone. [error]
+
+New Password:
+    No password change.
+    Valid new password.
+    Missing confirmation. [error]
+    Missing new password. [error]
+    Short password. [error]
+    Missing uppercase. [error]
+    Missing lowercase. [error]
+    Missing number. [error]
+    Missing special character. [error]
+    Password mismatch. [error]

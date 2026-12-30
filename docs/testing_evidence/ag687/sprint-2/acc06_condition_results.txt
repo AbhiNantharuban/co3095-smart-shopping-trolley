@@ -1,0 +1,29 @@
+test_boolean_purchase_count_rejected (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_boolean_spending_rejected (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_float_purchase_count_rejected (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_gold_both_conditions_true (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_gold_both_inputs_below_requirements (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_gold_spending_false_purchases_sufficient (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_gold_spending_true_purchases_false (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_platinum_both_conditions_true (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_platinum_both_inputs_below_requirements (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_platinum_spending_false_purchases_sufficient (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_platinum_spending_true_purchases_false (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_silver_both_conditions_true (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_silver_both_inputs_below_requirements (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_silver_spending_false_purchases_sufficient (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_silver_spending_true_purchases_false (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_spending_finite_and_positive (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_spending_finite_but_negative (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_spending_nan (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_spending_negative_infinity (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_spending_positive_infinity (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_spending_zero (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_upgrade_condition_equal (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_upgrade_condition_lower (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+test_upgrade_condition_true (ag687.test.whitebox.condition_testing.test_acc06.TestMembershipConditions) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.418s
+
+OK

@@ -1,0 +1,35 @@
+ACC-01 Mutation Testing
+
+Tool: Pynguin 0.48.0
+Method: Mutation Analysis
+Module: source.accounts.customers
+Seed: 0
+
+First attempt:
+Total mutants: 325
+Killed mutants: 4
+Surviving mutants: 321
+Mutation score: 1.23%
+Generated tests: 7
+Passed tests: 7
+Combined module coverage: 20%
+
+Second attempt (using test case seeding):
+Total mutants: 325
+Killed mutants: 4
+Surviving mutants: 321
+Mutation score: 1.23%
+
+Evaluation:
+The second attempt did not improve the mutation score.
+Pynguin struggled to generate inputs that satisfied
+the registration validation requirements.
+
+Both attempts also reported execution timeouts.
+
+The mutation analysis covered the entire customer
+accounts module, including ACC-02 and ACC-03.
+
+These results measure the effectiveness of the
+automatically generated tests rather than the
+complete manually designed test suite.

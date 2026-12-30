@@ -1,0 +1,24 @@
+test_authentication_failure (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_confirmation_without_password (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_duplicate_email (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_email_and_password_update (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_empty_name (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_invalid_email (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_invalid_phone (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_locked_account (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_missing_confirmation (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_missing_lowercase (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_missing_number (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_missing_special_character (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_missing_uppercase (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_new_email_without_password_change (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_password_mismatch (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_same_email_with_password_change (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_short_password (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_successful_update (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+test_unknown_account (ag687.test.whitebox.symbolic_execution.test_acc03.TestUpdateSymbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 6.226s
+
+OK

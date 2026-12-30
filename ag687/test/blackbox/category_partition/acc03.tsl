@@ -1,0 +1,104 @@
+
+Test Case 1  		<error>
+   Customer Account :  Unknown account
+
+
+Test Case 2  		<error>
+   Customer Account :  Locked account
+
+
+Test Case 3  		<error>
+   Current Password :  Incorrect password
+
+
+Test Case 4  		<error>
+   Current Password :  Empty password
+
+
+Test Case 5  		<error>
+   Updated Name :  Empty name
+
+
+Test Case 6  		<error>
+   Updated Name :  Whitespace only
+
+
+Test Case 7  		<error>
+   Updated Email :  Invalid email
+
+
+Test Case 8  		<error>
+   Updated Email :  Duplicate email
+
+
+Test Case 9  		<error>
+   Updated Phone :  Invalid phone
+
+
+Test Case 10 		<error>
+   New Password :  Missing confirmation
+
+
+Test Case 11 		<error>
+   New Password :  Missing new password
+
+
+Test Case 12 		<error>
+   New Password :  Short password
+
+
+Test Case 13 		<error>
+   New Password :  Missing uppercase
+
+
+Test Case 14 		<error>
+   New Password :  Missing lowercase
+
+
+Test Case 15 		<error>
+   New Password :  Missing number
+
+
+Test Case 16 		<error>
+   New Password :  Missing special character
+
+
+Test Case 17 		<error>
+   New Password :  Password mismatch
+
+
+Test Case 18 		(Key = 1.1.1.1.1.1.)
+   Customer Account :  Existing account
+   Current Password :  Correct password
+   Updated Name     :  Valid name
+   Updated Email    :  Existing customer email
+   Updated Phone    :  Valid phone
+   New Password     :  No password change
+
+
+Test Case 19 		(Key = 1.1.1.1.1.2.)
+   Customer Account :  Existing account
+   Current Password :  Correct password
+   Updated Name     :  Valid name
+   Updated Email    :  Existing customer email
+   Updated Phone    :  Valid phone
+   New Password     :  Valid new password
+
+
+Test Case 20 		(Key = 1.1.1.2.1.1.)
+   Customer Account :  Existing account
+   Current Password :  Correct password
+   Updated Name     :  Valid name
+   Updated Email    :  New unique email
+   Updated Phone    :  Valid phone
+   New Password     :  No password change
+
+
+Test Case 21 		(Key = 1.1.1.2.1.2.)
+   Customer Account :  Existing account
+   Current Password :  Correct password
+   Updated Name     :  Valid name
+   Updated Email    :  New unique email
+   Updated Phone    :  Valid phone
+   New Password     :  Valid new password
+

@@ -1,0 +1,136 @@
+
+Test Case 1  		<error>
+   Customer Account :  Unknown customer
+
+
+Test Case 2  		<error>
+   Transaction Type :  Invalid transaction type
+
+
+Test Case 3  		<error>
+   Transaction Status :  Incomplete transaction
+
+
+Test Case 4  		<error>
+   Transaction Owner :  Different customer
+
+
+Test Case 5  		<error>
+   Transaction ID :  Empty ID
+
+
+Test Case 6  		<error>
+   Transaction ID :  Whitespace ID
+
+
+Test Case 7  		<error>
+   Transaction ID :  Invalid ID type
+
+
+Test Case 8  		<error>
+   Transaction ID :  Duplicate ID
+
+
+Test Case 9  		<error>
+   Transaction Amount :  Zero amount
+
+
+Test Case 10 		<error>
+   Transaction Amount :  Negative amount
+
+
+Test Case 11 		<error>
+   Transaction Amount :  Invalid amount type
+
+
+Test Case 12 		<error>
+   Transaction Amount :  Infinite amount
+
+
+Test Case 13 		<error>
+   Transaction Amount :  NaN amount
+
+
+Test Case 14 		<error>
+   Membership Tier :  Invalid tier
+
+
+Test Case 15 		(Key = 1.1.1.1.1.1.1.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive whole amount
+   Membership Tier    :  Bronze
+
+
+Test Case 16 		(Key = 1.1.1.1.1.1.2.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive whole amount
+   Membership Tier    :  Silver
+
+
+Test Case 17 		(Key = 1.1.1.1.1.1.3.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive whole amount
+   Membership Tier    :  Gold
+
+
+Test Case 18 		(Key = 1.1.1.1.1.1.4.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive whole amount
+   Membership Tier    :  Platinum
+
+
+Test Case 19 		(Key = 1.1.1.1.1.2.1.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive fractional amount
+   Membership Tier    :  Bronze
+
+
+Test Case 20 		(Key = 1.1.1.1.1.2.2.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive fractional amount
+   Membership Tier    :  Silver
+
+
+Test Case 21 		(Key = 1.1.1.1.1.2.3.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive fractional amount
+   Membership Tier    :  Gold
+
+
+Test Case 22 		(Key = 1.1.1.1.1.2.4.)
+   Customer Account   :  Existing customer
+   Transaction Type   :  Valid dictionary
+   Transaction Status :  Completed transaction
+   Transaction Owner  :  Matching customer
+   Transaction ID     :  New valid ID
+   Transaction Amount :  Positive fractional amount
+   Membership Tier    :  Platinum
+

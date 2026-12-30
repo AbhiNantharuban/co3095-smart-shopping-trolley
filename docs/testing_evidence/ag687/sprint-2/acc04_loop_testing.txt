@@ -1,0 +1,26 @@
+
+ACC-04 - Loop Testing
+
+Author: Ahmed Gaffar (ag687)
+
+Function: award_points()
+
+Sprint allocation: Sprint 2
+
+Status: Not applicable
+
+The award_points() function does not contain explicit
+loops or generator expressions requiring loop testing.
+
+The implementation uses conditional statements,
+dictionary lookups, set membership checks and
+arithmetic operations to calculate loyalty points.
+
+Repeated transactions were tested through separate
+function calls to verify points accumulation and
+duplicate transaction prevention.
+
+These are separate function executions rather than
+iterations of a loop within the implementation.
+
+Therefore, loop testing is not applicable to ACC-04.

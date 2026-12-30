@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.3, pytest-8.4.2, pluggy-1.7.0 -- /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/Ahmed/PycharmProjects/co3095-smart-shopping-trolley
+plugins: platformdirs-4.12.4
+collecting ... collected 7 items
+
+ag687/test/whitebox/mutation_testing/acc03_generated/test_customers.py::test_0 PASSED [ 14%]
+ag687/test/whitebox/mutation_testing/acc03_generated/test_customers.py::test_1 PASSED [ 28%]
+ag687/test/whitebox/mutation_testing/acc03_generated/test_customers.py::test_2 PASSED [ 42%]
+ag687/test/whitebox/mutation_testing/acc03_generated/test_customers.py::test_3 PASSED [ 57%]
+ag687/test/whitebox/mutation_testing/acc03_generated/test_customers.py::test_4 PASSED [ 71%]
+ag687/test/whitebox/mutation_testing/acc03_generated/test_customers.py::test_5 PASSED [ 85%]
+ag687/test/whitebox/mutation_testing/acc03_generated/test_customers.py::test_6 PASSED [100%]
+
+============================== 7 passed in 0.04s ===============================

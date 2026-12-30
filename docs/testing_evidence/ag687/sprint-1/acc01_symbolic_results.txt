@@ -1,0 +1,16 @@
+test_duplicate_email (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_empty_name (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_invalid_email (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_invalid_phone (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_missing_lowercase (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_missing_number (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_missing_special_character (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_missing_uppercase (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_password_mismatch (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_short_password (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+test_valid_registration (ag687.test.whitebox.symbolic_execution.test_acc01.TestRegistrationSymbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.202s
+
+OK

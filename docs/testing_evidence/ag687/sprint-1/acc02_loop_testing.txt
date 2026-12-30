@@ -1,0 +1,11 @@
+ACC-02 - Loop Testing
+
+Function: login_customer()
+
+Status: Not applicable
+
+The login function does not contain any loops. It uses conditional statements to validate credentials, check the account status and manage failed login attempts.
+
+Repeated login attempts were tested through boundary value analysis and other test cases. However, these are separate function calls rather than iterations of a loop within the implementation.
+
+Therefore, separate loop testing is not required for ACC-02.
