@@ -1,0 +1,16 @@
+test_ep01_stock_classifications (test_stock_classification.TestStockClassificationEP.test_ep01_stock_classifications) ... ok
+test_ep02_custom_thresholds (test_stock_classification.TestStockClassificationEP.test_ep02_custom_thresholds) ... ok
+test_ep03_expected_incoming_stock (test_stock_classification.TestStockClassificationEP.test_ep03_expected_incoming_stock) ... ok
+test_ep04_expected_demand_shortfall (test_stock_classification.TestStockClassificationEP.test_ep04_expected_demand_shortfall) ... ok
+test_ep05_expired_damaged_reserved_stock (test_stock_classification.TestStockClassificationEP.test_ep05_expired_damaged_reserved_stock) ... ok
+test_ep06_inactive_product (test_stock_classification.TestStockClassificationEP.test_ep06_inactive_product) ... ok
+test_ep07_invalid_product (test_stock_classification.TestStockClassificationEP.test_ep07_invalid_product) ... ok
+test_ep08_invalid_thresholds (test_stock_classification.TestStockClassificationEP.test_ep08_invalid_thresholds) ... ok
+test_ep09_invalid_forecast_quantities (test_stock_classification.TestStockClassificationEP.test_ep09_invalid_forecast_quantities) ... ok
+test_ep10_projected_capacity_warning (test_stock_classification.TestStockClassificationEP.test_ep10_projected_capacity_warning) ... ok
+test_ep11_small_capacity_product (test_stock_classification.TestStockClassificationEP.test_ep11_small_capacity_product) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.007s
+
+OK

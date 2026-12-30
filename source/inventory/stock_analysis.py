@@ -40,6 +40,24 @@ class StockExpiryReport:
     warnings: tuple[str, ...]
 
 
+@dataclass(frozen = True)
+class StockAvailability:
+    barcode: str
+    current_status: str
+    projected_status: str
+    physical_stock: int
+    reserved_stock: int
+    unusable_stock: int
+    available_stock: int
+    critical_threshold: int
+    reorder_threshold: int
+    expected_incoming: int
+    expected_demand: int
+    projected_available_stock: int
+    projected_shortfall: int
+    warnings: tuple[str, ...]
+
+
 class StockAnalysis:
 
     def __init__(self, catalogue):
@@ -278,5 +296,187 @@ class StockAnalysis:
             reserved_stock = reserved,
             available_stock = available,
             affected_reservations = affected,
+            warnings = tuple(warnings)
+        )
+
+    # INV-06 - validate current inventory information
+    def _validate_stock_information(self, product, batches):
+
+        if type(product.max_stock) is not int or product.max_stock <= 0:
+            raise ValueError("Invalid maximum stock capacity")
+
+        if (
+            type(product.stock) is not int
+            or type(product.reserved_stock) is not int
+            or not 0 <= product.reserved_stock <= product.stock
+            or product.stock > product.max_stock
+        ):
+            raise ValueError("Invalid product stock information")
+
+        total = 0
+        reserved = 0
+
+        for batch in batches:
+
+            quantities = (
+                batch.quantity,
+                batch.reserved_quantity,
+                batch.damaged_quantity
+            )
+
+            if any(
+                type(value) is not int or value < 0
+                for value in quantities
+            ):
+                raise ValueError("Invalid batch stock information")
+
+            if batch.reserved_quantity + batch.damaged_quantity > batch.quantity:
+                raise ValueError("Invalid batch stock allocation")
+
+            total += batch.quantity
+            reserved += batch.reserved_quantity
+
+        if total != product.stock or reserved != product.reserved_stock:
+            raise ValueError("Inconsistent inventory records")
+
+    # determine valid critical and reorder thresholds
+    def _validate_thresholds(
+        self, product, critical_threshold, reorder_threshold
+    ):
+
+        if reorder_threshold is None:
+            reorder_threshold = max(
+                1, (product.max_stock + 3) // 4
+            )
+
+        if (
+            type(reorder_threshold) is not int
+            or not 1 <= reorder_threshold <= product.max_stock
+        ):
+            raise ValueError("Invalid reorder threshold")
+
+        if critical_threshold is None:
+            critical_threshold = min(
+                product.max_stock // 10,
+                reorder_threshold - 1
+            )
+
+        if (
+            type(critical_threshold) is not int
+            or not 0 <= critical_threshold < reorder_threshold
+        ):
+            raise ValueError("Invalid critical stock threshold")
+
+        return critical_threshold, reorder_threshold
+
+    def _classify_availability(
+        self, quantity, critical_threshold, reorder_threshold, active
+    ):
+
+        if not active:
+            return "INACTIVE"
+
+        if quantity == 0:
+            return "OUT_OF_STOCK"
+
+        if quantity <= critical_threshold:
+            return "CRITICALLY_LOW"
+
+        if quantity < reorder_threshold:
+            return "BELOW_REORDER_THRESHOLD"
+
+        return "SUFFICIENT"
+
+    # analyse current and projected stock availability
+    def get_stock_availability(
+        self,
+        barcode,
+        critical_threshold = None,
+        reorder_threshold = None,
+        expected_incoming = 0,
+        expected_demand = 0,
+        as_of = None
+    ):
+
+        batches = self.catalogue.get_batches(barcode)
+        product = self.catalogue.get_product(barcode)
+
+        self._validate_stock_information(product, batches)
+
+        critical, reorder = self._validate_thresholds(
+            product, critical_threshold, reorder_threshold
+        )
+
+        if type(expected_incoming) is not int or expected_incoming < 0:
+            raise ValueError("Invalid expected incoming stock")
+
+        if type(expected_demand) is not int or expected_demand < 0:
+            raise ValueError("Invalid expected demand")
+
+        # reuse INV-05 stock calculations
+        expiry_report = self.get_expiry_report(
+            barcode, as_of=as_of
+        )
+
+        available = expiry_report.available_stock
+
+        current_status = self._classify_availability(
+            available, critical, reorder, product.active
+        )
+
+        # incoming stock is not currently available for purchase
+        incoming = expected_incoming if product.active else 0
+
+        forecast = available + incoming - expected_demand
+
+        projected = max(0, forecast)
+        shortfall = max(0, -forecast)
+
+        projected_status = self._classify_availability(
+            projected, critical, reorder, product.active
+        )
+
+        warnings = []
+
+        messages = {
+            "INACTIVE": "Product is inactive",
+            "OUT_OF_STOCK": "Product is out of stock",
+            "CRITICALLY_LOW": "Stock is critically low",
+            "BELOW_REORDER_THRESHOLD": "Stock is below reorder threshold"
+        }
+
+        if current_status in messages:
+            warnings.append(messages[current_status])
+
+        if projected_status not in ("SUFFICIENT", "INACTIVE"):
+            warnings.append(
+                f"Projected availability: {projected_status}"
+            )
+
+        if shortfall > 0:
+            warnings.append("Expected demand exceeds forecast stock")
+
+        if projected > product.max_stock:
+            warnings.append("Projected stock exceeds maximum capacity")
+
+        if not product.active and expected_incoming > 0:
+            warnings.append(
+                "Incoming stock excluded for inactive product"
+            )
+
+        return StockAvailability(
+            barcode = barcode,
+            current_status = current_status,
+            projected_status = projected_status,
+            physical_stock = product.stock,
+            reserved_stock = product.reserved_stock,
+            unusable_stock = expiry_report.unusable_stock,
+            available_stock = available,
+            critical_threshold = critical,
+            reorder_threshold = reorder,
+            expected_incoming = expected_incoming,
+            expected_demand = expected_demand,
+            projected_available_stock = projected,
+            projected_shortfall = shortfall,
             warnings = tuple(warnings)
         )
