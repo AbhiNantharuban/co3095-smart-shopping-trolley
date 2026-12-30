@@ -1,0 +1,24 @@
+test_ep01_perishable_batch_created (an414.test.blackbox.equivalence_partitioning.test_batch_tracking.TestBatchTracking.test_ep01_perishable_batch_created) ... ok
+test_ep02_non_perishable_batch_created (an414.test.blackbox.equivalence_partitioning.test_batch_tracking.TestBatchTracking.test_ep02_non_perishable_batch_created) ... ok
+test_ep03_multiple_deliveries (an414.test.blackbox.equivalence_partitioning.test_batch_tracking.TestBatchTracking.test_ep03_multiple_deliveries) ... ok
+test_ep04_failed_delivery_preserves_batches (an414.test.blackbox.equivalence_partitioning.test_batch_tracking.TestBatchTracking.test_ep04_failed_delivery_preserves_batches) ... ok
+test_ep05_barcode_update_preserves_batches (an414.test.blackbox.equivalence_partitioning.test_batch_tracking.TestBatchTracking.test_ep05_barcode_update_preserves_batches) ... ok
+test_ep06_invalid_product_identifier (an414.test.blackbox.equivalence_partitioning.test_batch_tracking.TestBatchTracking.test_ep06_invalid_product_identifier) ... ok
+test_ep01_valid_reservation (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep01_valid_reservation) ... ok
+test_ep02_reservation_across_batches (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep02_reservation_across_batches) ... ok
+test_ep03_multiple_trolleys (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep03_multiple_trolleys) ... ok
+test_ep04_repeated_reservation (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep04_repeated_reservation) ... ok
+test_ep05_invalid_identifiers (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep05_invalid_identifiers) ... ok
+test_ep06_invalid_quantities (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep06_invalid_quantities) ... ok
+test_ep07_inactive_product (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep07_inactive_product) ... ok
+test_ep08_insufficient_available_stock (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep08_insufficient_available_stock) ... ok
+test_ep09_partial_and_full_release (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep09_partial_and_full_release) ... ok
+test_ep10_invalid_release (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep10_invalid_release) ... ok
+test_ep11_expired_batch_excluded (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep11_expired_batch_excluded) ... ok
+test_ep12_damaged_batch_excluded (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep12_damaged_batch_excluded) ... ok
+test_ep13_release_expired_reservation (an414.test.blackbox.equivalence_partitioning.test_stock_reservation.TestStockReservationEP.test_ep13_release_expired_reservation) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.012s
+
+OK
