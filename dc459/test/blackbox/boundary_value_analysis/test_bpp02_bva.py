@@ -2,6 +2,7 @@
 
 User Story: Basket Modification and Automatic Recalculation
 Testing Technique: Black-box Boundary Value Analysis
+Written by Delix Chacko (dc459)
 """
 
 import unittest
