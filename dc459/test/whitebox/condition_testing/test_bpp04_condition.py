@@ -1,6 +1,8 @@
 """
+User Story: BPP-04
 White-box Testing Technique: Condition Testing (CT)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Test individual atomic boolean validation conditions (bool, NaN, Infinity, zero, negative, and non-numeric discount).
 """
