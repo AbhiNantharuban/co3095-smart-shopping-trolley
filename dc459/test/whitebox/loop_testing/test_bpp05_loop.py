@@ -1,6 +1,8 @@
 """
+User Story: BPP-05
 White-box Testing Technique: Loop Testing (LT)
 Module Under Test: source/basket/promotions.py (PromotionManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Verify repeated iterations across multiple eligible products until the redemption limit is reached.
 """
