@@ -2,6 +2,7 @@
 
 User Story: Basket Management and Product Scanning
 Testing Technique: Black-box Equivalence Partitioning
+Author: Delix Chacko (dc459)
 """
 
 import unittest
