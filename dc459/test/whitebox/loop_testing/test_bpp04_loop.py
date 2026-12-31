@@ -1,6 +1,8 @@
 """
+User Story: BPP-04
 White-box Testing Technique: Loop Testing (LT)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Verify repeated sequential iterations of basket total updates recalculating budget status across all thresholds.
 """
