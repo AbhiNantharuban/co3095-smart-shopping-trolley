@@ -1,6 +1,8 @@
 """
+User Story: BPP-05
 Black-box Testing Technique: Random Testing (RT)
 Module Under Test: source/basket/promotions.py (PromotionManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py, random (seeded=42)
 Purpose: Verify discount and total invariants hold across 20 randomly generated FIXED_BUNDLE scenarios.
 """
