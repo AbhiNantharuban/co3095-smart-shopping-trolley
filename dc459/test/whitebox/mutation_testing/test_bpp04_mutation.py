@@ -1,6 +1,8 @@
 """
+User Story: BPP-04
 White-box Testing Technique: Mutation Testing (MT)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Kill threshold, arithmetic, and relational operator mutants in budget validation and status calculations.
 """
