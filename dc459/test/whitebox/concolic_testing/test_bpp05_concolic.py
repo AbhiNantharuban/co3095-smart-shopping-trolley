@@ -1,6 +1,8 @@
 """
+User Story: BPP-05
 White-box Testing Technique: Concolic Testing (CC)
 Module Under Test: source/basket/promotions.py (PromotionManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Combine concrete executions with negated path constraints (min_quantity, date order, redemption limit).
 """
