@@ -1,3 +1,10 @@
+"""Random tests for BPP-02.
+
+User Story: BPP-02 - Basket Modification and Automatic Recalculation
+Testing Technique: Black-box Random Testing
+Author: Delix Chacko (dc459)
+"""
+
 import random
 import unittest
 from decimal import Decimal
@@ -5,6 +12,7 @@ from decimal import Decimal
 from source.basket.basket import Basket
 
 class TestBPP02RandomTesting(unittest.TestCase):
+    """Verify basket modification behaviour using reproducible random inputs."""
 
     def setUp(self):
         self.random = random.Random(42)
@@ -125,10 +133,17 @@ class TestBPP02RandomTesting(unittest.TestCase):
 
                 result = basket.remove_product(barcode)
 
-                self.assertTrue(result["success"])
+                
+                expected_subtotal = (
+                    Decimal("2.40") if barcode == "1001" else Decimal("3.00")
+                )
 
-                # TODO: Assert selected barcode is absent.
-                # TODO: Assert correct remaining subtotal.
+                self.assertTrue(result["success"])
+                self.assertNotIn(barcode, basket.get_items())
+                self.assertEqual(
+                    result["summary"]["subtotal"],
+                    expected_subtotal
+                )
 
     def test_rt06_random_multiple_removal(self):
         """RT-06: Remove randomly selected groups of products."""
@@ -144,10 +159,19 @@ class TestBPP02RandomTesting(unittest.TestCase):
 
                 result = basket.remove_products(barcodes)
 
-                self.assertTrue(result["success"])
+                expected_subtotal = Decimal("0.00")
+                if "1001" not in barcodes:
+                    expected_subtotal += Decimal("3.00")
+                if "1002" not in barcodes:
+                    expected_subtotal += Decimal("2.40")
 
-                # TODO: Assert every selected barcode is absent.
-                # TODO: Assert correct remaining subtotal.
+                self.assertTrue(result["success"])
+                for barcode in barcodes:
+                    self.assertNotIn(barcode, basket.get_items())
+                self.assertEqual(
+                    result["summary"]["subtotal"],
+                    expected_subtotal
+                )
 
     def test_rt07_random_unknown_barcodes(self):
         """RT-07: Reject randomly generated unknown barcodes."""
@@ -162,9 +186,11 @@ class TestBPP02RandomTesting(unittest.TestCase):
                 result = basket.update_quantity(barcode, 2)
 
                 self.assertFalse(result["success"])
+                self.assertEqual(
+                    result["message"],
+                    "Product is not in the basket."
+                )
                 self.assertEqual(basket.get_items(), before)
-
-                # TODO: Assert the expected error message.
 
     def test_rt08_random_subtotal_recalculation(self):
         """RT-08: Verify random basket subtotal recalculation."""
@@ -195,13 +221,16 @@ class TestBPP02RandomTesting(unittest.TestCase):
                         + Decimal("1.20") * bread_quantity
                 )
 
-                # TODO: Assert subtotal equals expected_subtotal.
-                # TODO: Assert correct total quantity.
+                expected_quantity = milk_quantity + bread_quantity
 
-            # Update both product quantities.
-            # Assert both operations succeed.
-            # Compare actual subtotal against expected.
-            # Verify total quantity.
+                self.assertEqual(
+                    bread_result["summary"]["subtotal"],
+                    expected_subtotal
+                )
+                self.assertEqual(
+                    bread_result["summary"]["total_quantity"],
+                    expected_quantity
+                )
 
 if __name__ == "__main__":
     unittest.main()
