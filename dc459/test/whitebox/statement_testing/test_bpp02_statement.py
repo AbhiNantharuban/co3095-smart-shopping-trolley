@@ -1,3 +1,10 @@
+"""Statement tests for BPP-02.
+
+User Story: BPP-02 - Basket Modification and Automatic Recalculation
+Testing Technique: White-box Statement Testing
+Author: Delix Chacko (dc459)
+"""
+
 import unittest
 from decimal import Decimal
 
