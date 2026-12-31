@@ -1,7 +1,8 @@
-"""Loop testing for BPP-02 basket modification and recalculation.
+"""Loop tests for BPP-02.
 
-User Story: BPP-02
-Module: source.basket.basket
+User Story: BPP-02 - Basket Modification and Automatic Recalculation
+Testing Technique: White-box Loop Testing
+Author: Delix Chacko (dc459)
 """
 
 import unittest
