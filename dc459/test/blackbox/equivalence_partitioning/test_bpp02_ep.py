@@ -2,6 +2,7 @@
 
 User Story: Basket Modification and Automatic Recalculation
 Testing Technique: Black-box Equivalence Partitioning
+Author: Delix Chacko (dc459)
 """
 
 import unittest
