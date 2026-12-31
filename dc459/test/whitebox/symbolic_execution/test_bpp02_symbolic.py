@@ -1,7 +1,8 @@
-"""Symbolic execution testing for BPP-02 using Z3.
+"""Symbolic execution tests for BPP-02.
 
-User Story: BPP-02
-Module: source.basket.basket
+User Story: BPP-02 - Basket Modification and Automatic Recalculation
+Testing Technique: White-box Symbolic Execution
+Author: Delix Chacko (dc459)
 """
 
 import unittest
