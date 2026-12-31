@@ -2,10 +2,10 @@
 
 User Story: Basket Management and Product Scanning
 Testing Technique: White-box Loop Testing
+Author: Delix Chacko (dc459)
 """
 
 import unittest
-from unittest import result
 
 from source.basket.basket import Basket
 
@@ -58,7 +58,7 @@ class TestBPP01LoopTesting(unittest.TestCase):
         self.assertEqual(items[self.barcodes[0]]["quantity"], 1)
 
     def test_lt03_two_iteration(self):
-        """LT-03: Two product requires two iteration."""
+        """LT-03: Two products requires two iterations."""
 
         self.add_product(2)
 
@@ -68,7 +68,7 @@ class TestBPP01LoopTesting(unittest.TestCase):
         self.assertEqual(set(items.keys()), set(self.barcodes[:2]))
 
     def test_lt04_multiple_iteration(self):
-        """LT-04: Multiple product are retrieved correctly."""
+        """LT-04: Multiple products are retrieved correctly."""
 
         self.add_product(5)
 
