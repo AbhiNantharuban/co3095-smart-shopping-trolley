@@ -1,6 +1,8 @@
 """
+User Story: BPP-04
 White-box Testing Technique: Symbolic Execution (SE)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py, z3-solver
 Purpose: Solve path conditions for budget threshold regions (OK, WARNING, EXCEEDED) using Z3 and feed generated models into unit tests.
 """
