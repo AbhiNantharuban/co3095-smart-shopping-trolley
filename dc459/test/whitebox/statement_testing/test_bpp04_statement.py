@@ -1,12 +1,13 @@
 """
+User Story: BPP-04
 White-box Testing Technique: Statement Testing (ST)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Ensure every executable statement in initialization, amount validation, budget removal, and status calculation is reached.
 """
 
 import unittest
-from decimal import Decimal
 from source.basket.budget import BudgetManager
 
 
