@@ -3,6 +3,7 @@
 
 User Story: Basket Modification
 Testing Technique: White-box Condition Testing
+Author: Delix Chacko (dc459)
 """
 
 import unittest
