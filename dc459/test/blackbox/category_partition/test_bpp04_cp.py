@@ -1,6 +1,7 @@
 """
 Black-box Testing Technique: Category Partition (CP)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Test combinations of budget state changes, discount interactions, clamping, and invalid input handling.
 """
