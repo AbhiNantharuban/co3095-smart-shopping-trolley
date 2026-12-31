@@ -1,6 +1,7 @@
 """
 White-box Testing Technique: Concolic Testing (CC)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Combine concrete executions with negated path constraints for budget validation, percentage thresholds, and discount recalculation.
 """
