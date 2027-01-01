@@ -1,0 +1,91 @@
+test_ep01_valid_fixed_voucher_creation (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep01_valid_fixed_voucher_creation)
+EP-01: Valid fixed voucher partition. ... ok
+test_ep02_valid_percentage_voucher_creation (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep02_valid_percentage_voucher_creation)
+EP-02: Valid percentage voucher partition. ... ok
+test_ep03_invalid_discount_type (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep03_invalid_discount_type)
+EP-03: Unsupported discount type partition. ... ok
+test_ep04_invalid_empty_code (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep04_invalid_empty_code)
+EP-04: Blank/invalid voucher code partition. ... ok
+test_ep05_duplicate_code (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep05_duplicate_code)
+EP-05: Duplicate voucher code partition. ... ok
+test_ep06_apply_valid_voucher (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep06_apply_valid_voucher)
+EP-06: Apply active valid voucher meeting min spend. ... ok
+test_ep07_apply_inactive_voucher (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep07_apply_inactive_voucher)
+EP-07: Deactivated voucher cannot be applied. ... ok
+test_ep08_apply_expired_voucher (dc459.test.blackbox.equivalence_partitioning.test_bpp07_ep.TestBPP07EquivalencePartitioning.test_ep08_apply_expired_voucher)
+EP-08: Expired voucher cannot be applied. ... ok
+test_bva01_percentage_at_100 (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva01_percentage_at_100)
+BVA-01: Percentage exactly at upper bound (100%). ... ok
+test_bva02_percentage_above_100 (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva02_percentage_above_100)
+BVA-02: Percentage just above upper bound (100.01%). ... ok
+test_bva03_value_zero_rejected (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva03_value_zero_rejected)
+BVA-03: Discount value at 0.00 is rejected. ... ok
+test_bva04_min_spend_exact_boundary (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva04_min_spend_exact_boundary)
+BVA-04: Basket total exactly equal to min_spend succeeds. ... ok
+test_bva05_min_spend_just_below (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva05_min_spend_just_below)
+BVA-05: Basket total one penny below min_spend fails. ... ok
+test_bva06_expiry_on_exact_date (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva06_expiry_on_exact_date)
+BVA-06: Applying on the exact expiry date is allowed. ... ok
+test_bva07_expiry_one_day_after (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva07_expiry_one_day_after)
+BVA-07: Applying one day after expiry date is rejected. ... ok
+test_bva08_max_redemptions_boundary (dc459.test.blackbox.boundary_value_analysis.test_bpp07_bva.TestBPP07BoundaryValueAnalysis.test_bva08_max_redemptions_boundary)
+BVA-08: Redemption succeeds up to limit and fails on the next attempt. ... ok
+test_cp01_restricted_products_eligible (dc459.test.blackbox.category_partition.test_bpp07_cp.TestBPP07CategoryPartition.test_cp01_restricted_products_eligible)
+CP-01: Restricted voucher applies only to eligible product prices. ... ok
+test_cp02_restricted_products_none_eligible (dc459.test.blackbox.category_partition.test_bpp07_cp.TestBPP07CategoryPartition.test_cp02_restricted_products_none_eligible)
+CP-02: Restricted voucher fails when no basket items are eligible. ... ok
+test_cp03_fixed_discount_clamped_to_eligible_total (dc459.test.blackbox.category_partition.test_bpp07_cp.TestBPP07CategoryPartition.test_cp03_fixed_discount_clamped_to_eligible_total)
+CP-03: Fixed discount larger than basket is clamped so total never goes negative. ... ok
+test_cp04_update_voucher_atomic_on_failure (dc459.test.blackbox.category_partition.test_bpp07_cp.TestBPP07CategoryPartition.test_cp04_update_voucher_atomic_on_failure)
+CP-04: Failed update preserves original voucher values. ... ok
+test_rt01_random_percentage_vouchers_never_negative (dc459.test.blackbox.random_testing.test_bpp07_rt.TestBPP07RandomTesting.test_rt01_random_percentage_vouchers_never_negative)
+RT-01: Random percentage vouchers always yield 0 <= final_total <= original_total. ... ok
+test_rt02_random_fixed_vouchers_clamped (dc459.test.blackbox.random_testing.test_bpp07_rt.TestBPP07RandomTesting.test_rt02_random_fixed_vouchers_clamped)
+RT-02: Random fixed vouchers never produce a negative final total. ... ok
+test_st01_update_and_get_missing_voucher (dc459.test.whitebox.statement_testing.test_bpp07_statement.TestBPP07StatementTesting.test_st01_update_and_get_missing_voucher)
+ST-01: Missing voucher returns failure on update/deactivate and None on get. ... ok
+test_st02_deactivate_already_inactive (dc459.test.whitebox.statement_testing.test_bpp07_statement.TestBPP07StatementTesting.test_st02_deactivate_already_inactive)
+ST-02: Deactivating an already inactive voucher hits the duplicate-deactivation branch. ... ok
+test_st03_update_voucher_success_and_validation_failure (dc459.test.whitebox.statement_testing.test_bpp07_statement.TestBPP07StatementTesting.test_st03_update_voucher_success_and_validation_failure)
+ST-03: Update succeeds with valid fields and fails cleanly on invalid fields. ... ok
+test_st04_apply_invalid_code_date_and_basket (dc459.test.whitebox.statement_testing.test_bpp07_statement.TestBPP07StatementTesting.test_st04_apply_invalid_code_date_and_basket)
+ST-04: Hit invalid voucher code, invalid current_date, and invalid basket checks. ... ok
+test_st05_validation_error_branches (dc459.test.whitebox.statement_testing.test_bpp07_statement.TestBPP07StatementTesting.test_st05_validation_error_branches)
+ST-05: Cover non-string type, bad min_spend, bad expiry, bad products, bad max_redemptions, bad active. ... ok
+test_br01_basket_item_not_dict (dc459.test.whitebox.branch_testing.test_bpp07_branch.TestBPP07BranchTesting.test_br01_basket_item_not_dict)
+BR-01: Non-dict basket item fails validation. ... ok
+test_br02_basket_item_blank_name (dc459.test.whitebox.branch_testing.test_bpp07_branch.TestBPP07BranchTesting.test_br02_basket_item_blank_name)
+BR-02: Item with blank name fails validation. ... ok
+test_br03_basket_item_invalid_price (dc459.test.whitebox.branch_testing.test_bpp07_branch.TestBPP07BranchTesting.test_br03_basket_item_invalid_price)
+BR-03: Item with negative or non-numeric price fails validation. ... ok
+test_br04_amount_bool_and_non_finite (dc459.test.whitebox.branch_testing.test_bpp07_branch.TestBPP07BranchTesting.test_br04_amount_bool_and_non_finite)
+BR-04: Boolean and NaN/Infinity amounts are rejected. ... ok
+test_br05_date_blank_and_non_string (dc459.test.whitebox.branch_testing.test_bpp07_branch.TestBPP07BranchTesting.test_br05_date_blank_and_non_string)
+BR-05: Blank or non-string dates fail parsing. ... ok
+test_ct01_max_redemptions_type_vs_value (dc459.test.whitebox.condition_testing.test_bpp07_condition.TestBPP07ConditionTesting.test_ct01_max_redemptions_type_vs_value)
+CT-01: Boolean or negative max_redemptions rejected independently. ... ok
+test_ct02_restricted_products_type_vs_empty (dc459.test.whitebox.condition_testing.test_bpp07_condition.TestBPP07ConditionTesting.test_ct02_restricted_products_type_vs_empty)
+CT-02: Non-collection vs empty collection restricted_products. ... ok
+test_ct03_update_missing_vs_blank_code (dc459.test.whitebox.condition_testing.test_bpp07_condition.TestBPP07ConditionTesting.test_ct03_update_missing_vs_blank_code)
+CT-03: Blank code vs non-existent code in update_voucher. ... ok
+test_lt01_empty_basket_zero_iterations (dc459.test.whitebox.loop_testing.test_bpp07_loop.TestBPP07LoopTesting.test_lt01_empty_basket_zero_iterations)
+LT-01: 0 iterations through basket_items loop. ... ok
+test_lt02_single_item_one_iteration (dc459.test.whitebox.loop_testing.test_bpp07_loop.TestBPP07LoopTesting.test_lt02_single_item_one_iteration)
+LT-02: 1 iteration through basket_items loop. ... ok
+test_lt03_multiple_items_and_duplicate_restrictions (dc459.test.whitebox.loop_testing.test_bpp07_loop.TestBPP07LoopTesting.test_lt03_multiple_items_and_duplicate_restrictions)
+LT-03: Multiple iterations with duplicate restricted product names deduplicated. ... ok
+test_mt01_used_count_not_incremented_on_failure (dc459.test.whitebox.mutation_testing.test_bpp07_mutation.TestBPP07MutationTesting.test_mt01_used_count_not_incremented_on_failure)
+MT-01: Failed apply must not mutate used_count. ... ok
+test_mt02_percentage_calculation_precision (dc459.test.whitebox.mutation_testing.test_bpp07_mutation.TestBPP07MutationTesting.test_mt02_percentage_calculation_precision)
+MT-02: Verify percentage discount divides by 100 and rounds correctly. ... ok
+test_mt03_get_voucher_returns_copy (dc459.test.whitebox.mutation_testing.test_bpp07_mutation.TestBPP07MutationTesting.test_mt03_get_voucher_returns_copy)
+MT-03: Mutating returned voucher dict must not affect internal state. ... ok
+test_se01_valid_percentage_range (dc459.test.whitebox.symbolic_execution.test_bpp07_symbolic.TestBPP07SymbolicExecution.test_se01_valid_percentage_range) ... ok
+test_se02_invalid_percentage_above_100 (dc459.test.whitebox.symbolic_execution.test_bpp07_symbolic.TestBPP07SymbolicExecution.test_se02_invalid_percentage_above_100) ... ok
+test_cc01_min_spend_negated_path (dc459.test.whitebox.concolic_testing.test_bpp07_concolic.TestBPP07ConcolicTesting.test_cc01_min_spend_negated_path)
+CC-01: Start from passing total >= 20.00, negate to 0 <= total < 20.00. ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.025s
+
+OK
