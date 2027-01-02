@@ -1,0 +1,6 @@
+test_cp01_stock_and_forecast_categories (test_stock_classification_cp.TestStockClassificationCP.test_cp01_stock_and_forecast_categories) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK

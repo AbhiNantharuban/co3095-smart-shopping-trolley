@@ -1,0 +1,14 @@
+test_ce01_forecast_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce01_forecast_path_negation) ... ok
+test_ce02_threshold_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce02_threshold_path_negation) ... ok
+test_ce03_inventory_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce03_inventory_path_negation) ... ok
+test_ce04_active_product_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce04_active_product_path_negation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+OK
+Forecast: 10 + 20 - 0 = 30: SUFFICIENT
+Forecast: 10 + 14 - 0 = 24: BELOW_REORDER_THRESHOLD
+Forecast: 10 + 0 - 0 = 10: CRITICALLY_LOW
+Forecast: 10 + 0 - 10 = 0: OUT_OF_STOCK
+Forecast: 10 + 0 - 11 = -1: OUT_OF_STOCK

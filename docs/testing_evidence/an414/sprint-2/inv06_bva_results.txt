@@ -1,0 +1,10 @@
+test_bva01_classification_boundaries (test_stock_classification_bva.TestStockClassificationBVA.test_bva01_classification_boundaries) ... ok
+test_bva02_reorder_threshold_boundaries (test_stock_classification_bva.TestStockClassificationBVA.test_bva02_reorder_threshold_boundaries) ... ok
+test_bva03_critical_threshold_boundaries (test_stock_classification_bva.TestStockClassificationBVA.test_bva03_critical_threshold_boundaries) ... ok
+test_bva04_forecast_shortfall_boundary (test_stock_classification_bva.TestStockClassificationBVA.test_bva04_forecast_shortfall_boundary) ... ok
+test_bva05_projected_capacity_boundary (test_stock_classification_bva.TestStockClassificationBVA.test_bva05_projected_capacity_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
