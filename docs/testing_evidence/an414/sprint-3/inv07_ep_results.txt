@@ -1,0 +1,13 @@
+test_ep01_successful_write_off (test_stock_write_off.TestStockWriteOffEP.test_ep01_successful_write_off) ... ok
+test_ep02_invalid_identifiers (test_stock_write_off.TestStockWriteOffEP.test_ep02_invalid_identifiers) ... ok
+test_ep03_invalid_quantity_reason_and_reference (test_stock_write_off.TestStockWriteOffEP.test_ep03_invalid_quantity_reason_and_reference) ... ok
+test_ep04_duplicate_transaction (test_stock_write_off.TestStockWriteOffEP.test_ep04_duplicate_transaction) ... ok
+test_ep05_physical_and_reserved_stock (test_stock_write_off.TestStockWriteOffEP.test_ep05_physical_and_reserved_stock) ... ok
+test_ep06_previously_damaged_stock (test_stock_write_off.TestStockWriteOffEP.test_ep06_previously_damaged_stock) ... ok
+test_ep07_repeated_batch_identifier (test_stock_write_off.TestStockWriteOffEP.test_ep07_repeated_batch_identifier) ... ok
+test_ep08_full_inactive_stock_write_off (test_stock_write_off.TestStockWriteOffEP.test_ep08_full_inactive_stock_write_off) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.010s
+
+OK

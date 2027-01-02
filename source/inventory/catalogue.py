@@ -68,6 +68,7 @@ class ProductCatalogue:
         self._delivery_records = {}
         self._batches = {}
         self._reservations = {}
+        self._write_off_records = {}
 
     def _validate_product(
         self,
@@ -373,6 +374,25 @@ class ProductCatalogue:
             self._reservations.pop(key, None)
         else:
             self._reservations[key] = reservation
+
+    # INV-07 - check for duplicate write-off transactions
+    def has_write_off_reference(self, reference):
+        return reference in self._write_off_records
+
+    # record a successful write-off
+    def _record_write_off(self, record, updated_batch):
+        product = self.get_product(record.barcode)
+
+        updated_product = replace(
+            product, stock=record.stock_after
+        )
+
+        self._products[record.barcode] = updated_product
+        self._batches[record.delivery_reference] = updated_batch
+        self._write_off_records[record.write_off_reference] = record
+
+    def get_write_off_history(self):
+        return tuple(self._write_off_records.values())
 
     def get_product(self, barcode):
         # find and return a product using its barcode
