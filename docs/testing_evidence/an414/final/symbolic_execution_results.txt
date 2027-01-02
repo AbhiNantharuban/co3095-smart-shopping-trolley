@@ -1,0 +1,38 @@
+test_se01_expiry_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se01_expiry_paths) ... ok
+test_se02_quantity_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se02_quantity_paths) ... ok
+test_se03_reservation_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se03_reservation_paths) ... ok
+test_se04_validation_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se04_validation_paths) ... ok
+test_se05_missing_expiry_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se05_missing_expiry_paths) ... ok
+test_se06_report_and_rotation_paths (test_batch_expiry_symbolic.TestBatchExpirySymbolic.test_se06_report_and_rotation_paths) ... ok
+test_duplicate_path (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_duplicate_path) ... ok
+test_invalid_paths (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_invalid_paths) ... ok
+test_non_perishable_path (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_non_perishable_path) ... ok
+test_valid_path (test_product_registration_symbolic.TestProductRegistrationSymbolic.test_valid_path) ... ok
+test_rejected_paths (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_rejected_paths) ... ok
+test_reserved_stock_paths (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_reserved_stock_paths) ... ok
+test_se15_valid_barcode_change (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se15_valid_barcode_change) ... ok
+test_se16_capacity_boundary (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se16_capacity_boundary) ... ok
+test_se17_valid_deactivation (test_product_updates_symbolic.TestProductUpdatesSymbolic.test_se17_valid_deactivation) ... ok
+test_se01_recommendation_paths (test_restock_recommendations_symbolic.TestRestockRecommendationsSymbolic.test_se01_recommendation_paths) ... ok
+test_se01_classification_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se01_classification_paths) ... ok
+test_se02_threshold_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se02_threshold_paths) ... ok
+test_se03_inventory_integrity_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se03_inventory_integrity_paths) ... ok
+test_se04_forecast_paths (test_stock_classification_symbolic.TestStockClassificationSymbolic.test_se04_forecast_paths) ... ok
+test_se01_reconciliation_paths (test_stock_reconciliation_symbolic.TestStockReconciliationSymbolic.test_se01_reconciliation_paths) ... ok
+test_se13_valid_perishable_delivery (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se13_valid_perishable_delivery) ... ok
+test_se14_non_perishable_without_expiry (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se14_non_perishable_without_expiry) ... ok
+test_se15_non_perishable_with_expiry (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se15_non_perishable_with_expiry) ... ok
+test_se16_expiry_required_for_non_perishable (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se16_expiry_required_for_non_perishable) ... ok
+test_se17_successful_delivery_record (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_se17_successful_delivery_record) ... ok
+test_symbolic_rejection_paths (test_stock_replenishment_symbolic.TestStockReplenishmentSymbolic.test_symbolic_rejection_paths) ... ok
+test_se01_reservation_quantity_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se01_reservation_quantity_paths) ... ok
+test_se02_identifier_and_active_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se02_identifier_and_active_paths) ... ok
+test_se03_batch_allocation_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se03_batch_allocation_paths) ... ok
+test_se04_release_quantity_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se04_release_quantity_paths) ... ok
+test_se05_availability_paths (test_stock_reservation_symbolic.TestStockReservationSymbolic.test_se05_availability_paths) ... ok
+test_se01_write_off_paths (test_stock_write_off_symbolic.TestStockWriteOffSymbolic.test_se01_write_off_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.025s
+
+OK

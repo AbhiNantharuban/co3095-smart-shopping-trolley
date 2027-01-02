@@ -1,0 +1,48 @@
+source/inventory/__init__.py
+    LOC: 0
+    LLOC: 0
+    SLOC: 0
+    Comments: 0
+    Single comments: 0
+    Multi: 0
+    Blank: 0
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+source/inventory/stock.py
+    LOC: 630
+    LLOC: 289
+    SLOC: 440
+    Comments: 68
+    Single comments: 68
+    Multi: 0
+    Blank: 122
+    - Comment Stats
+        (C % L): 11%
+        (C % S): 15%
+        (C + M % L): 11%
+source/inventory/stock_analysis.py
+    LOC: 570
+    LLOC: 310
+    SLOC: 430
+    Comments: 20
+    Single comments: 20
+    Multi: 0
+    Blank: 120
+    - Comment Stats
+        (C % L): 4%
+        (C % S): 5%
+        (C + M % L): 4%
+source/inventory/catalogue.py
+    LOC: 420
+    LLOC: 159
+    SLOC: 276
+    Comments: 66
+    Single comments: 66
+    Multi: 0
+    Blank: 78
+    - Comment Stats
+        (C % L): 16%
+        (C % S): 24%
+        (C + M % L): 16%

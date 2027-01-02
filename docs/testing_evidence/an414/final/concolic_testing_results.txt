@@ -1,0 +1,56 @@
+test_ce01_expiry_path_negation (test_batch_expiry_concolic.TestBatchExpiryConcolic.test_ce01_expiry_path_negation) ... ok
+test_ce02_availability_path_negation (test_batch_expiry_concolic.TestBatchExpiryConcolic.test_ce02_availability_path_negation) ... ok
+test_duplicate_barcode_path (test_product_registration_concolic.TestProductRegistrationConcolic.test_duplicate_barcode_path) ... ok
+test_minimum_capacity_path (test_product_registration_concolic.TestProductRegistrationConcolic.test_minimum_capacity_path) ... ok
+test_negated_path_conditions (test_product_registration_concolic.TestProductRegistrationConcolic.test_negated_path_conditions) ... ok
+test_non_perishable_path (test_product_registration_concolic.TestProductRegistrationConcolic.test_non_perishable_path) ... ok
+test_concolic_capacity_boundary (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_capacity_boundary) ... ok
+test_concolic_duplicate_barcode (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_duplicate_barcode) ... ok
+test_concolic_reserved_stock (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_reserved_stock) ... ok
+test_concolic_validation_paths (test_product_updates_concolic.TestProductUpdatesConcolic.test_concolic_validation_paths) ... ok
+test_cc01_replenishment_paths (test_restock_recommendations_concolic.TestRestockRecommendationsConcolic.test_cc01_replenishment_paths) ... ok
+test_ce01_forecast_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce01_forecast_path_negation) ... ok
+test_ce02_threshold_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce02_threshold_path_negation) ... ok
+test_ce03_inventory_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce03_inventory_path_negation) ... ok
+test_ce04_active_product_path_negation (test_stock_classification_concolic.TestStockClassificationConcolic.test_ce04_active_product_path_negation) ... ok
+test_cc01_reconciliation_paths (test_stock_reconciliation_concolic.TestStockReconciliationConcolic.test_cc01_reconciliation_paths) ... ok
+test_concolic_capacity_boundary (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_capacity_boundary) ... ok
+test_concolic_inactive_product (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_inactive_product) ... ok
+test_concolic_optional_expiry (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_optional_expiry) ... ok
+test_concolic_path_exploration (test_stock_replenishment_concolic.TestStockReplenishmentConcolic.test_concolic_path_exploration) ... ok
+test_concolic_allocation_path (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_allocation_path) ... ok
+test_concolic_expiry_path (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_expiry_path) ... ok
+test_concolic_release_constraints (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_release_constraints) ... ok
+test_concolic_reservation_constraints (test_stock_reservation_concolic.TestStockReservationConcolic.test_concolic_reservation_constraints) ... ok
+test_cc01_quantity_paths (test_stock_write_off_concolic.TestStockWriteOffConcolic.test_cc01_quantity_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.026s
+
+OK
+d=7, w=3: VALID
+d=3, w=3: APPROACHING_EXPIRY
+d=-1, w=3: EXPIRED
+Target=20, incoming=0, minimum=1: NO_RESTOCK_REQUIRED - PASS
+Target=21, incoming=0, minimum=1: RESTOCK_REQUIRED - PASS
+Target=101, incoming=0, minimum=1: CONSTRAINT_CONFLICT - PASS
+Target=21, incoming=0, minimum=81: CONSTRAINT_CONFLICT - PASS
+Target=20, incoming=81, minimum=1: CONSTRAINT_CONFLICT - PASS
+Target=100, incoming=0, minimum=1: RESTOCK_REQUIRED - PASS
+Forecast: 10 + 20 - 0 = 30: SUFFICIENT
+Forecast: 10 + 14 - 0 = 24: BELOW_REORDER_THRESHOLD
+Forecast: 10 + 0 - 0 = 10: CRITICALLY_LOW
+Forecast: 10 + 0 - 10 = 0: OUT_OF_STOCK
+Forecast: 10 + 0 - 11 = -1: OUT_OF_STOCK
+Count=20, approved=False: Matching stock - PASS
+Count=19, approved=False: Shortage - PASS
+Count=21, approved=False: Surplus - PASS
+Count=-1, approved=True: Negate non-negative count - PASS
+Count=5, approved=True: Negate reservation limit - PASS
+Count=101, approved=True: Negate capacity limit - PASS
+Count=14, approved=False: Approval required - PASS
+Count=14, approved=True: Approval granted - PASS
+q=5: Valid starting path - PASS
+q=0: Negate positive quantity - PASS
+q=21: Negate physical stock limit - PASS
+q=15: Negate unreserved stock limit - PASS
