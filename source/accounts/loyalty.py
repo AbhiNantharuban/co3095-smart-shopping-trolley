@@ -2,6 +2,7 @@
 # ACC-04 - Loyalty Points Calculation
 # ACC-05 - Loyalty Points Redemption
 # ACC-06 - Membership Tier Updates
+# ACC-07 - Loyalty Balance and Points Expiry
 # Ahmed Gaffar (ag687)
 
 
@@ -24,6 +25,8 @@ class LoyaltyAccounts:
     POINT_VALUE = Decimal("0.01")
     MINIMUM_REDEMPTION = 100
     MAXIMUM_REDEMPTION = Decimal("0.50")
+    EXPIRY_WARNING_DAYS = 30
+
     TIER_REQUIREMENTS = {
         "Bronze": (0, 0),
         "Silver": (250, 5),
@@ -261,3 +264,72 @@ class LoyaltyAccounts:
 
         return True, customer["membership_tier"]
 
+    # ACC-07 - Loyalty balance and points expiry
+    def get_loyalty_balance(self, email: str):
+
+        if not isinstance(email, str):
+            return False, "Invalid customer email"
+
+        email = email.strip().lower()
+
+        if email not in self.accounts.customers:
+            return False, "Customer account not found"
+
+        customer = self.accounts.customers[email]
+
+        batches = customer.get("point_batches", [])
+
+        if not isinstance(batches, list):
+            return False, "Invalid loyalty points records"
+
+        today = date.today()
+
+        warning_date = today + timedelta(
+            days=self.EXPIRY_WARNING_DAYS
+        )
+
+        available_points = 0
+        expired_points = 0
+        expiring_points = 0
+
+        for batch in batches:
+
+            if not isinstance(batch, dict):
+                return False, "Invalid loyalty points record"
+
+            points = batch.get("points")
+            expiry_date = batch.get("expiry_date")
+
+            if type(points) is not int:
+                return False, "Invalid recorded points"
+
+            if points < 0:
+                return False, "Invalid recorded points"
+
+            if type(expiry_date) is not date:
+                return False, "Invalid expiry date"
+
+            # Expired points cannot be used
+            if expiry_date <= today:
+                expired_points += points
+
+            else:
+                available_points += points
+
+                if expiry_date <= warning_date:
+                    expiring_points += points
+
+        warning = None
+
+        if expiring_points > 0:
+            warning = (
+                f"{expiring_points} loyalty points are due "
+                f"to expire within {self.EXPIRY_WARNING_DAYS} days"
+            )
+
+        return True, {
+            "available_points": available_points,
+            "expired_points": expired_points,
+            "expiring_points": expiring_points,
+            "warning": warning
+        }
