@@ -2,6 +2,7 @@
 
 User Story: Basket Modification and Automatic Recalculation
 Testing Technique: Black-box Category Partition Testing
+Author: Delix Chacko (dc459)
 """
 
 import unittest

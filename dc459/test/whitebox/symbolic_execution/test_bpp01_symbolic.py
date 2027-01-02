@@ -3,6 +3,7 @@
 
 User Story: Basket Management and Product Scanning
 Testing Technique: White-box Symbolic Execution
+Author: Delix Chacko (dc459)
 """
 
 import unittest

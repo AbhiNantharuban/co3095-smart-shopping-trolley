@@ -1,6 +1,8 @@
 """
+User Story: BPP-05
 White-box Testing Technique: Symbolic Execution (SE)
 Module Under Test: source/basket/promotions.py (PromotionManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py, z3-solver
 Purpose: Solve path conditions for BOGOF minimum quantity constraints using Z3 and feed models into unit tests.
 """

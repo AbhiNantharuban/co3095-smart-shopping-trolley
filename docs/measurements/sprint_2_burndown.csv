@@ -1,0 +1,9 @@
+date,observation,ideal_remaining,actual_remaining,closed_points,cumulative_closed
+2026-12-22,Sprint start,74.00,74,0,0
+2026-12-22,End of day,63.43,74,0,0
+2026-12-23,End of day,52.86,74,0,0
+2026-12-24,End of day,42.29,74,0,0
+2026-12-25,End of day,31.71,74,0,0
+2026-12-26,End of day,21.14,74,0,0
+2026-12-27,End of day,10.57,55,19,19
+2026-12-28,End of sprint,0.00,20,35,54

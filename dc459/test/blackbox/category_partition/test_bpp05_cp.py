@@ -1,6 +1,8 @@
 """
+User Story: BPP-05
 Black-box Testing Technique: Category Partition (CP)
 Module Under Test: source/basket/promotions.py (PromotionManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Test combinations of categories such as update validation, product list normalisation, and duplicate IDs.
 """

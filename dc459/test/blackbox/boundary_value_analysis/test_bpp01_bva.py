@@ -3,6 +3,7 @@
 
 User Story: Basket Management and Product Scanning
 Testing Technique: Black-box Boundary Value Analysis
+Written by Delix Chacko (dc459)
 """
 
 import unittest

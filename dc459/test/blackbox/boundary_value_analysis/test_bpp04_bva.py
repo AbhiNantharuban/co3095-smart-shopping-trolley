@@ -1,6 +1,7 @@
 """
 Black-box Testing Technique: Boundary Value Analysis (BVA)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Verify behavior immediately below, at, and above exact budget amount and percentage threshold boundaries (0%, 80%, 100%).
 """

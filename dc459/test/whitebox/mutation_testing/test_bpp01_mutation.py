@@ -2,6 +2,7 @@
 
 User Story: Basket Management and Product Scanning
 Testing Technique: White-box Mutation Testing
+Author: Delix Chacko (dc459)
 """
 
 import importlib

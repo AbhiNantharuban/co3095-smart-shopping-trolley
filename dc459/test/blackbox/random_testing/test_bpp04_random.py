@@ -1,6 +1,8 @@
 """
+User Story: BPP-04
 Black-box Testing Technique: Random Testing (RT)
 Module Under Test: source/basket/budget.py (BudgetManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py, random (seeded=42, 99)
 Purpose: Verify status calculation and budget preservation invariants across randomly generated valid and invalid inputs.
 """

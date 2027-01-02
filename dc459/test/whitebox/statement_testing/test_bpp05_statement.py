@@ -1,6 +1,8 @@
 """
+User Story: BPP-05
 White-box Testing Technique: Statement Testing (ST)
 Module Under Test: source/basket/promotions.py (PromotionManager)
+Author: Delix Chacko (dc459)
 Tools: Python unittest, coverage.py
 Purpose: Ensure every executable statement in validation, update, deactivate, and apply methods is reached.
 """

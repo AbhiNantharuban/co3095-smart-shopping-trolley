@@ -3,6 +3,7 @@
 
 User Story: Basket Management and Product Scanning
 Testing Technique: White-box Concolic Testing
+Author: Delix Chacko (dc459)
 """
 
 import unittest
