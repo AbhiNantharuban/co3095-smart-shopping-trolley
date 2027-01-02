@@ -1,0 +1,31 @@
+test_discount_capped_at_total (blackbox.boundary_value_analysis.test_bpp08_bva.TestBPP08BoundaryValueAnalysis.test_discount_capped_at_total) ... ok
+test_min_spend_exact_boundary (blackbox.boundary_value_analysis.test_bpp08_bva.TestBPP08BoundaryValueAnalysis.test_min_spend_exact_boundary) ... ok
+test_percentage_upper_boundaries (blackbox.boundary_value_analysis.test_bpp08_bva.TestBPP08BoundaryValueAnalysis.test_percentage_upper_boundaries) ... ok
+test_value_boundaries (blackbox.boundary_value_analysis.test_bpp08_bva.TestBPP08BoundaryValueAnalysis.test_value_boundaries) ... ok
+test_inactive_promotion_excluded (blackbox.category_partition.test_bpp08_cp.TestBPP08CategoryPartition.test_inactive_promotion_excluded) ... ok
+test_non_stackable_prevents_combination (blackbox.category_partition.test_bpp08_cp.TestBPP08CategoryPartition.test_non_stackable_prevents_combination) ... ok
+test_recalculation_on_basket_change (blackbox.category_partition.test_bpp08_cp.TestBPP08CategoryPartition.test_recalculation_on_basket_change) ... ok
+test_tie_breaking_consistency (blackbox.category_partition.test_bpp08_cp.TestBPP08CategoryPartition.test_tie_breaking_consistency) ... ok
+test_duplicate_promotion_id (blackbox.equivalence_partitioning.test_bpp08_ep.TestBPP08EquivalencePartitioning.test_duplicate_promotion_id) ... ok
+test_empty_basket (blackbox.equivalence_partitioning.test_bpp08_ep.TestBPP08EquivalencePartitioning.test_empty_basket) ... ok
+test_invalid_basket_type (blackbox.equivalence_partitioning.test_bpp08_ep.TestBPP08EquivalencePartitioning.test_invalid_basket_type) ... ok
+test_invalid_discount_type (blackbox.equivalence_partitioning.test_bpp08_ep.TestBPP08EquivalencePartitioning.test_invalid_discount_type) ... ok
+test_optimal_selection_with_conflict (blackbox.equivalence_partitioning.test_bpp08_ep.TestBPP08EquivalencePartitioning.test_optimal_selection_with_conflict) ... ok
+test_percentage_over_100 (blackbox.equivalence_partitioning.test_bpp08_ep.TestBPP08EquivalencePartitioning.test_percentage_over_100) ... ok
+test_valid_promotion_registration (blackbox.equivalence_partitioning.test_bpp08_ep.TestBPP08EquivalencePartitioning.test_valid_promotion_registration) ... ok
+test_random_baskets_never_negative_and_valid (blackbox.random_testing.test_bpp08_random.TestBPP08RandomTesting.test_random_baskets_never_negative_and_valid) ... ok
+test_incompatible_branch (whitebox.branch_testing.test_bpp08_branch.TestBPP08BranchTesting.test_incompatible_branch) ... ok
+test_percentage_and_fixed_branches (whitebox.branch_testing.test_bpp08_branch.TestBPP08BranchTesting.test_percentage_and_fixed_branches) ... ok
+test_concolic_condition_flips (whitebox.concolic_testing.test_bpp08_concolic.TestBPP08ConcolicTesting.test_concolic_condition_flips) ... ok
+test_code_empty_vs_non_string_conditions (whitebox.condition_testing.test_bpp08_condition.TestBPP08ConditionTesting.test_code_empty_vs_non_string_conditions) ... ok
+test_product_filter_matches_and_misses (whitebox.condition_testing.test_bpp08_condition.TestBPP08ConditionTesting.test_product_filter_matches_and_misses) ... ok
+test_validate_amount_bool_and_none_conditions (whitebox.condition_testing.test_bpp08_condition.TestBPP08ConditionTesting.test_validate_amount_bool_and_none_conditions) ... ok
+test_loop_zero_one_and_multiple_promotions (whitebox.loop_testing.test_bpp08_loop.TestBPP08LoopTesting.test_loop_zero_one_and_multiple_promotions) ... ok
+test_kills_relational_and_tiebreak_mutants (whitebox.mutation_testing.test_bpp08_mutation.TestBPP08MutationTesting.test_kills_relational_and_tiebreak_mutants) ... ok
+test_all_core_statements (whitebox.statement_testing.test_bpp08_statement.TestBPP08StatementTesting.test_all_core_statements) ... ok
+test_symbolic_paths_for_eligibility_and_cap (whitebox.symbolic_execution.test_bpp08_symbolic.TestBPP08SymbolicExecution.test_symbolic_paths_for_eligibility_and_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.031s
+
+OK
