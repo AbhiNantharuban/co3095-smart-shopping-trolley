@@ -1,0 +1,6 @@
+test_rt01_random_reconciliation (test_stock_reconciliation_random.TestStockReconciliationRandom.test_rt01_random_reconciliation) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.007s
+
+OK

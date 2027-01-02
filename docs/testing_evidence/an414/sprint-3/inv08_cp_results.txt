@@ -1,0 +1,6 @@
+test_cp01_reconciliation_categories (test_stock_reconciliation_cp.TestStockReconciliationCP.test_cp01_reconciliation_categories) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK

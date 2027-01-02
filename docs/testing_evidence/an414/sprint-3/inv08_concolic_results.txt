@@ -1,0 +1,14 @@
+test_cc01_reconciliation_paths (test_stock_reconciliation_concolic.TestStockReconciliationConcolic.test_cc01_reconciliation_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+Count=20, approved=False: Matching stock - PASS
+Count=19, approved=False: Shortage - PASS
+Count=21, approved=False: Surplus - PASS
+Count=-1, approved=True: Negate non-negative count - PASS
+Count=5, approved=True: Negate reservation limit - PASS
+Count=101, approved=True: Negate capacity limit - PASS
+Count=14, approved=False: Approval required - PASS
+Count=14, approved=True: Approval granted - PASS

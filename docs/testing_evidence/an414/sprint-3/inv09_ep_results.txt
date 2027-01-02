@@ -1,0 +1,14 @@
+test_ep01_restock_required (test_restock_recommendations.TestRestockRecommendationsEP.test_ep01_restock_required) ... ok
+test_ep02_sufficient_stock (test_restock_recommendations.TestRestockRecommendationsEP.test_ep02_sufficient_stock) ... ok
+test_ep03_fractional_demand (test_restock_recommendations.TestRestockRecommendationsEP.test_ep03_fractional_demand) ... ok
+test_ep04_minimum_supplier_order (test_restock_recommendations.TestRestockRecommendationsEP.test_ep04_minimum_supplier_order) ... ok
+test_ep05_conflicting_constraints (test_restock_recommendations.TestRestockRecommendationsEP.test_ep05_conflicting_constraints) ... ok
+test_ep06_unavailable_stock_excluded (test_restock_recommendations.TestRestockRecommendationsEP.test_ep06_unavailable_stock_excluded) ... ok
+test_ep07_inactive_product (test_restock_recommendations.TestRestockRecommendationsEP.test_ep07_inactive_product) ... ok
+test_ep08_invalid_product_and_demand (test_restock_recommendations.TestRestockRecommendationsEP.test_ep08_invalid_product_and_demand) ... ok
+test_ep09_invalid_supplier_information (test_restock_recommendations.TestRestockRecommendationsEP.test_ep09_invalid_supplier_information) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
