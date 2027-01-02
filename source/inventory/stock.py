@@ -5,6 +5,7 @@
 import re
 from dataclasses import dataclass, replace
 from datetime import date, datetime, timezone
+from decimal import Decimal
 
 
 @dataclass(frozen = True)
@@ -45,6 +46,23 @@ class StockReservation:
         return sum(
             quantity for _, quantity in self.allocations
         )
+
+@dataclass(frozen = True)
+class StockWriteOff:
+    barcode: str
+    batch_id: str
+    delivery_reference: str
+    quantity: int
+    reason: str
+    write_off_reference: str
+    unit_price: Decimal
+    financial_value: Decimal
+    stock_before: int
+    stock_after: int
+    batch_quantity_before: int
+    batch_quantity_after: int
+    recorded_at: datetime
+
 
 class StockManager:
 
@@ -389,3 +407,121 @@ class StockManager:
         )
 
         return reservation
+
+    # INV-07 - process damaged or unsellable stock
+    def write_off_stock(
+        self,
+        barcode,
+        batch_id,
+        delivery_reference,
+        quantity,
+        reason,
+        write_off_reference
+    ):
+
+        product = self._get_product(barcode)
+
+        # validate the batch identifier
+        if (
+            not isinstance(batch_id, str)
+            or not re.fullmatch(
+                r"[A-Za-z0-9][A-Za-z0-9_-]*", batch_id.strip()
+            )
+        ):
+            raise ValueError("Invalid batch identifier")
+
+        if (
+            not isinstance(delivery_reference, str)
+            or not delivery_reference.strip()
+        ):
+            raise ValueError("Invalid delivery reference")
+
+        batch_id = batch_id.strip()
+        delivery_reference = delivery_reference.strip()
+
+        # identify the exact delivery batch
+        batch = next(
+            (
+                item
+                for item in self.catalogue.get_batches(barcode)
+                if item.batch_id == batch_id
+                and item.delivery_reference == delivery_reference
+            ),
+            None
+        )
+
+        if batch is None:
+            raise ValueError("Batch not found")
+
+        # validate the write-off quantity
+        if type(quantity) is not int or quantity <= 0:
+            raise ValueError("Quantity must be a positive integer")
+
+        # validate the reason
+        valid_reasons = {
+            "damaged",
+            "expired",
+            "spoiled",
+            "contaminated",
+            "unsellable"
+        }
+
+        if (
+            not isinstance(reason, str)
+            or reason.strip().lower() not in valid_reasons
+        ):
+            raise ValueError("Invalid write-off reason")
+
+        if (
+            not isinstance(write_off_reference, str)
+            or not write_off_reference.strip()
+        ):
+            raise ValueError("Invalid write-off reference")
+
+        write_off_reference = write_off_reference.strip()
+
+        if self.catalogue.has_write_off_reference(
+            write_off_reference
+        ):
+            raise ValueError("Duplicate write-off reference")
+
+        # prevent removing more stock than physically exists
+        if quantity > batch.quantity or quantity > product.stock:
+            raise ValueError("Write-off exceeds physical stock")
+
+        # protect existing reservations
+        if (
+            quantity > batch.quantity - batch.reserved_quantity
+            or quantity > product.stock - product.reserved_stock
+        ):
+            raise ValueError("Write-off conflicts with reserved stock")
+
+        # prepare updated stock quantities
+        updated_batch = replace(
+            batch,
+            quantity=batch.quantity - quantity,
+            damaged_quantity=max(
+                0, batch.damaged_quantity - quantity
+            )
+        )
+
+        record = StockWriteOff(
+            barcode=barcode,
+            batch_id=batch_id,
+            delivery_reference=delivery_reference,
+            quantity=quantity,
+            reason=reason.strip().lower(),
+            write_off_reference=write_off_reference,
+            unit_price=product.price,
+            financial_value=product.price * quantity,
+            stock_before=product.stock,
+            stock_after=product.stock - quantity,
+            batch_quantity_before=batch.quantity,
+            batch_quantity_after=updated_batch.quantity,
+            recorded_at=datetime.now(timezone.utc)
+        )
+
+        # only modify inventory after validation succeeds
+        self.catalogue._record_write_off(record, updated_batch)
+
+        return record

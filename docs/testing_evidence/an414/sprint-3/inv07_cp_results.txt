@@ -1,0 +1,6 @@
+test_cp01_stock_and_reason_categories (test_stock_write_off_cp.TestStockWriteOffCP.test_cp01_stock_and_reason_categories) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK

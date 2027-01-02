@@ -1,0 +1,6 @@
+test_rt01_random_write_offs (test_stock_write_off_random.TestStockWriteOffRandom.test_rt01_random_write_offs) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.007s
+
+OK
