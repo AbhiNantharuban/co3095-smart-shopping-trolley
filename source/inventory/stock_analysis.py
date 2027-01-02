@@ -4,7 +4,7 @@
 import re
 from dataclasses import dataclass
 from datetime import date
-
+from decimal import Decimal, ROUND_CEILING
 
 @dataclass(frozen = True)
 class BatchExpiry:
@@ -56,6 +56,21 @@ class StockAvailability:
     projected_available_stock: int
     projected_shortfall: int
     warnings: tuple[str, ...]
+
+@dataclass(frozen = True)
+class RestockRecommendation:
+    barcode: str
+    available_stock: int
+    lead_time_demand: int
+    safety_stock: int
+    expected_incoming: int
+    target_stock: int
+    required_quantity: int
+    minimum_order_quantity: int
+    remaining_capacity: int
+    recommended_quantity: int
+    status: str
+    warning: str | None
 
 
 class StockAnalysis:
@@ -479,4 +494,77 @@ class StockAnalysis:
             projected_available_stock = projected,
             projected_shortfall = shortfall,
             warnings = tuple(warnings)
+        )
+
+    # INV-09 - generate automated replenishment recommendations
+    def recommend_restock(
+        self, barcode, average_daily_sales, lead_time_days,
+        safety_stock=0, expected_incoming=0,
+        minimum_order_quantity=1, as_of=None
+    ):
+        batches = self.catalogue.get_batches(barcode)
+        product = self.catalogue.get_product(barcode)
+        self._validate_stock_information(product, batches)
+
+        if type(average_daily_sales) not in (int, float, Decimal):
+            raise ValueError("Invalid average daily sales")
+
+        sales = Decimal(str(average_daily_sales))
+
+        if not sales.is_finite() or sales < 0:
+            raise ValueError("Invalid average daily sales")
+
+        for value in (lead_time_days, safety_stock, expected_incoming):
+            if type(value) is not int or value < 0:
+                raise ValueError("Invalid replenishment information")
+
+        if type(minimum_order_quantity) is not int or minimum_order_quantity < 1:
+            raise ValueError("Invalid minimum order quantity")
+
+        expiry_report = self.get_expiry_report(barcode, as_of=as_of)
+        available = expiry_report.available_stock
+
+        lead_time_demand = int(
+            (sales * lead_time_days).to_integral_value(rounding=ROUND_CEILING)
+        )
+
+        target = lead_time_demand + safety_stock
+        required = max(0, target - available - expected_incoming)
+
+        capacity = product.max_stock - product.stock - expected_incoming
+        recommended = 0
+        warning = None
+
+        if not product.active:
+            status = "INACTIVE"
+            warning = "Product is inactive"
+
+        elif capacity < 0:
+            status = "CONSTRAINT_CONFLICT"
+            warning = "Incoming stock exceeds storage capacity"
+
+        elif required == 0:
+            status = "NO_RESTOCK_REQUIRED"
+
+        elif max(required, minimum_order_quantity) > capacity:
+            status = "CONSTRAINT_CONFLICT"
+            warning = "Required order exceeds available storage capacity"
+
+        else:
+            status = "RESTOCK_REQUIRED"
+            recommended = max(required, minimum_order_quantity)
+
+        return RestockRecommendation(
+            barcode=barcode,
+            available_stock=available,
+            lead_time_demand=lead_time_demand,
+            safety_stock=safety_stock,
+            expected_incoming=expected_incoming,
+            target_stock=target,
+            required_quantity=required,
+            minimum_order_quantity=minimum_order_quantity,
+            remaining_capacity=max(0, capacity),
+            recommended_quantity=recommended,
+            status=status,
+            warning=warning
         )

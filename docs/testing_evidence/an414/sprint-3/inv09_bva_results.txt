@@ -1,0 +1,9 @@
+test_bva01_restock_threshold (test_restock_recommendations_bva.TestRestockRecommendationsBVA.test_bva01_restock_threshold) ... ok
+test_bva02_storage_capacity (test_restock_recommendations_bva.TestRestockRecommendationsBVA.test_bva02_storage_capacity) ... ok
+test_bva03_minimum_order_boundaries (test_restock_recommendations_bva.TestRestockRecommendationsBVA.test_bva03_minimum_order_boundaries) ... ok
+test_bva04_incoming_stock_boundaries (test_restock_recommendations_bva.TestRestockRecommendationsBVA.test_bva04_incoming_stock_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

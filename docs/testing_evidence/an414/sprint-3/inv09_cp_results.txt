@@ -1,0 +1,6 @@
+test_cp01_replenishment_categories (test_restock_recommendations_cp.TestRestockRecommendationsCP.test_cp01_replenishment_categories) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
