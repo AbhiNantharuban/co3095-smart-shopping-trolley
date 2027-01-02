@@ -1,0 +1,6 @@
+test_se01_write_off_paths (test_stock_write_off_symbolic.TestStockWriteOffSymbolic.test_se01_write_off_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

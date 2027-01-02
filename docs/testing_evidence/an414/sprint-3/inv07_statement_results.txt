@@ -1,0 +1,7 @@
+test_st01_successful_write_off_statements (test_stock_write_off_statements.TestStockWriteOffStatements.test_st01_successful_write_off_statements) ... ok
+test_st02_validation_statements (test_stock_write_off_statements.TestStockWriteOffStatements.test_st02_validation_statements) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK

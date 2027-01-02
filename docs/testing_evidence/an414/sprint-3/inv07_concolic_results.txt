@@ -1,0 +1,10 @@
+test_cc01_quantity_paths (test_stock_write_off_concolic.TestStockWriteOffConcolic.test_cc01_quantity_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+q=5: Valid starting path - PASS
+q=0: Negate positive quantity - PASS
+q=21: Negate physical stock limit - PASS
+q=15: Negate unreserved stock limit - PASS

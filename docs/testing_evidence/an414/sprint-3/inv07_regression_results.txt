@@ -1,0 +1,162 @@
+d=7, w=3: VALID
+d=3, w=3: APPROACHING_EXPIRY
+d=-1, w=3: EXPIRED
+Forecast: 10 + 20 - 0 = 30: SUFFICIENT
+Forecast: 10 + 14 - 0 = 24: BELOW_REORDER_THRESHOLD
+Forecast: 10 + 0 - 0 = 10: CRITICALLY_LOW
+Forecast: 10 + 0 - 10 = 0: OUT_OF_STOCK
+Forecast: 10 + 0 - 11 = -1: OUT_OF_STOCK
+q=5: Valid starting path - PASS
+q=0: Negate positive quantity - PASS
+q=21: Negate physical stock limit - PASS
+q=15: Negate unreserved stock limit - PASS
+
+Baseline: 40 tests passed
+
+MT-01: KILLED | Tests: 40 | Failures: 8 | Errors: 0
+
+MT-02: KILLED | Tests: 40 | Failures: 3 | Errors: 0
+
+MT-03: KILLED | Tests: 40 | Failures: 7 | Errors: 0
+
+MT-04: KILLED | Tests: 40 | Failures: 5 | Errors: 0
+
+MT-05: KILLED | Tests: 40 | Failures: 2 | Errors: 0
+
+MT-06: KILLED | Tests: 40 | Failures: 49 | Errors: 0
+
+MT-07: KILLED | Tests: 40 | Failures: 63 | Errors: 0
+
+MT-08: KILLED | Tests: 40 | Failures: 8 | Errors: 0
+
+MT-09: KILLED | Tests: 40 | Failures: 6 | Errors: 1
+
+MT-10: KILLED | Tests: 40 | Failures: 100 | Errors: 0
+
+Baseline: 48 tests
+
+MT01: KILLED | Tests: 48 | Failures: 15 | Errors: 0
+
+MT02: KILLED | Tests: 48 | Failures: 26 | Errors: 0
+
+MT03: KILLED | Tests: 48 | Failures: 25 | Errors: 0
+
+MT04: KILLED | Tests: 48 | Failures: 10 | Errors: 0
+
+MT05: KILLED | Tests: 48 | Failures: 14 | Errors: 0
+
+MT06: KILLED | Tests: 48 | Failures: 8 | Errors: 0
+
+MT07: KILLED | Tests: 48 | Failures: 6 | Errors: 0
+
+MT08: KILLED | Tests: 48 | Failures: 29 | Errors: 0
+
+Baseline: 42 tests
+
+MT01: KILLED | Tests: 42 | Failures: 2 | Errors: 0
+
+MT02: KILLED | Tests: 42 | Failures: 3 | Errors: 0
+
+MT03: KILLED | Tests: 42 | Failures: 0 | Errors: 5
+
+MT04: KILLED | Tests: 42 | Failures: 7 | Errors: 1
+
+MT05: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT06: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT07: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT08: KILLED | Tests: 42 | Failures: 2 | Errors: 8
+
+MT09: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT10: KILLED | Tests: 42 | Failures: 8 | Errors: 0
+
+Baseline: 34 tests passed
+
+MT-01: KILLED | Tests: 34 | Failures: 80 | Errors: 0
+
+MT-02: KILLED | Tests: 34 | Failures: 5 | Errors: 0
+
+MT-03: KILLED | Tests: 34 | Failures: 9 | Errors: 0
+
+MT-04: KILLED | Tests: 34 | Failures: 5 | Errors: 0
+
+MT-05: KILLED | Tests: 34 | Failures: 1 | Errors: 0
+
+MT-06: KILLED | Tests: 34 | Failures: 3 | Errors: 0
+
+MT-07: KILLED | Tests: 34 | Failures: 3 | Errors: 0
+
+MT-08: KILLED | Tests: 34 | Failures: 4 | Errors: 0
+
+MT-09: KILLED | Tests: 34 | Failures: 110 | Errors: 0
+
+MT-10: KILLED | Tests: 34 | Failures: 1 | Errors: 0
+
+Baseline: 84 tests passed
+
+MT-01: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+
+MT-02: KILLED | Tests: 84 | Failures: 0 | Errors: 19
+
+MT-03: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+
+MT-04: KILLED | Tests: 84 | Failures: 106 | Errors: 0
+
+MT-05: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+
+MT-06: KILLED | Tests: 84 | Failures: 110 | Errors: 0
+
+MT-07: KILLED | Tests: 84 | Failures: 0 | Errors: 3
+
+MT-08: KILLED | Tests: 84 | Failures: 7 | Errors: 0
+
+MT-09: KILLED | Tests: 84 | Failures: 909 | Errors: 0
+
+MT-10: KILLED | Tests: 84 | Failures: 1243 | Errors: 0
+
+Baseline: 80 tests passed
+
+MT-01: KILLED | Tests: 80 | Failures: 6 | Errors: 0
+
+MT-02: KILLED | Tests: 80 | Failures: 103 | Errors: 2
+
+MT-03: KILLED | Tests: 80 | Failures: 8 | Errors: 0
+
+MT-04: KILLED | Tests: 80 | Failures: 106 | Errors: 0
+
+MT-05: KILLED | Tests: 80 | Failures: 3 | Errors: 1
+
+MT-06: KILLED | Tests: 80 | Failures: 224 | Errors: 0
+
+MT-07: KILLED | Tests: 80 | Failures: 5 | Errors: 0
+
+MT-08: KILLED | Tests: 80 | Failures: 5 | Errors: 0
+
+MT-09: KILLED | Tests: 80 | Failures: 0 | Errors: 27
+
+MT-10: KILLED | Tests: 80 | Failures: 62 | Errors: 0
+----------------------------------------------------------------------
+Ran 411 tests in 0.841s
+
+OK
+
+Baseline: 23 tests passed
+
+MT-01: KILLED | Tests: 23 | Failures: 9 | Errors: 0
+
+MT-02: KILLED | Tests: 23 | Failures: 7 | Errors: 0
+
+MT-03: KILLED | Tests: 23 | Failures: 0 | Errors: 3
+
+MT-04: KILLED | Tests: 23 | Failures: 2 | Errors: 0
+
+MT-05: KILLED | Tests: 23 | Failures: 1 | Errors: 0
+
+MT-06: KILLED | Tests: 23 | Failures: 8 | Errors: 0
+
+MT-07: KILLED | Tests: 23 | Failures: 50 | Errors: 0
+
+MT-08: KILLED | Tests: 23 | Failures: 9 | Errors: 0
