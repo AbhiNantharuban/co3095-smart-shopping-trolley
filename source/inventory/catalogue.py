@@ -69,6 +69,7 @@ class ProductCatalogue:
         self._batches = {}
         self._reservations = {}
         self._write_off_records = {}
+        self._reconciliation_history = []
 
     def _validate_product(
         self,
@@ -393,6 +394,22 @@ class ProductCatalogue:
 
     def get_write_off_history(self):
         return tuple(self._write_off_records.values())
+
+
+    # INV-08 - record an authorised inventory correction
+    def _record_reconciliation(self, record, updated_batch):
+        product = self.get_product(record.barcode)
+
+        self._products[record.barcode] = replace(
+            product, stock=record.stock_after
+        )
+
+        self._batches[record.delivery_reference] = updated_batch
+        self._reconciliation_history.append(record)
+
+    def get_reconciliation_history(self):
+        return tuple(self._reconciliation_history)
+
 
     def get_product(self, barcode):
         # find and return a product using its barcode
