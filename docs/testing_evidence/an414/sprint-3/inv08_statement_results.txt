@@ -1,0 +1,7 @@
+test_st01_correction_statements (test_stock_reconciliation_statements.TestStockReconciliationStatements.test_st01_correction_statements) ... ok
+test_st02_validation_statements (test_stock_reconciliation_statements.TestStockReconciliationStatements.test_st02_validation_statements) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK
