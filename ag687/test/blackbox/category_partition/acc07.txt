@@ -1,0 +1,38 @@
+# ACC-07 - Loyalty Balance and Points Expiry
+
+Customer account:
+    Existing customer.
+    Unknown customer. [error]
+    Invalid email type. [error]
+
+Points records:
+    No records. [single]
+    Empty records. [single]
+    Single record. [property singleBatch]
+    Multiple records. [property multipleBatches]
+    Invalid collection. [error]
+    Invalid individual record. [error]
+
+Points amount:
+    Zero points. [if singleBatch]
+    Positive points. [if singleBatch]
+    Negative points. [error]
+    Decimal points. [error]
+    String points. [error]
+    Boolean points. [error]
+    Missing points. [error]
+    Multiple positive amounts. [if multipleBatches]
+
+Expiry date:
+    Already expired. [if singleBatch]
+    Expires today. [if singleBatch]
+    Expires tomorrow. [if singleBatch]
+    Within warning period. [if singleBatch]
+    At warning threshold. [if singleBatch]
+    Outside warning period. [if singleBatch]
+    Mixed expiry dates. [if multipleBatches]
+    All expired. [if multipleBatches]
+    All approaching expiry. [if multipleBatches]
+    All outside warning period. [if multipleBatches]
+    Invalid expiry date. [error]
+    Missing expiry date. [error]

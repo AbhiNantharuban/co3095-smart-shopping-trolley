@@ -1,0 +1,164 @@
+
+Test Case 1  		<error>
+   Customer account :  Unknown customer
+
+
+Test Case 2  		<error>
+   Customer account :  Invalid email type
+
+
+Test Case 3  		<single>
+   Points records :  No records
+
+
+Test Case 4  		<single>
+   Points records :  Empty records
+
+
+Test Case 5  		<error>
+   Points records :  Invalid collection
+
+
+Test Case 6  		<error>
+   Points records :  Invalid individual record
+
+
+Test Case 7  		<error>
+   Points amount :  Negative points
+
+
+Test Case 8  		<error>
+   Points amount :  Decimal points
+
+
+Test Case 9  		<error>
+   Points amount :  String points
+
+
+Test Case 10 		<error>
+   Points amount :  Boolean points
+
+
+Test Case 11 		<error>
+   Points amount :  Missing points
+
+
+Test Case 12 		<error>
+   Expiry date :  Invalid expiry date
+
+
+Test Case 13 		<error>
+   Expiry date :  Missing expiry date
+
+
+Test Case 14 		(Key = 1.3.1.1.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Zero points
+   Expiry date      :  Already expired
+
+
+Test Case 15 		(Key = 1.3.1.2.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Zero points
+   Expiry date      :  Expires today
+
+
+Test Case 16 		(Key = 1.3.1.3.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Zero points
+   Expiry date      :  Expires tomorrow
+
+
+Test Case 17 		(Key = 1.3.1.4.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Zero points
+   Expiry date      :  Within warning period
+
+
+Test Case 18 		(Key = 1.3.1.5.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Zero points
+   Expiry date      :  At warning threshold
+
+
+Test Case 19 		(Key = 1.3.1.6.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Zero points
+   Expiry date      :  Outside warning period
+
+
+Test Case 20 		(Key = 1.3.2.1.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Positive points
+   Expiry date      :  Already expired
+
+
+Test Case 21 		(Key = 1.3.2.2.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Positive points
+   Expiry date      :  Expires today
+
+
+Test Case 22 		(Key = 1.3.2.3.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Positive points
+   Expiry date      :  Expires tomorrow
+
+
+Test Case 23 		(Key = 1.3.2.4.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Positive points
+   Expiry date      :  Within warning period
+
+
+Test Case 24 		(Key = 1.3.2.5.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Positive points
+   Expiry date      :  At warning threshold
+
+
+Test Case 25 		(Key = 1.3.2.6.)
+   Customer account :  Existing customer
+   Points records   :  Single record
+   Points amount    :  Positive points
+   Expiry date      :  Outside warning period
+
+
+Test Case 26 		(Key = 1.4.8.7.)
+   Customer account :  Existing customer
+   Points records   :  Multiple records
+   Points amount    :  Multiple positive amounts
+   Expiry date      :  Mixed expiry dates
+
+
+Test Case 27 		(Key = 1.4.8.8.)
+   Customer account :  Existing customer
+   Points records   :  Multiple records
+   Points amount    :  Multiple positive amounts
+   Expiry date      :  All expired
+
+
+Test Case 28 		(Key = 1.4.8.9.)
+   Customer account :  Existing customer
+   Points records   :  Multiple records
+   Points amount    :  Multiple positive amounts
+   Expiry date      :  All approaching expiry
+
+
+Test Case 29 		(Key = 1.4.8.10.)
+   Customer account :  Existing customer
+   Points records   :  Multiple records
+   Points amount    :  Multiple positive amounts
+   Expiry date      :  All outside warning period
+
