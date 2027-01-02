@@ -1,0 +1,6 @@
+test_rt01_random_recommendations (test_restock_recommendations_random.TestRestockRecommendationsRandom.test_rt01_random_recommendations) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.010s
+
+OK

@@ -1,0 +1,8 @@
+test_ct01_identifier_conditions (test_stock_reconciliation_conditions.TestStockReconciliationConditions.test_ct01_identifier_conditions) ... ok
+test_ct02_count_conditions (test_stock_reconciliation_conditions.TestStockReconciliationConditions.test_ct02_count_conditions) ... ok
+test_ct03_approval_conditions (test_stock_reconciliation_conditions.TestStockReconciliationConditions.test_ct03_approval_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

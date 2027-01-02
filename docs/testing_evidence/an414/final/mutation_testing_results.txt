@@ -1,0 +1,214 @@
+test_mt00_original_implementation (test_batch_expiry_mutation.TestBatchExpiryMutation.test_mt00_original_implementation) ... ok
+test_mt01_selected_mutants (test_batch_expiry_mutation.TestBatchExpiryMutation.test_mt01_selected_mutants) ... ok
+test_original_implementation (test_product_registration_mutation.TestProductRegistrationMutation.test_original_implementation) ... ok
+test_selected_mutants (test_product_registration_mutation.TestProductRegistrationMutation.test_selected_mutants) ... ok
+test_original_implementation (test_product_updates_mutation.TestProductUpdatesMutation.test_original_implementation) ... ok
+test_selected_mutants (test_product_updates_mutation.TestProductUpdatesMutation.test_selected_mutants) ... ok
+test_mt00_original_implementation (test_restock_recommendations_mutation.TestRestockRecommendationsMutation.test_mt00_original_implementation) ... ok
+test_mt01_selected_mutants (test_restock_recommendations_mutation.TestRestockRecommendationsMutation.test_mt01_selected_mutants) ... ok
+test_mt00_original_implementation (test_stock_classification_mutation.TestStockClassificationMutation.test_mt00_original_implementation) ... ok
+test_mt01_selected_mutants (test_stock_classification_mutation.TestStockClassificationMutation.test_mt01_selected_mutants) ... ok
+test_mt00_original_implementation (test_stock_reconciliation_mutation.TestStockReconciliationMutation.test_mt00_original_implementation) ... ok
+test_mt01_selected_mutants (test_stock_reconciliation_mutation.TestStockReconciliationMutation.test_mt01_selected_mutants) ... ok
+test_mt00_original_implementation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt00_original_implementation) ... 
+Baseline: 40 tests passed
+
+MT-01: KILLED | Tests: 40 | Failures: 8 | Errors: 0
+
+MT-02: KILLED | Tests: 40 | Failures: 3 | Errors: 0
+
+MT-03: KILLED | Tests: 40 | Failures: 7 | Errors: 0
+
+MT-04: KILLED | Tests: 40 | Failures: 5 | Errors: 0
+
+MT-05: KILLED | Tests: 40 | Failures: 2 | Errors: 0
+
+MT-06: KILLED | Tests: 40 | Failures: 49 | Errors: 0
+
+MT-07: KILLED | Tests: 40 | Failures: 63 | Errors: 0
+
+MT-08: KILLED | Tests: 40 | Failures: 8 | Errors: 0
+
+MT-09: KILLED | Tests: 40 | Failures: 6 | Errors: 1
+
+MT-10: KILLED | Tests: 40 | Failures: 100 | Errors: 0
+
+Baseline: 48 tests
+
+MT01: KILLED | Tests: 48 | Failures: 15 | Errors: 0
+
+MT02: KILLED | Tests: 48 | Failures: 26 | Errors: 0
+
+MT03: KILLED | Tests: 48 | Failures: 25 | Errors: 0
+
+MT04: KILLED | Tests: 48 | Failures: 10 | Errors: 0
+
+MT05: KILLED | Tests: 48 | Failures: 14 | Errors: 0
+
+MT06: KILLED | Tests: 48 | Failures: 8 | Errors: 0
+
+MT07: KILLED | Tests: 48 | Failures: 6 | Errors: 0
+
+MT08: KILLED | Tests: 48 | Failures: 29 | Errors: 0
+
+Baseline: 42 tests
+
+MT01: KILLED | Tests: 42 | Failures: 2 | Errors: 0
+
+MT02: KILLED | Tests: 42 | Failures: 3 | Errors: 0
+
+MT03: KILLED | Tests: 42 | Failures: 0 | Errors: 5
+
+MT04: KILLED | Tests: 42 | Failures: 7 | Errors: 1
+
+MT05: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT06: KILLED | Tests: 42 | Failures: 5 | Errors: 0
+
+MT07: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT08: KILLED | Tests: 42 | Failures: 2 | Errors: 8
+
+MT09: KILLED | Tests: 42 | Failures: 4 | Errors: 0
+
+MT10: KILLED | Tests: 42 | Failures: 8 | Errors: 0
+
+Baseline: 27 tests passed
+
+MT-01: KILLED | Tests: 27 | Failures: 0 | Errors: 6
+
+MT-02: KILLED | Tests: 27 | Failures: 1 | Errors: 0
+
+MT-03: KILLED | Tests: 27 | Failures: 15 | Errors: 0
+
+MT-04: KILLED | Tests: 27 | Failures: 33 | Errors: 0
+
+MT-05: KILLED | Tests: 27 | Failures: 4 | Errors: 0
+
+MT-06: KILLED | Tests: 27 | Failures: 2 | Errors: 0
+
+MT-07: KILLED | Tests: 27 | Failures: 3 | Errors: 0
+
+MT-08: KILLED | Tests: 27 | Failures: 10 | Errors: 0
+
+Baseline: 34 tests passed
+
+MT-01: KILLED | Tests: 34 | Failures: 80 | Errors: 0
+
+MT-02: KILLED | Tests: 34 | Failures: 5 | Errors: 0
+
+MT-03: KILLED | Tests: 34 | Failures: 9 | Errors: 0
+
+MT-04: KILLED | Tests: 34 | Failures: 5 | Errors: 0
+
+MT-05: KILLED | Tests: 34 | Failures: 1 | Errors: 0
+
+MT-06: KILLED | Tests: 34 | Failures: 3 | Errors: 0
+
+MT-07: KILLED | Tests: 34 | Failures: 3 | Errors: 0
+
+MT-08: KILLED | Tests: 34 | Failures: 4 | Errors: 0
+
+MT-09: KILLED | Tests: 34 | Failures: 110 | Errors: 0
+
+MT-10: KILLED | Tests: 34 | Failures: 1 | Errors: 0
+
+Baseline: 22 tests passed
+
+MT-01: KILLED | Tests: 22 | Failures: 0 | Errors: 1
+
+MT-02: KILLED | Tests: 22 | Failures: 0 | Errors: 1
+
+MT-03: KILLED | Tests: 22 | Failures: 0 | Errors: 8
+
+MT-04: KILLED | Tests: 22 | Failures: 0 | Errors: 40
+
+MT-05: KILLED | Tests: 22 | Failures: 1 | Errors: 0
+
+MT-06: KILLED | Tests: 22 | Failures: 48 | Errors: 17
+
+MT-07: KILLED | Tests: 22 | Failures: 5 | Errors: 0
+
+MT-08: KILLED | Tests: 22 | Failures: 2 | Errors: 0
+
+Baseline: 84 tests passed
+ok
+test_mt01_zero_quantity_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt01_zero_quantity_mutation) ... 
+MT-01: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+ok
+test_mt02_capacity_boundary_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt02_capacity_boundary_mutation) ... 
+MT-02: KILLED | Tests: 84 | Failures: 0 | Errors: 19
+ok
+test_mt03_inactive_product_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt03_inactive_product_mutation) ... 
+MT-03: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+ok
+test_mt04_duplicate_delivery_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt04_duplicate_delivery_mutation) ... 
+MT-04: KILLED | Tests: 84 | Failures: 106 | Errors: 0
+ok
+test_mt05_supplier_validation_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt05_supplier_validation_mutation) ... 
+MT-05: KILLED | Tests: 84 | Failures: 5 | Errors: 0
+ok
+test_mt06_batch_validation_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt06_batch_validation_mutation) ... 
+MT-06: KILLED | Tests: 84 | Failures: 110 | Errors: 0
+ok
+test_mt07_expiry_boundary_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt07_expiry_boundary_mutation) ... 
+MT-07: KILLED | Tests: 84 | Failures: 0 | Errors: 3
+ok
+test_mt08_expiry_requirement_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt08_expiry_requirement_mutation) ... 
+MT-08: KILLED | Tests: 84 | Failures: 7 | Errors: 0
+ok
+test_mt09_stock_accumulation_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt09_stock_accumulation_mutation) ... 
+MT-09: KILLED | Tests: 84 | Failures: 909 | Errors: 0
+ok
+test_mt10_delivery_record_mutation (test_stock_replenishment_mutation.TestStockReplenishmentMutation.test_mt10_delivery_record_mutation) ... 
+MT-10: KILLED | Tests: 84 | Failures: 1243 | Errors: 0
+ok
+test_mt00_original_implementation (test_stock_reservation_mutation.TestStockReservationMutation.test_mt00_original_implementation) ... 
+Baseline: 80 tests passed
+ok
+test_mt01_selected_mutants (test_stock_reservation_mutation.TestStockReservationMutation.test_mt01_selected_mutants) ... 
+MT-01: KILLED | Tests: 80 | Failures: 6 | Errors: 0
+
+MT-02: KILLED | Tests: 80 | Failures: 103 | Errors: 2
+
+MT-03: KILLED | Tests: 80 | Failures: 8 | Errors: 0
+
+MT-04: KILLED | Tests: 80 | Failures: 106 | Errors: 0
+
+MT-05: KILLED | Tests: 80 | Failures: 3 | Errors: 1
+
+MT-06: KILLED | Tests: 80 | Failures: 224 | Errors: 0
+
+MT-07: KILLED | Tests: 80 | Failures: 5 | Errors: 0
+
+MT-08: KILLED | Tests: 80 | Failures: 5 | Errors: 0
+
+MT-09: KILLED | Tests: 80 | Failures: 0 | Errors: 27
+
+MT-10: KILLED | Tests: 80 | Failures: 62 | Errors: 0
+ok
+test_mt00_original_implementation (test_stock_write_off_mutation.TestStockWriteOffMutation.test_mt00_original_implementation) ... ok
+test_mt01_selected_mutants (test_stock_write_off_mutation.TestStockWriteOffMutation.test_mt01_selected_mutants) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.939s
+
+OK
+
+Baseline: 23 tests passed
+
+MT-01: KILLED | Tests: 23 | Failures: 9 | Errors: 0
+
+MT-02: KILLED | Tests: 23 | Failures: 7 | Errors: 0
+
+MT-03: KILLED | Tests: 23 | Failures: 0 | Errors: 3
+
+MT-04: KILLED | Tests: 23 | Failures: 2 | Errors: 0
+
+MT-05: KILLED | Tests: 23 | Failures: 1 | Errors: 0
+
+MT-06: KILLED | Tests: 23 | Failures: 8 | Errors: 0
+
+MT-07: KILLED | Tests: 23 | Failures: 50 | Errors: 0
+
+MT-08: KILLED | Tests: 23 | Failures: 9 | Errors: 0

@@ -1,0 +1,37 @@
+test_cp01_product_and_expiry_categories (test_batch_expiry_cp.TestBatchExpiryCP.test_cp01_product_and_expiry_categories) ... ok
+test_cp02_stock_condition_categories (test_batch_expiry_cp.TestBatchExpiryCP.test_cp02_stock_condition_categories) ... ok
+test_duplicate_barcode_combination (test_product_registration_cp.TestProductRegistrationCP.test_duplicate_barcode_combination) ... ok
+test_invalid_combinations (test_product_registration_cp.TestProductRegistrationCP.test_invalid_combinations) ... ok
+test_valid_combinations (test_product_registration_cp.TestProductRegistrationCP.test_valid_combinations) ... ok
+test_duplicate_barcode_combination (test_product_updates_cp.TestProductUpdatesCP.test_duplicate_barcode_combination) ... ok
+test_invalid_combinations (test_product_updates_cp.TestProductUpdatesCP.test_invalid_combinations) ... ok
+test_valid_combinations (test_product_updates_cp.TestProductUpdatesCP.test_valid_combinations) ... ok
+test_cp01_replenishment_categories (test_restock_recommendations_cp.TestRestockRecommendationsCP.test_cp01_replenishment_categories) ... ok
+test_cp01_stock_and_forecast_categories (test_stock_classification_cp.TestStockClassificationCP.test_cp01_stock_and_forecast_categories) ... ok
+test_cp01_reconciliation_categories (test_stock_reconciliation_cp.TestStockReconciliationCP.test_cp01_reconciliation_categories) ... ok
+test_cp01_active_perishable_valid_delivery (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp01_active_perishable_valid_delivery) ... ok
+test_cp02_non_perishable_no_expiry (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp02_non_perishable_no_expiry) ... ok
+test_cp03_tracked_product_missing_expiry (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp03_tracked_product_missing_expiry) ... ok
+test_cp04_perishable_missing_expiry (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp04_perishable_missing_expiry) ... ok
+test_cp05_existing_stock_within_capacity (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp05_existing_stock_within_capacity) ... ok
+test_cp06_existing_stock_exceeds_capacity (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp06_existing_stock_exceeds_capacity) ... ok
+test_cp07_inactive_product_valid_delivery (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp07_inactive_product_valid_delivery) ... ok
+test_cp08_duplicate_reference_different_product (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp08_duplicate_reference_different_product) ... ok
+test_cp09_invalid_delivery_then_valid_delivery (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp09_invalid_delivery_then_valid_delivery) ... ok
+test_cp10_optional_expiry_already_expired (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp10_optional_expiry_already_expired) ... ok
+test_cp11_same_batch_different_delivery (test_stock_replenishment_cp.TestStockReplenishmentCP.test_cp11_same_batch_different_delivery) ... ok
+test_cp01_perishable_valid_sufficient_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp01_perishable_valid_sufficient_stock) ... ok
+test_cp02_non_perishable_exact_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp02_non_perishable_exact_stock) ... ok
+test_cp03_inactive_product_with_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp03_inactive_product_with_stock) ... ok
+test_cp04_perishable_expired_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp04_perishable_expired_stock) ... ok
+test_cp05_other_trolley_insufficient_stock (test_stock_reservation_cp.TestStockReservationCP.test_cp05_other_trolley_insufficient_stock) ... ok
+test_cp06_same_trolley_multiple_products (test_stock_reservation_cp.TestStockReservationCP.test_cp06_same_trolley_multiple_products) ... ok
+test_cp07_partially_damaged_batch (test_stock_reservation_cp.TestStockReservationCP.test_cp07_partially_damaged_batch) ... ok
+test_cp08_release_with_other_trolley_reservations (test_stock_reservation_cp.TestStockReservationCP.test_cp08_release_with_other_trolley_reservations) ... ok
+test_cp09_missing_required_expiry (test_stock_reservation_cp.TestStockReservationCP.test_cp09_missing_required_expiry) ... ok
+test_cp01_stock_and_reason_categories (test_stock_write_off_cp.TestStockWriteOffCP.test_cp01_stock_and_reason_categories) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.014s
+
+OK

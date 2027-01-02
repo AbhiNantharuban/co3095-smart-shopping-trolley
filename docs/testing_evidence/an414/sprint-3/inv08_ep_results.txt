@@ -1,0 +1,13 @@
+test_ep01_matching_stock (test_stock_reconciliation.TestStockReconciliationEP.test_ep01_matching_stock) ... ok
+test_ep02_shortage (test_stock_reconciliation.TestStockReconciliationEP.test_ep02_shortage) ... ok
+test_ep03_surplus (test_stock_reconciliation.TestStockReconciliationEP.test_ep03_surplus) ... ok
+test_ep04_approval_required (test_stock_reconciliation.TestStockReconciliationEP.test_ep04_approval_required) ... ok
+test_ep05_invalid_identifiers (test_stock_reconciliation.TestStockReconciliationEP.test_ep05_invalid_identifiers) ... ok
+test_ep06_invalid_inputs (test_stock_reconciliation.TestStockReconciliationEP.test_ep06_invalid_inputs) ... ok
+test_ep07_reserved_stock_and_capacity (test_stock_reconciliation.TestStockReconciliationEP.test_ep07_reserved_stock_and_capacity) ... ok
+test_ep08_reconciliation_history (test_stock_reconciliation.TestStockReconciliationEP.test_ep08_reconciliation_history) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

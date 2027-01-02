@@ -1,0 +1,8 @@
+test_bva01_physical_count_boundaries (test_stock_reconciliation_bva.TestStockReconciliationBVA.test_bva01_physical_count_boundaries) ... ok
+test_bva02_approval_boundaries (test_stock_reconciliation_bva.TestStockReconciliationBVA.test_bva02_approval_boundaries) ... ok
+test_bva03_reserved_stock_boundaries (test_stock_reconciliation_bva.TestStockReconciliationBVA.test_bva03_reserved_stock_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

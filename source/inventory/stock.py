@@ -63,6 +63,22 @@ class StockWriteOff:
     batch_quantity_after: int
     recorded_at: datetime
 
+@dataclass(frozen = True)
+class StockReconciliation:
+    barcode: str
+    batch_id: str
+    delivery_reference: str
+    recorded_quantity: int
+    physical_count: int
+    discrepancy: int
+    financial_value: Decimal
+    status: str
+    stock_before: int
+    stock_after: int
+    approval_threshold: int
+    approved: bool
+    recorded_at: datetime
+
 
 class StockManager:
 
@@ -523,5 +539,92 @@ class StockManager:
 
         # only modify inventory after validation succeeds
         self.catalogue._record_write_off(record, updated_batch)
+
+        return record
+
+    # INV-08 - reconcile recorded and physical inventory
+    def reconcile_stock(
+        self, barcode, batch_id, delivery_reference,
+        physical_count, approval_threshold=5, approved=False
+    ):
+        product = self._get_product(barcode)
+
+        if (
+            not isinstance(batch_id, str)
+            or not re.fullmatch(
+                r"[A-Za-z0-9][A-Za-z0-9_-]*", batch_id.strip()
+            )
+        ):
+            raise ValueError("Invalid batch identifier")
+
+        if (
+            not isinstance(delivery_reference, str)
+            or not delivery_reference.strip()
+        ):
+            raise ValueError("Invalid delivery reference")
+
+        batch = next(
+            (
+                item for item in self.catalogue.get_batches(barcode)
+                if item.batch_id == batch_id.strip()
+                and item.delivery_reference == delivery_reference.strip()
+            ),
+            None
+        )
+
+        if batch is None:
+            raise ValueError("Batch not found")
+
+        if type(physical_count) is not int or physical_count < 0:
+            raise ValueError("Invalid physical stock count")
+
+        if type(approval_threshold) is not int or approval_threshold < 0:
+            raise ValueError("Invalid approval threshold")
+
+        if type(approved) is not bool:
+            raise ValueError("Invalid approval status")
+
+        discrepancy = physical_count - batch.quantity
+        new_stock = product.stock + discrepancy
+
+        # protect stock already reserved or marked as damaged
+        if (
+            physical_count < batch.reserved_quantity + batch.damaged_quantity
+            or new_stock < product.reserved_stock
+        ):
+            raise ValueError("Correction conflicts with reserved or damaged stock")
+
+        if new_stock > product.max_stock:
+            raise ValueError("Maximum stock capacity exceeded")
+
+        if abs(discrepancy) > approval_threshold and not approved:
+            raise ValueError("Discrepancy requires approval")
+
+        if discrepancy == 0:
+            status = "MATCHED"
+        elif discrepancy < 0:
+            status = "SHORTAGE"
+        else:
+            status = "SURPLUS"
+
+        updated_batch = replace(batch, quantity=physical_count)
+
+        record = StockReconciliation(
+            barcode=barcode,
+            batch_id=batch.batch_id,
+            delivery_reference=batch.delivery_reference,
+            recorded_quantity=batch.quantity,
+            physical_count=physical_count,
+            discrepancy=discrepancy,
+            financial_value=product.price * discrepancy,
+            status=status,
+            stock_before=product.stock,
+            stock_after=new_stock,
+            approval_threshold=approval_threshold,
+            approved=approved,
+            recorded_at=datetime.now(timezone.utc)
+        )
+
+        self.catalogue._record_reconciliation(record, updated_batch)
 
         return record

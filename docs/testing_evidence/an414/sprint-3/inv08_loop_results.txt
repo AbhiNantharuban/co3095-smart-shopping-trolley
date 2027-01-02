@@ -1,0 +1,6 @@
+test_lt01_batch_search_iterations (test_stock_reconciliation_loops.TestStockReconciliationLoops.test_lt01_batch_search_iterations) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

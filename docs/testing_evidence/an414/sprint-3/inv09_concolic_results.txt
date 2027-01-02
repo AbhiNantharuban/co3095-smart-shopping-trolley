@@ -1,0 +1,12 @@
+test_cc01_replenishment_paths (test_restock_recommendations_concolic.TestRestockRecommendationsConcolic.test_cc01_replenishment_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+Target=20, incoming=0, minimum=1: NO_RESTOCK_REQUIRED - PASS
+Target=21, incoming=0, minimum=1: RESTOCK_REQUIRED - PASS
+Target=101, incoming=0, minimum=1: CONSTRAINT_CONFLICT - PASS
+Target=21, incoming=0, minimum=81: CONSTRAINT_CONFLICT - PASS
+Target=20, incoming=81, minimum=1: CONSTRAINT_CONFLICT - PASS
+Target=100, incoming=0, minimum=1: RESTOCK_REQUIRED - PASS
