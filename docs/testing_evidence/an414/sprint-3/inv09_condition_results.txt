@@ -1,0 +1,9 @@
+test_ct01_demand_conditions (test_restock_recommendations_conditions.TestRestockRecommendationsConditions.test_ct01_demand_conditions) ... ok
+test_ct02_quantity_conditions (test_restock_recommendations_conditions.TestRestockRecommendationsConditions.test_ct02_quantity_conditions) ... ok
+test_ct03_supplier_conditions (test_restock_recommendations_conditions.TestRestockRecommendationsConditions.test_ct03_supplier_conditions) ... ok
+test_ct04_valid_conditions (test_restock_recommendations_conditions.TestRestockRecommendationsConditions.test_ct04_valid_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

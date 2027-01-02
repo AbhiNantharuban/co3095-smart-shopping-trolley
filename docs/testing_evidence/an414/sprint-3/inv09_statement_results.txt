@@ -1,0 +1,7 @@
+test_st01_recommendation_statements (test_restock_recommendations_statements.TestRestockRecommendationsStatements.test_st01_recommendation_statements) ... ok
+test_st02_validation_statements (test_restock_recommendations_statements.TestRestockRecommendationsStatements.test_st02_validation_statements) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK
